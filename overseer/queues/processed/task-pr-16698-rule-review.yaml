@@ -1,0 +1,33 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/16698
+number: 16698
+priority: medium
+phase: 1
+createdAt: 2026-11-29T11:13:05Z
+enqueuedAt: 2026-11-29T11:55:25.031600031Z
+triggerEventTime: 2026-11-29T11:48:48Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-11-29T11:48:48Z for commit e97c879 (committer date 2026-11-29T10:58:35Z)
+startedAt: 2026-11-29T11:55:33.122172545Z
+completedAt: 2026-11-29T12:04:27.7326629Z
+assignee: lovelace-coder-bot
+status: Completed
+commitSHA: e97c879349f492d9881cd521538b57a9eadc08fe
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-controller/SKILL.md to conduct the review.
+    - '### KCC Greenfield Controller Auto-Review Results'
+    - '**Trigger criteria matched**: Yes'
+    - '**Post-Judgement, One-Shot Generation, & `static_config.go`**: Pass - (Confirmed `judgement_queue.yaml` is resolved, `generate.sh` does not invoke `generate-controller` / `generate-fuzzer` for `VMMigrationTargetProject`, controller carries `// +generated:controller`, fuzzer carries `// +generated:fuzzer`, `static_config.go` is updated, and `VMMigrationTargetProject` is still in `BLOCKED_KINDS`)'
+    - '**Client Creation & Reference Normalization**: Pass - (Confirmed GAPIC client uses REST client options with `NewRESTClient`, and `common.NormalizeGreenfieldReferences` is called in `AdapterForObject`)'
+    - '**CompareGreenfieldSpec & Structured Reporting**: Pass - (Confirmed `common.CompareGreenfieldSpec` and `structuredreporting.ReportDiff` are used in `Update`)'
+    - '**LRO Wait & Mandatory Status Updates**: Pass - (Confirmed `op.Wait(ctx)` on Create/Update/Delete and `UpdateStatus` on all reconcile paths)'
+    - '**Fuzzer & Real-GCP Test Coverage**: Pass - (Confirmed `vmmigrationtargetproject_fuzzer.generated.go` passes `TestFocusedMappers`, minimal and maximal fixtures recorded against real GCP with authentic golden logs and audit probes, and ratcheting enabled)'
+    - '#### Detailed Findings / Actions Required:'
+    - None. All Greenfield Step 2 direct controller, fuzzer, and E2E fixture criteria and invariants are satisfied.
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-16690/recipe-fix-20261129-100248-4324)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-16698-e97c879-1795953325
+rule: review
+recipe: review
+apply: submit-review
