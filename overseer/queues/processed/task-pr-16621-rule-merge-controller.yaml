@@ -1,0 +1,24 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/16621
+number: 16621
+priority: medium
+phase: 1
+createdAt: 2026-11-28T23:31:15Z
+enqueuedAt: 2026-11-29T04:37:16.945650522Z
+triggerEventTime: 2026-11-29T04:25:13Z
+triggerReason: RuleDecided
+triggerNotes: The merge-controller rule decided to run on commit 6bf19cc
+startedAt: 2026-11-29T04:37:38.581016887Z
+completedAt: 2026-11-29T04:40:58.422247146Z
+assignee: lovelace-coder-bot
+status: Completed
+commitSHA: 6bf19cc9f12fdebe82c8093de01c6b89c6b43215
+runName: merge-controller-16621-6bf19cc-1795927036
+rule: merge-controller
+recipe: merge
+inputs:
+    message: |
+        /lgtm
+        /approve
+
+        Approved for merge by the overseer: this controller PR meets the criteria for approval - assess-controller-step graded its real-GCP evidence good, its checks are green, and it is mergeable.

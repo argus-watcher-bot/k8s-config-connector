@@ -4,30 +4,20 @@ number: 16621
 priority: medium
 phase: 1
 createdAt: 2026-11-28T23:31:15Z
-enqueuedAt: 2026-11-29T00:10:39.055617581Z
-triggerEventTime: 2026-11-29T00:06:01Z
+enqueuedAt: 2026-11-29T04:01:23.944622751Z
+triggerEventTime: 2026-11-29T03:54:49Z
 triggerReason: PRReadyForReview
-triggerNotes: Automated review triggered; all CI checks passed at 2026-11-29T00:06:01Z for commit 7a32c02 (committer date 2026-11-28T23:11:59Z)
-startedAt: 2026-11-29T00:11:07.563675032Z
-completedAt: 2026-11-29T00:23:21.302040175Z
+triggerNotes: Automated review triggered; all CI checks passed at 2026-11-29T03:54:49Z for commit 6bf19cc (committer date 2026-11-29T02:46:38Z)
+startedAt: 2026-11-29T04:01:33.509993129Z
+completedAt: 2026-11-29T04:12:04.702039049Z
 assignee: lovelace-coder-bot
 status: Completed
-commitSHA: 7a32c0207b0a1098cee03169e47999a8fb067503
+commitSHA: 6bf19cc9f12fdebe82c8093de01c6b89c6b43215
 instructions:
-    - Use .gemini/skills/reviewgen-greenfield-controller/SKILL.md to conduct the review.
-    - '### KCC Greenfield Controller Auto-Review Results'
-    - '**Trigger criteria matched**: Yes'
-    - '**Post-Judgement, One-Shot Generation, & `static_config.go`**: Pass'
-    - '**Client Creation & Reference Normalization**: Pass'
-    - '**CompareGreenfieldSpec & Structured Reporting**: Pass'
-    - '**LRO Wait & Mandatory Status Updates**: Pass'
-    - '**Fuzzer & Real-GCP Test Coverage**: Pass'
-    - '#### Detailed Findings / Actions Required:'
-    - None. All Greenfield Step 2 (Direct Controller & Fixtures) criteria and invariants are satisfied.
-    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-16617/recipe-fix-20261128-223554-399d)</sub>"
+    - Use .gemini/skills/reviewgen-greenfield-release/SKILL.md to conduct the review.
 onStart:
     comment: AI Factory started reviewing this pull request in a sandbox.
-runName: review-16621-7a32c02-1795911039
+runName: review-16621-6bf19cc-1795924883
 rule: review
 recipe: review
 apply: submit-review

@@ -4,21 +4,21 @@ number: 16619
 priority: medium
 phase: 3
 createdAt: 2026-11-28T22:41:18Z
-enqueuedAt: 2026-11-28T22:52:36.044152075Z
-triggerEventTime: 2026-11-28T22:50:17Z
+enqueuedAt: 2026-11-29T01:51:09.645964478Z
+triggerEventTime: 2026-11-29T01:42:02Z
 triggerReason: PRCheckFailed
-triggerNotes: Earliest CI failure in 'unit-tests-1-of-1' (failure) at 2026-11-28T22:50:17Z; total 2 failed check(s) on commit b41cebc
-startedAt: 2026-11-28T22:53:00.709042566Z
-completedAt: 2026-11-28T23:14:53.686164765Z
+triggerNotes: Earliest CI failure in 'tests-e2e-fixtures-geminidataanalytics' (failure) at 2026-11-29T01:42:02Z; total 5 failed check(s) on commit e100a19
+startedAt: 2026-11-29T01:51:39.345102422Z
+completedAt: 2026-11-29T01:56:38.191971159Z
 assignee: neumann-coder-bot
 status: Completed
-commitSHA: b41cebc84b9851cbc421d619cf60b18659a04075
+commitSHA: e100a19ab59e87e5e4d8a02ded7f462d8f37911c
 onStart:
     comment: |-
         AI Factory started investigating CI check failures for this pull request.
 
         Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
-runName: ci-16619-b41cebc-1795906356
+runName: ci-16619-e100a19-1795917069
 rule: ci
 recipe: care-ci
 apply: post-replies

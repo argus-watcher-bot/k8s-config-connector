@@ -1,0 +1,24 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/16618
+number: 16618
+priority: medium
+phase: 3
+createdAt: 2026-11-28T22:36:11Z
+enqueuedAt: 2026-11-29T02:25:15.731644743Z
+triggerEventTime: 2026-11-29T02:17:55Z
+triggerReason: PRCheckFailed
+triggerNotes: Earliest CI failure in 'tests-e2e-fixtures-oslogin' (failure) at 2026-11-29T02:17:55Z; total 5 failed check(s) on commit c14e92d
+startedAt: 2026-11-29T02:25:47.653868887Z
+completedAt: 2026-11-29T02:29:31.694038055Z
+assignee: neumann-coder-bot
+status: Completed
+commitSHA: c14e92d99d6502d804b9e3d60fd6b109dd5a1c54
+onStart:
+    comment: |-
+        AI Factory started investigating CI check failures for this pull request.
+
+        Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
+runName: ci-16618-c14e92d-1795919115
+rule: ci
+recipe: care-ci
+apply: post-replies
