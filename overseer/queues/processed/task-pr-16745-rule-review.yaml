@@ -1,0 +1,33 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/16745
+number: 16745
+priority: medium
+phase: 1
+createdAt: 2026-11-29T19:33:50Z
+enqueuedAt: 2026-11-29T20:10:52.972196888Z
+triggerEventTime: 2026-11-29T20:03:03Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-11-29T20:03:03Z for commit e2b27f7 (committer date 2026-11-29T19:20:15Z)
+startedAt: 2026-11-29T20:11:10.255302768Z
+completedAt: 2026-11-29T20:19:56.340758361Z
+assignee: lovelace-coder-bot
+status: Completed
+commitSHA: e2b27f74e2254d1a7ab9a571e3f0ca79cbadaf74
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-new-types/SKILL.md to conduct the review.
+    - '### KCC Greenfield Step 2 (Judgement Queue) Auto-Review Results'
+    - '**Trigger criteria matched**: Yes'
+    - '**Judgement Queue Completeness**: Pass - (`untriaged-bulk-generation` and all 8 entries for `DataplexEntryLink` resolved, no entries deleted, no leftover `+kcc:guess` markers)'
+    - '**Queue Resolution Accuracy**: Pass - (Parent modeled as `spec.parentRef`, `entryReferences[].name` converted to `entryRef *DataplexEntryRef`, `entryLinkType` confirmed as predefined system URI, client-specified ID confirmed via `CreateEntryLinkRequest.entry_link_id`)'
+    - '**Parent, Identity & References**: Pass - (Single `spec.parentRef *EntryGroupRef` per `go/kcc-oneparent`, deterministic identity generation via `controllerbuilder generate-identity`, client-specified ID conformance verified with `identity.AssertConformance`)'
+    - '**Unflagged Proto-vs-KRM Audit & Struct Isolation**: Pass - (Moved `EntryLink_EntryReference` with `// +kcc:proto=` to `dataplexentrylink_types.go`, all primitive fields properly typed with pointers, observed state properly modeled)'
+    - '**Generated Files, Pre-Existing Controller/Fuzzer Sync, & `BLOCKED_KINDS`**: Pass - (CRD, mappers, deepcopy in sync; pre-existing controller and fuzzer regenerated and passing `TestFocusedMappers`; `DataplexEntryLink` preserved in `BLOCKED_KINDS`; `missingrefs.txt` untouched)'
+    - '#### Detailed Findings / Actions Required:'
+    - None. All Greenfield Step 1b types judgement criteria and invariants are satisfied.
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-16738/recipe-fix-20261129-184647-b40a)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-16745-e2b27f7-1795983052
+rule: review
+recipe: review
+apply: submit-review
