@@ -1,0 +1,24 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/16675
+number: 16675
+priority: medium
+phase: 1
+createdAt: 2026-11-29T06:57:03Z
+enqueuedAt: 2026-11-29T07:47:58.445468778Z
+triggerEventTime: 2026-11-29T07:38:02Z
+triggerReason: RuleDecided
+triggerNotes: The merge-validate-kind rule decided to run on commit bafe6ab
+startedAt: 2026-11-29T07:48:31.942551341Z
+completedAt: 2026-11-29T07:53:13.826257697Z
+assignee: lovelace-coder-bot
+status: Completed
+commitSHA: bafe6ab90d5aa88386abdb37057e8880df7e5581
+runName: merge-validate-kind-16675-bafe6ab-1795938478
+rule: merge-validate-kind
+recipe: merge
+inputs:
+    message: |
+        /lgtm
+        /approve
+
+        Approved for merge by the overseer: this validation PR meets the criteria for approval - its clean re-run passed every check (graded good by validate-kind), it changes only its Kind's hack/manual-validate files, its checks are green, and it is mergeable.
