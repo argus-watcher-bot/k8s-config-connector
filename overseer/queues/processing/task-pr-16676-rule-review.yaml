@@ -1,0 +1,32 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/16676
+number: 16676
+priority: medium
+phase: 1
+createdAt: 2026-11-29T07:06:29Z
+enqueuedAt: 2026-11-29T07:47:59.967071543Z
+triggerEventTime: 2026-11-29T07:42:07Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-11-29T07:42:07Z for commit 52fab77 (committer date 2026-11-29T06:47:26Z)
+startedAt: 2026-11-29T07:48:37.916010694Z
+assignee: hopper-coder-bot
+status: Running
+commitSHA: 52fab77b4b8ea32c05b009f468c94142d1e137a6
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-new-types/SKILL.md to conduct the review.
+    - '### KCC Greenfield Step 2 (Judgement Queue) Auto-Review Results'
+    - '**Trigger criteria matched**: Yes'
+    - '**Judgement Queue Completeness**: Pass'
+    - '**Queue Resolution Accuracy**: Pass'
+    - '**Parent, Identity & References**: Pass'
+    - '**Unflagged Proto-vs-KRM Audit & Struct Isolation**: Pass'
+    - '**Generated Files, Pre-Existing Controller/Fuzzer Sync, & `BLOCKED_KINDS`**: Pass'
+    - '#### Detailed Findings / Actions Required:'
+    - None. All Greenfield Step 1b (Judgement Queue) criteria and invariants are satisfied.
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-16667/recipe-fix-20261129-061844-9440)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-16676-52fab77-1795938479
+rule: review
+recipe: review
+apply: submit-review
