@@ -1,0 +1,19 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/16719
+number: 16719
+priority: medium
+phase: 1
+createdAt: 2026-11-29T14:45:41Z
+enqueuedAt: 2026-11-29T16:14:06.468001361Z
+triggerEventTime: 2026-11-29T16:02:05Z
+triggerReason: RuleDecided
+triggerNotes: The assess-types-judgement rule decided to run on commit b7b85d8
+startedAt: 2026-11-29T16:14:29.828922055Z
+completedAt: 2026-11-29T16:22:01.178206709Z
+assignee: neumann-coder-bot
+status: Completed
+commitSHA: b7b85d8be04a5aff421014d81f301efb83771a81
+runName: assess-types-judgement-16719-b7b85d8-1795968846
+rule: assess-types-judgement
+recipe: assess-types-judgement
+apply: comment,label

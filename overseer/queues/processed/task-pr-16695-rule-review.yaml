@@ -4,30 +4,20 @@ number: 16695
 priority: medium
 phase: 1
 createdAt: 2026-11-29T10:56:09Z
-enqueuedAt: 2026-11-29T11:45:25.457357815Z
-triggerEventTime: 2026-11-29T11:40:21Z
+enqueuedAt: 2026-11-29T16:58:04.842681356Z
+triggerEventTime: 2026-11-29T16:47:19Z
 triggerReason: PRReadyForReview
-triggerNotes: Automated review triggered; all CI checks passed at 2026-11-29T11:40:21Z for commit 5f274fa (committer date 2026-11-29T10:39:29Z)
-startedAt: 2026-11-29T11:45:43.048527565Z
-completedAt: 2026-11-29T12:00:37.92196295Z
+triggerNotes: Automated review triggered; all CI checks passed at 2026-11-29T16:47:19Z for commit 4b589e9 (committer date 2026-11-29T16:06:54Z)
+startedAt: 2026-11-29T16:58:15.823737149Z
+completedAt: 2026-11-29T17:04:36.593642976Z
 assignee: lovelace-coder-bot
 status: Completed
-commitSHA: 5f274fa2cf986d06cafcff1d304cfdcf193f9c98
+commitSHA: 4b589e9fedffed991ccf96c9ebdfc0c37d00c8fa
 instructions:
-    - Use .gemini/skills/reviewgen-greenfield-controller/SKILL.md to conduct the review.
-    - '### KCC Greenfield Controller Auto-Review Results'
-    - '**Trigger criteria matched**: Yes'
-    - '**Post-Judgement, One-Shot Generation, & `static_config.go`**: Pass - (Confirmed judgement_queue.yaml is resolved, generate.sh does not invoke generate-controller / generate-fuzzer for DataformWorkspace, controller carries // +generated:controller, fuzzer carries // +generated:fuzzer, static_config.go is updated, and DataformWorkspace is still in BLOCKED_KINDS)'
-    - '**Client Creation & Reference Normalization**: Pass - (Confirmed GAPIC REST client and common.NormalizeGreenfieldReferences in AdapterForObject)'
-    - '**CompareGreenfieldSpec & Structured Reporting**: Pass - (Confirmed common.CompareGreenfieldSpec and structuredreporting.ReportDiff are used in Update to enforce immutability)'
-    - '**LRO Wait & Mandatory Status Updates**: Pass - (Confirmed synchronous Workspace methods and updateOp.UpdateStatus on no-op re-reconciliation and status refreshes)'
-    - '**Fuzzer & Real-GCP Test Coverage**: Pass - (Confirmed dataformworkspace_fuzzer.generated.go, minimal/maximal fixtures with authentic real-GCP _http.log & _audit_probe.log, parentRef modeled and tested, and ratcheting enabled)'
-    - '#### Detailed Findings / Actions Required:'
-    - None. All Greenfield Step 2 direct controller, fuzzer, and E2E fixture criteria and invariants are satisfied.
-    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-16687/recipe-fix-20261129-100217-b574)</sub>"
+    - Use .gemini/skills/reviewgen-greenfield-release/SKILL.md to conduct the review.
 onStart:
     comment: AI Factory started reviewing this pull request in a sandbox.
-runName: review-16695-5f274fa-1795952725
+runName: review-16695-4b589e9-1795971484
 rule: review
 recipe: review
 apply: submit-review
