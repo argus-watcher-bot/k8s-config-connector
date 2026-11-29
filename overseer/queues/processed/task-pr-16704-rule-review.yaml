@@ -1,0 +1,32 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/16704
+number: 16704
+priority: medium
+phase: 1
+createdAt: 2026-11-29T12:33:42Z
+enqueuedAt: 2026-11-29T13:29:31.051865076Z
+triggerEventTime: 2026-11-29T13:22:27Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-11-29T13:22:27Z for commit 5ce79c7 (committer date 2026-11-29T12:43:20Z)
+startedAt: 2026-11-29T13:29:42.755893616Z
+completedAt: 2026-11-29T13:47:01.59666692Z
+assignee: ada-coder-bot
+status: Completed
+commitSHA: 5ce79c74e0e46b8d7901121b4c315531ae1f16ed
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-controller/SKILL.md to conduct the review.
+    - '### KCC Greenfield Controller Auto-Review Results'
+    - '**Trigger criteria matched**: Yes'
+    - '**Post-Judgement, One-Shot Generation, & `static_config.go`**: Pass'
+    - '**Client Creation & Reference Normalization**: Pass'
+    - '**CompareGreenfieldSpec & Structured Reporting**: Pass'
+    - '**LRO Wait & Mandatory Status Updates**: Pass'
+    - '**Fuzzer & Real-GCP Test Coverage**: Pass (E2E fixtures created, real GCP API restricted pending service allowlist)'
+    - '#### Detailed Findings / Actions Required:'
+    - None. All Greenfield Step 2 criteria and invariants are satisfied.
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-16704-5ce79c7-1795958971
+rule: review
+recipe: review
+apply: submit-review

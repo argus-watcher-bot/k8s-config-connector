@@ -1,0 +1,33 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/16696
+number: 16696
+priority: medium
+phase: 1
+createdAt: 2026-11-29T10:58:41Z
+enqueuedAt: 2026-11-29T12:53:23.640646734Z
+triggerEventTime: 2026-11-29T12:47:00Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-11-29T12:47:00Z for commit 9c97493 (committer date 2026-11-29T12:11:26Z)
+startedAt: 2026-11-29T12:53:39.505396295Z
+completedAt: 2026-11-29T13:14:29.796168938Z
+assignee: lovelace-coder-bot
+status: Completed
+commitSHA: 9c974932c3a83a9192d9ceb322fcfa212b65d542
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-controller/SKILL.md to conduct the review.
+    - '### KCC Greenfield Controller Auto-Review Results'
+    - '**Trigger criteria matched**: Yes'
+    - '**Post-Judgement, One-Shot Generation, & `static_config.go`**: Pass - (Step 1b resolved, no generator commands added to `generate.sh`, controller has `// +generated:controller`, fuzzer has `// +generated:fuzzer`, `static_config.go` maps TranslateDataset to Direct, and kind remains blocked)'
+    - '**Client Creation & Reference Normalization**: Pass - (REST client configured, `common.NormalizeGreenfieldReferences` called in `AdapterForObject`)'
+    - '**CompareGreenfieldSpec & Structured Reporting**: Pass - (Desired vs actual verified with `common.CompareGreenfieldSpec` enforcing immutability; structured reporting in place)'
+    - '**LRO Wait & Mandatory Status Updates**: Pass - (LRO waited with `op.Wait(ctx)`, status updated on creation, refresh, and no-op reconciles)'
+    - '**Fuzzer & Real-GCP Test Coverage**: Pass - (Round-trip mapper fuzzer verified, minimal and maximal fixtures pass real-GCP recording with 7/7 HTTP checks passing)'
+    - '#### Detailed Findings / Actions Required:'
+    - None. All Greenfield Step 2 criteria and invariants are satisfied.
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-16691/recipe-fix-20261129-095659-b81d)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-16696-9c97493-1795956803
+rule: review
+recipe: review
+apply: submit-review
