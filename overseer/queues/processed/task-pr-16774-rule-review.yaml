@@ -4,30 +4,20 @@ number: 16774
 priority: medium
 phase: 1
 createdAt: 2026-11-30T00:20:00Z
-enqueuedAt: 2026-11-30T01:04:14.797088136Z
-triggerEventTime: 2026-11-30T00:54:14Z
+enqueuedAt: 2026-11-30T04:41:14.846956626Z
+triggerEventTime: 2026-11-30T04:37:43Z
 triggerReason: PRReadyForReview
-triggerNotes: Automated review triggered; all CI checks passed at 2026-11-30T00:54:14Z for commit e129d2e (committer date 2026-11-29T23:32:17Z)
-startedAt: 2026-11-30T01:04:32.68962152Z
-completedAt: 2026-11-30T01:16:35.920086739Z
+triggerNotes: Automated review triggered; all CI checks passed at 2026-11-30T04:37:43Z for commit bf2cfd9 (committer date 2026-11-30T03:56:50Z)
+startedAt: 2026-11-30T04:41:19.382587421Z
+completedAt: 2026-11-30T04:59:52.178473407Z
 assignee: hopper-coder-bot
 status: Completed
-commitSHA: e129d2ee16abf84c3afce674623369f779b3019e
+commitSHA: bf2cfd9728ff344f117e8f5df2f24995544d1aad
 instructions:
-    - Use .gemini/skills/reviewgen-greenfield-controller/SKILL.md to conduct the review.
-    - '### KCC Greenfield Controller Auto-Review Results'
-    - '**Trigger criteria matched**: Yes'
-    - '**Post-Judgement, One-Shot Generation, & `static_config.go`**: Pass - (Step 1b resolved, no generator commands added to `generate.sh`, controller has `// +generated:controller`, fuzzer has `// +generated:fuzzer`, `static_config.go` maps DataplexEntryLink to Direct, kind remains blocked)'
-    - '**Client Creation & Reference Normalization**: Pass - (Catalog REST client configured, `common.NormalizeGreenfieldReferences` called before `GetIdentity` in `AdapterForObject`)'
-    - '**CompareGreenfieldSpec & Structured Reporting**: Pass - (Uses `common.CompareGreenfieldSpec` with `ProjectMapper` link normalization and alias normalization; structured reporting in place)'
-    - '**LRO Wait & Mandatory Status Updates**: Pass - (Synchronous REST CRUD calls without LRO; status updated on creation, refresh, and no-op reconciles)'
-    - '**Fuzzer & Real-GCP Test Coverage**: Pass - (Round-trip mapper fuzzer verified, minimal and maximal fixtures pass real-GCP recording with 7/7 HTTP checks passing and `_audit_probe.log` recorded, immutable resource conventions followed, and ratcheting enabled)'
-    - '#### Detailed Findings / Actions Required:'
-    - None. All Greenfield Step 2 criteria and invariants are satisfied.
-    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-16752/recipe-fix-20261129-215700-ed9b)</sub>"
+    - Use .gemini/skills/reviewgen-greenfield-mockgcp/SKILL.md to conduct the review.
 onStart:
     comment: AI Factory started reviewing this pull request in a sandbox.
-runName: review-16774-e129d2e-1796000654
+runName: review-16774-bf2cfd9-1796013674
 rule: review
 recipe: review
 apply: submit-review
