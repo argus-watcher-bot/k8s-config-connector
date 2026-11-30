@@ -1,0 +1,31 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/16795
+number: 16795
+priority: medium
+phase: 1
+createdAt: 2026-11-30T03:12:52Z
+enqueuedAt: 2026-11-30T03:55:06.95254085Z
+triggerEventTime: 2026-11-30T03:48:30Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-11-30T03:48:30Z for commit 4c46bb7 (committer date 2026-11-30T02:47:21Z)
+startedAt: 2026-11-30T03:55:38.243825719Z
+completedAt: 2026-11-30T04:20:21.21707872Z
+assignee: ada-coder-bot
+status: Completed
+commitSHA: 4c46bb77bf0d3645b410f73880a1c65af20b203e
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-new-types/SKILL.md to conduct the review.
+    - '### KCC Greenfield Step 1 (Prepopulate) Auto-Review Results'
+    - '**Trigger criteria matched**: Yes (Prepopulate Step 1a)'
+    - '**`generate.sh` & Flags Check**: Pass (`generate-types --prepopulate-resource`, `generate-identity`, `generate-mapper --prepopulate-resource`, no `--allow-non-ga-proto`)'
+    - '**Judgement Queue Open Check**: Pass (`apis/dlp/judgement_queue.yaml` has `untriaged-bulk-generation` with `status: open`)'
+    - '**Mechanical Output & Idempotency**: Pass (`./apis/dlp/generate.sh` produces zero diff and generated files contain no manual edits)'
+    - '**Release Bundle Blocklist (`BLOCKED_KINDS`)**: Pass (`DLPConnection` is registered in `BLOCKED_KINDS` in `dev/tasks/build-release-bundle`)'
+    - '**Mapper Compilation & `apichecks`**: Pass (`apis/dlp/...` and `pkg/controller/direct/dlp/...` compile cleanly, all unit tests and `tests/apichecks/...` pass)'
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-16787/recipe-fix-20261130-020543-2eed)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-16795-4c46bb7-1796010906
+rule: review
+recipe: review
+apply: submit-review
