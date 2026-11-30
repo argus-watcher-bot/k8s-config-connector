@@ -1,0 +1,25 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/16818
+number: 16818
+priority: medium
+phase: 2
+createdAt: 2026-11-30T06:56:35Z
+enqueuedAt: 2026-11-30T15:35:32.576954591Z
+triggerEventTime: 2026-11-30T14:12:59Z
+triggerReason: PRMergeConflict
+triggerNotes: 'PR #16818 has merge conflicts with base branch ''master''; head commit 08b4bc0 committer date 2026-11-30T14:12:59Z, PR updated at 2026-11-30T14:29:31Z'
+startedAt: 2026-11-30T15:35:48.602215913Z
+completedAt: 2026-11-30T15:51:27.313410893Z
+assignee: neumann-coder-bot
+status: Failed
+error: 'exit status 1: running recipe: task failed with exit code 137'
+commitSHA: 08b4bc065f0ae385e71c0373820feaed7d1f0685
+onStart:
+    comment: |-
+        AI Factory started resolving merge conflicts / rebasing this pull request in a sandbox.
+
+        Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
+runName: conflict-16818-08b4bc0-1796052932
+rule: conflict
+recipe: care-rebase
+apply: post-replies
