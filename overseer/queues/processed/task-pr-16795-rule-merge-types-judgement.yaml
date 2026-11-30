@@ -1,0 +1,24 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/16795
+number: 16795
+priority: medium
+phase: 1
+createdAt: 2026-11-30T03:12:52Z
+enqueuedAt: 2026-11-30T07:17:50.866109081Z
+triggerEventTime: 2026-11-30T07:16:47Z
+triggerReason: RuleDecided
+triggerNotes: The merge-types-judgement rule decided to run on commit ab80295
+startedAt: 2026-11-30T07:18:07.839692733Z
+completedAt: 2026-11-30T07:25:39.679157542Z
+assignee: ada-coder-bot
+status: Completed
+commitSHA: ab802951ee3b0784e85aa2a49928cdf95003ac0b
+runName: merge-types-judgement-16795-ab80295-1796023070
+rule: merge-types-judgement
+recipe: merge
+inputs:
+    message: |
+        /lgtm
+        /approve
+
+        Approved for merge by the overseer: this Step 1b PR meets the criteria for approval - assess-types-judgement graded it good, its checks are green, and it is mergeable.
