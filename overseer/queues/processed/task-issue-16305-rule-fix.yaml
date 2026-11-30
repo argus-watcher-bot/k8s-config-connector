@@ -4,19 +4,21 @@ number: 16305
 priority: medium
 phase: 3
 createdAt: 2026-11-22T21:05:46Z
-enqueuedAt: 2026-11-22T21:07:24.966932928Z
+enqueuedAt: 2026-11-30T06:08:48.274067215Z
 triggerEventTime: 2026-11-22T21:05:47Z
 triggerReason: IssueLabeled
 triggerNotes: 'Issue #16305 created at 2026-11-22T21:05:46Z; trigger label ''overseer'' added by argus-watcher-bot at 2026-11-22T21:05:47Z'
-startedAt: 2026-11-22T21:07:37.200140614Z
-completedAt: 2026-11-22T21:22:46.930372873Z
-assignee: neumann-coder-bot
+startedAt: 2026-11-30T06:09:19.689131392Z
+completedAt: 2026-11-30T06:27:06.024060005Z
+assignee: lovelace-coder-bot
 status: Completed
 onStart:
     assign:
         - '{{bot}}'
+    unassign:
+        - argus-watcher-bot
     comment: AI Factory started fixing this issue in a sandbox.
-runName: fix-16305-head-1795381644
+runName: fix-16305-head-1796018928
 rule: fix
 recipe: fix
 apply: open-pr
