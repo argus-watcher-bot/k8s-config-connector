@@ -1,0 +1,24 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/16756
+number: 16756
+priority: medium
+phase: 2
+createdAt: 2026-11-29T22:34:02Z
+enqueuedAt: 2026-11-30T03:23:12.430046885Z
+triggerEventTime: 2026-11-30T02:55:25Z
+triggerReason: PRMergeConflict
+triggerNotes: 'PR #16756 has merge conflicts with base branch ''master''; head commit 9dec16b committer date 2026-11-30T02:55:25Z, PR updated at 2026-11-30T02:57:48Z'
+startedAt: 2026-11-30T03:23:21.314401567Z
+completedAt: 2026-11-30T04:34:59.088998156Z
+assignee: neumann-coder-bot
+status: Completed
+commitSHA: 9dec16ba6a53377d3c90a209825ebe25ed1c4b96
+onStart:
+    comment: |-
+        AI Factory started resolving merge conflicts / rebasing this pull request in a sandbox.
+
+        Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
+runName: conflict-16756-9dec16b-1796008992
+rule: conflict
+recipe: care-rebase
+apply: post-replies

@@ -4,34 +4,20 @@ number: 16756
 priority: medium
 phase: 1
 createdAt: 2026-11-29T22:34:02Z
-enqueuedAt: 2026-11-29T23:13:32.735466312Z
-triggerEventTime: 2026-11-29T23:10:24Z
+enqueuedAt: 2026-11-30T05:13:08.559607803Z
+triggerEventTime: 2026-11-30T05:09:37Z
 triggerReason: PRReadyForReview
-triggerNotes: Automated review triggered; all CI checks passed at 2026-11-29T23:10:24Z for commit c976bd9 (committer date 2026-11-29T22:23:53Z)
-startedAt: 2026-11-29T23:13:59.138677611Z
-completedAt: 2026-11-29T23:26:03.785217125Z
+triggerNotes: Automated review triggered; all CI checks passed at 2026-11-30T05:09:37Z for commit 741711e (committer date 2026-11-30T03:25:15Z)
+startedAt: 2026-11-30T05:13:16.607276661Z
+completedAt: 2026-11-30T05:26:44.568422427Z
 assignee: neumann-coder-bot
 status: Completed
-commitSHA: c976bd9ea366e86541b21554646bcb2687ee7760
+commitSHA: 741711ec8bd481d5affa14fc5574479fe6e5a515
 instructions:
-    - Use .gemini/skills/reviewgen-greenfield-controller/SKILL.md to conduct the review.
-    - '### KCC Greenfield Step 2 Controller Auto-Review Results'
-    - '**Deterministic Controller & Fuzzer Generation**: Pass (`netappreplication_controller.go` contains `// +generated:controller`, fuzzer contains `// +generated:fuzzer`, `apis/netapp/generate.sh` does NOT invoke `generate-controller` or `generate-fuzzer`)'
-    - '**GAPIC REST Client Usage**: Pass (`gcp.NewRESTClient` with `m.config.RESTClientOptions()`)'
-    - '**Reference Normalization**: Pass (`common.NormalizeGreenfieldReferences` in `AdapterForObject`)'
-    - '**Spec Comparison & Diff Reporting**: Pass (`common.CompareGreenfieldSpec` with `structuredreporting.ReportDiff`)'
-    - '**NotFound and LRO Error Handling**: Pass (`direct.IsNotFound` and `strings.Contains(err.Error(), "missing \"value\" field")`)'
-    - '**Round-Trip Fuzzer Test**: Pass (`TestFocusedMappers/NetappReplication` passed)'
-    - '**E2E Fixture Completeness & Lifecycle Reports**: Pass (minimal and maximal fixtures exist, 7/7 checks passed in `_http_report.md`)'
-    - '**Authentic Audit Probes**: Pass (`_audit_probe.log` generated with `RECORD_AUDIT_PROBE=1` in both fixtures)'
-    - '**Ratcheting & Exceptions**: Pass (`alpha-missingfields.txt` updated)'
-    - '**Journaling**: Pass (`.gemini/journals/netapp.md` updated)'
-    - '#### Detailed Findings / Actions Required:'
-    - None. All Greenfield Step 2 controller criteria and invariants are satisfied.
-    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-16726/recipe-fix-20261129-170702-2f0a)</sub>"
+    - Use .gemini/skills/reviewgen-greenfield-mockgcp/SKILL.md to conduct the review.
 onStart:
     comment: AI Factory started reviewing this pull request in a sandbox.
-runName: review-16756-c976bd9-1795994012
+runName: review-16756-741711e-1796015588
 rule: review
 recipe: review
 apply: submit-review
