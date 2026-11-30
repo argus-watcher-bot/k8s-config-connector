@@ -4,30 +4,20 @@ number: 16818
 priority: medium
 phase: 1
 createdAt: 2026-11-30T06:56:35Z
-enqueuedAt: 2026-11-30T07:59:59.472518747Z
-triggerEventTime: 2026-11-30T07:55:58Z
+enqueuedAt: 2026-11-30T17:08:25.751428956Z
+triggerEventTime: 2026-11-30T16:59:22Z
 triggerReason: PRReadyForReview
-triggerNotes: Automated review triggered; all CI checks passed at 2026-11-30T07:55:58Z for commit 74746c6 (committer date 2026-11-30T07:19:58Z)
-startedAt: 2026-11-30T08:00:13.627617616Z
-completedAt: 2026-11-30T09:19:03.344910456Z
+triggerNotes: Automated review triggered; all CI checks passed at 2026-11-30T16:59:22Z for commit 2dd3a14 (committer date 2026-11-30T16:08:08Z)
+startedAt: 2026-11-30T17:08:52.08439871Z
+completedAt: 2026-11-30T17:23:30.352650704Z
 assignee: neumann-coder-bot
 status: Completed
-commitSHA: 74746c6a8b139896dd9f076f90cb2200eb3cf041
+commitSHA: 2dd3a14a63bfe7c2d8a866086b51fe379377e6b8
 instructions:
-    - Use .gemini/skills/reviewgen-greenfield-controller/SKILL.md to conduct the review.
-    - '### KCC Greenfield Controller Auto-Review Results'
-    - '**Trigger criteria matched**: Yes'
-    - '**Post-Judgement, One-Shot Generation, & `static_config.go`**: Pass'
-    - '**Client Creation & Reference Normalization**: Pass'
-    - '**CompareGreenfieldSpec & Structured Reporting**: Pass'
-    - '**LRO Wait & Mandatory Status Updates**: Pass'
-    - '**Fuzzer & Real-GCP Test Coverage**: Pass'
-    - '#### Detailed Findings / Actions Required:'
-    - None. All Greenfield Step 2 direct controller, fuzzer, and E2E fixture criteria and invariants are satisfied.
-    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-16802/recipe-fix-20261130-041557-e797)</sub>"
+    - Use .gemini/skills/reviewgen-greenfield-mockgcp/SKILL.md to conduct the review.
 onStart:
     comment: AI Factory started reviewing this pull request in a sandbox.
-runName: review-16818-74746c6-1796025599
+runName: review-16818-2dd3a14-1796058505
 rule: review
 recipe: review
 apply: submit-review
