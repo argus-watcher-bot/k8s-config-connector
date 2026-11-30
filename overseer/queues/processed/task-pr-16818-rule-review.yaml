@@ -4,20 +4,20 @@ number: 16818
 priority: medium
 phase: 1
 createdAt: 2026-11-30T06:56:35Z
-enqueuedAt: 2026-11-30T17:08:25.751428956Z
-triggerEventTime: 2026-11-30T16:59:22Z
+enqueuedAt: 2026-11-30T20:08:03.172198877Z
+triggerEventTime: 2026-11-30T20:00:57Z
 triggerReason: PRReadyForReview
-triggerNotes: Automated review triggered; all CI checks passed at 2026-11-30T16:59:22Z for commit 2dd3a14 (committer date 2026-11-30T16:08:08Z)
-startedAt: 2026-11-30T17:08:52.08439871Z
-completedAt: 2026-11-30T17:23:30.352650704Z
+triggerNotes: Automated review triggered; all CI checks passed at 2026-11-30T20:00:57Z for commit 86d4e9d (committer date 2026-11-30T18:13:04Z)
+startedAt: 2026-11-30T20:08:28.055296502Z
+completedAt: 2026-11-30T20:32:17.657577551Z
 assignee: neumann-coder-bot
 status: Completed
-commitSHA: 2dd3a14a63bfe7c2d8a866086b51fe379377e6b8
+commitSHA: 86d4e9d9ed712777d6094f3373dc2c0682f4f93d
 instructions:
-    - Use .gemini/skills/reviewgen-greenfield-mockgcp/SKILL.md to conduct the review.
+    - Use .gemini/skills/reviewgen-greenfield-release/SKILL.md to conduct the review.
 onStart:
     comment: AI Factory started reviewing this pull request in a sandbox.
-runName: review-16818-2dd3a14-1796058505
+runName: review-16818-86d4e9d-1796069283
 rule: review
 recipe: review
 apply: submit-review
