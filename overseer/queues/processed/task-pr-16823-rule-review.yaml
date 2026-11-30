@@ -1,0 +1,33 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/16823
+number: 16823
+priority: medium
+phase: 1
+createdAt: 2026-11-30T09:22:09Z
+enqueuedAt: 2026-11-30T13:21:18.267117527Z
+triggerEventTime: 2026-11-30T13:12:24Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-11-30T13:12:24Z for commit 0a2331b (committer date 2026-11-30T10:31:35Z)
+startedAt: 2026-11-30T13:21:39.13475681Z
+completedAt: 2026-11-30T14:02:42.403760963Z
+assignee: hopper-coder-bot
+status: Completed
+commitSHA: 0a2331bda4e76960589eeab7cda5512228e38e30
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-controller/SKILL.md to conduct the review.
+    - '### KCC Greenfield Controller Auto-Review Results'
+    - '**Trigger criteria matched**: Yes'
+    - '**Post-Judgement, One-Shot Generation, & `static_config.go`**: Pass - (`judgement_queue.yaml` is resolved, `apis/dlp/generate.sh` does NOT invoke `generate-controller` or `generate-fuzzer`, files have `+generated:controller` / `+generated:fuzzer`, `static_config.go` is up-to-date, and `DLPConnection` remains in `BLOCKED_KINDS`)'
+    - '**Client Creation & Reference Normalization**: Pass - (`gcp.NewRESTClient` with `m.config.RESTClientOptions()` and `common.NormalizeGreenfieldReferences` called first in `AdapterForObject`)'
+    - '**CompareGreenfieldSpec & Structured Reporting**: Pass - (`common.CompareGreenfieldSpec` and `structuredreporting.ReportDiff` used in `Update`)'
+    - '**LRO Wait & Mandatory Status Updates**: Pass - (Synchronous REST CRUD calls without LRO; status updated on both create and all update paths)'
+    - '**Fuzzer & Real-GCP Test Coverage**: Pass - (`dlpconnection_fuzzer.generated.go` passes 200 seeds, minimal and maximal fixtures recorded on real GCP with 7/7 HTTP lifecycle checks passing, authentic `_audit_probe.log` generated with `RECORD_AUDIT_PROBE=1`, and ratcheting enabled)'
+    - '#### Detailed Findings / Actions Required:'
+    - None. All Greenfield Step 2 controller criteria and invariants are satisfied.
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-16819/recipe-fix-20261130-081200-b12f)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-16823-0a2331b-1796044878
+rule: review
+recipe: review
+apply: submit-review
