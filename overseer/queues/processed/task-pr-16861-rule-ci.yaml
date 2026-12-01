@@ -4,12 +4,12 @@ number: 16861
 priority: medium
 phase: 3
 createdAt: 2026-11-30T22:13:18Z
-enqueuedAt: 2026-11-30T23:51:40.531013113Z
-triggerEventTime: 2026-11-30T23:43:44Z
+enqueuedAt: 2026-12-01T02:20:19.228875113Z
+triggerEventTime: 2026-12-01T00:17:02Z
 triggerReason: PRCheckFailed
-triggerNotes: Earliest CI failure in 'Validate PR Release Note' (failure) at 2026-11-30T23:43:44Z; total 1 failed check(s) on commit fd4f814
-startedAt: 2026-11-30T23:52:01.130683744Z
-completedAt: 2026-12-01T00:20:13.912381869Z
+triggerNotes: Earliest CI failure in 'unit-tests-1-of-1' (failure) at 2026-12-01T00:17:02Z; total 4 failed check(s) on commit fd4f814
+startedAt: 2026-12-01T02:20:53.094767691Z
+completedAt: 2026-12-01T02:43:43.306522747Z
 assignee: neumann-coder-bot
 status: Completed
 commitSHA: fd4f8148150f22077a8bbd1ad9c424cdd0d773f7
@@ -18,7 +18,7 @@ onStart:
         AI Factory started investigating CI check failures for this pull request.
 
         Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
-runName: ci-16861-fd4f814-1796082700
+runName: ci-16861-fd4f814-1796091619
 rule: ci
 recipe: care-ci
 apply: post-replies

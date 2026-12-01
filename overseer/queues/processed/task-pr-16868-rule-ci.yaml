@@ -4,21 +4,21 @@ number: 16868
 priority: medium
 phase: 3
 createdAt: 2026-11-30T23:01:18Z
-enqueuedAt: 2026-12-01T00:13:38.594846082Z
-triggerEventTime: 2026-12-01T00:04:26Z
+enqueuedAt: 2026-12-01T03:13:52.972166762Z
+triggerEventTime: 2026-12-01T03:06:07Z
 triggerReason: PRCheckFailed
-triggerNotes: Earliest CI failure in 'Validate PR Release Note' (failure) at 2026-12-01T00:04:26Z; total 1 failed check(s) on commit efaa37f
-startedAt: 2026-12-01T00:14:03.615735084Z
-completedAt: 2026-12-01T00:23:27.798666393Z
+triggerNotes: Earliest CI failure in 'tests-e2e-fixtures-dialogflowcx' (failure) at 2026-12-01T03:06:07Z; total 5 failed check(s) on commit 9e32e9a
+startedAt: 2026-12-01T03:14:13.237037074Z
+completedAt: 2026-12-01T03:41:18.693599258Z
 assignee: hopper-coder-bot
 status: Completed
-commitSHA: efaa37f6d13fe9ba1a24c2babed3457606a2d2d1
+commitSHA: 9e32e9a4f576f342e0d2df3eed833fa4a840604f
 onStart:
     comment: |-
         AI Factory started investigating CI check failures for this pull request.
 
         Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
-runName: ci-16868-efaa37f-1796084018
+runName: ci-16868-9e32e9a-1796094832
 rule: ci
 recipe: care-ci
 apply: post-replies
