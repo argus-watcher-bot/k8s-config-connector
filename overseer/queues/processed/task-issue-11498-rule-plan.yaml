@@ -1,0 +1,26 @@
+type: issue-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/11498
+number: 11498
+priority: medium
+phase: 3
+createdAt: 2026-07-08T15:38:53Z
+enqueuedAt: 2026-12-01T21:21:29.668745851Z
+triggerEventTime: 2026-11-24T21:21:56Z
+triggerReason: IssueLabeled
+triggerNotes: 'Issue #11498 created at 2026-07-08T15:38:53Z; trigger label ''overseer'' added by fkc1e100 at 2026-11-24T21:21:56Z'
+startedAt: 2026-12-01T21:21:44.001236231Z
+completedAt: 2026-12-01T22:00:18.158755788Z
+assignee: ada-coder-bot
+status: Completed
+onSuccess:
+    label:
+        - overseer/planned
+onFailure:
+    comment: Planning failed; apply the plan label again to retry.
+onEnd:
+    unlabel:
+        - overseer/plan
+runName: plan-11498-head-1796160089
+rule: plan
+recipe: plan
+apply: comment
