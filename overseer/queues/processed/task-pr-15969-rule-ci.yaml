@@ -4,21 +4,21 @@ number: 15969
 priority: medium
 phase: 3
 createdAt: 2026-11-18T00:10:57Z
-enqueuedAt: 2026-11-18T05:57:00.874271551Z
-triggerEventTime: 2026-11-18T05:52:03Z
+enqueuedAt: 2026-12-01T00:47:48.177788389Z
+triggerEventTime: 2026-12-01T00:41:41Z
 triggerReason: PRCheckFailed
-triggerNotes: Earliest CI failure in 'unit-tests-4-of-4' (failure) at 2026-11-18T05:52:03Z; total 1 failed check(s) on commit 85eb9e6
-startedAt: 2026-11-18T05:57:22.676664251Z
-completedAt: 2026-11-18T06:06:48.324429406Z
+triggerNotes: Earliest CI failure in 'fuzz-roundtrippers-2-of-8' (failure) at 2026-12-01T00:41:41Z; total 1 failed check(s) on commit 9f1d0c8
+startedAt: 2026-12-01T00:48:03.602180174Z
+completedAt: 2026-12-01T01:08:06.962224272Z
 assignee: lovelace-coder-bot
 status: Completed
-commitSHA: 85eb9e62f7d784f2bb345896ebbf2d6bad5ff7b4
+commitSHA: 9f1d0c815d339631315b404cc9222d146829fcd7
 onStart:
     comment: |-
         AI Factory started investigating CI check failures for this pull request.
 
         Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
-runName: ci-15969-85eb9e6-1794981420
+runName: ci-15969-9f1d0c8-1796086068
 rule: ci
 recipe: care-ci
 apply: post-replies
