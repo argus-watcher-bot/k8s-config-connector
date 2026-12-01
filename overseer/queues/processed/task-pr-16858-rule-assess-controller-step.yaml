@@ -4,16 +4,19 @@ number: 16858
 priority: medium
 phase: 1
 createdAt: 2026-11-30T21:21:35Z
-enqueuedAt: 2026-12-01T03:35:57.448609907Z
-triggerEventTime: 2026-12-01T02:07:58Z
+enqueuedAt: 2026-12-01T12:44:21.750973535Z
+triggerEventTime: 2026-12-01T11:58:36Z
 triggerReason: RuleDecided
-triggerNotes: The assess-controller-step rule decided to run on commit 3f79912
-startedAt: 2026-12-01T03:36:13.890471829Z
-completedAt: 2026-12-01T04:15:09.033370609Z
+triggerNotes: The assess-controller-step rule decided to run on commit bda7ed2
+startedAt: 2026-12-01T12:44:50.031925245Z
+completedAt: 2026-12-01T12:56:30.603285443Z
 assignee: hopper-coder-bot
 status: Completed
-commitSHA: 3f79912f2be15d9b57c80343d751e546fa8e5d9d
-runName: assess-controller-step-16858-3f79912-1796096157
+commitSHA: bda7ed26898ac1984a4eb4be29e5432207aeb8a6
+onStart:
+    unlabel:
+        - overseer/assessment/good
+runName: assess-controller-step-16858-bda7ed2-1796129061
 rule: assess-controller-step
 recipe: assess-controller
 apply: comment,label

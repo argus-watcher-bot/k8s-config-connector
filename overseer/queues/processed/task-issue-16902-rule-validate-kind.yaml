@@ -4,19 +4,19 @@ number: 16902
 priority: medium
 phase: 3
 createdAt: 2026-12-01T07:34:19Z
-enqueuedAt: 2026-12-01T10:36:26.542725482Z
+enqueuedAt: 2026-12-01T12:50:20.908394648Z
 triggerEventTime: 2026-12-01T08:06:33Z
 triggerReason: IssueLabeled
 triggerNotes: 'Issue #16902 created at 2026-12-01T07:34:19Z; trigger label ''overseer'' added by argus-watcher-bot at 2026-12-01T08:06:33Z'
-startedAt: 2026-12-01T10:36:29.634827816Z
-completedAt: 2026-12-01T10:41:49.720808145Z
+startedAt: 2026-12-01T12:50:23.911768299Z
+completedAt: 2026-12-01T13:07:16.980367616Z
 assignee: hopper-coder-bot
 status: Completed
 onStart:
     assign:
         - '{{bot}}'
     comment: AI Factory started validating this Kind against real GCP in a sandbox.
-runName: validate-kind-16902-head-1796121386
+runName: validate-kind-16902-head-1796129420
 rule: validate-kind
 recipe: validate-kind
 apply: open-pr
