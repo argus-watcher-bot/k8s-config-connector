@@ -1,0 +1,27 @@
+type: issue-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/16874
+number: 16874
+priority: medium
+phase: 3
+createdAt: 2026-12-01T00:03:13Z
+enqueuedAt: 2026-12-01T00:05:37.202056242Z
+triggerEventTime: 2026-12-01T00:03:15Z
+triggerReason: IssueLabeled
+triggerNotes: 'Issue #16874 created at 2026-12-01T00:03:13Z; trigger label ''overseer'' added by argus-watcher-bot at 2026-12-01T00:03:15Z'
+startedAt: 2026-12-01T00:05:53.971521754Z
+completedAt: 2026-12-01T00:45:52.17373118Z
+assignee: neumann-coder-bot
+status: Completed
+onStart:
+    assign:
+        - '{{bot}}'
+    unassign:
+        - argus-watcher-bot
+    comment: AI Factory started validating this Kind against real GCP in a sandbox.
+runName: validate-kind-16874-head-1796083537
+rule: validate-kind
+recipe: validate-kind
+apply: open-pr
+inputs:
+    draft: "false"
+prLabels: true
