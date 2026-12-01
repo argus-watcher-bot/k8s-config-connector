@@ -4,19 +4,20 @@ number: 16905
 priority: medium
 phase: 1
 createdAt: 2026-12-01T07:40:18Z
-enqueuedAt: 2026-12-01T08:42:50.220604886Z
-triggerEventTime: 2026-12-01T08:41:06Z
+enqueuedAt: 2026-12-01T11:44:23.334188563Z
+triggerEventTime: 2026-12-01T11:27:13Z
 triggerReason: PRCommentsAdded
-triggerNotes: Oldest unaddressed review by reviewbot-robot added at 2026-12-01T08:41:06Z (ID 6127704999) since last commit 4803b13 (committer date 2026-12-01T07:39:48Z)
-startedAt: 2026-12-01T08:43:20.521739239Z
-completedAt: 2026-12-01T08:50:18.433527923Z
+triggerNotes: Retrying the failed address-comments task (retry 1) on commit 84a12a0
+startedAt: 2026-12-01T11:44:51.46035478Z
+completedAt: 2026-12-01T11:45:45.382387942Z
 assignee: neumann-coder-bot
 status: Completed
-commitSHA: 4803b13e641ae65b87df0d60423e9e2546eef27f
+commitSHA: 84a12a018bd739c495a666900c56059cee4113d5
+retryCount: 1
 acknowledge: feedback
 onStart:
     comment: AI Factory started addressing review feedback for this pull request.
-runName: comments-16905-4803b13-1796114570
+runName: comments-16905-84a12a0-1796125463
 rule: comments
 recipe: care-comments
 apply: post-replies

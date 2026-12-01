@@ -4,30 +4,20 @@ number: 16905
 priority: medium
 phase: 1
 createdAt: 2026-12-01T07:40:18Z
-enqueuedAt: 2026-12-01T08:18:48.43185675Z
-triggerEventTime: 2026-12-01T08:12:48Z
+enqueuedAt: 2026-12-01T11:20:24.076354977Z
+triggerEventTime: 2026-12-01T11:16:38Z
 triggerReason: PRReadyForReview
-triggerNotes: Automated review triggered; all CI checks passed at 2026-12-01T08:12:48Z for commit 4803b13 (committer date 2026-12-01T07:39:48Z)
-startedAt: 2026-12-01T08:19:01.05063701Z
-completedAt: 2026-12-01T08:41:07.017640183Z
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-01T11:16:38Z for commit 84a12a0 (committer date 2026-12-01T10:39:39Z)
+startedAt: 2026-12-01T11:20:48.540755605Z
+completedAt: 2026-12-01T11:27:13.977474862Z
 assignee: neumann-coder-bot
 status: Completed
-commitSHA: 4803b13e641ae65b87df0d60423e9e2546eef27f
+commitSHA: 84a12a018bd739c495a666900c56059cee4113d5
 instructions:
-    - Use .gemini/skills/reviewgen-greenfield-controller/SKILL.md to conduct the review.
-    - '### KCC Greenfield Controller Auto-Review Results'
-    - '**Trigger criteria matched**: Yes'
-    - '**Post-Judgement, One-Shot Generation, & `static_config.go`**: Pass - (`judgement_queue.yaml` is triaged/resolved for `VertexAIStudy`, `apis/aiplatform/generate.sh` does NOT invoke `generate-controller` or `generate-fuzzer`, files have `// +generated:controller` and `// +generated:fuzzer`, `static_config.go` is up-to-date, and `VertexAIStudy` remains in `BLOCKED_KINDS`)'
-    - '**Client Creation & Reference Normalization**: Pass - (`gcp.NewVizierClient` and `common.NormalizeGreenfieldReferences` called first in `AdapterForObject`)'
-    - '**CompareGreenfieldSpec & Structured Reporting**: Pass - (`common.CompareGreenfieldSpec` and `structuredreporting.ReportDiff` used in `Update`)'
-    - '**LRO Wait & Mandatory Status Updates**: Pass - (Synchronous gRPC Create/Delete calls; status updated on create and update paths)'
-    - '**Fuzzer & Real-GCP Test Coverage**: Pass - (`vertexaistudy_fuzzer.generated.go` passes round-trip fuzzing, minimal and maximal fixtures recorded on real GCP with 7/7 HTTP lifecycle checks passing)'
-    - '#### Detailed Findings / Actions Required:'
-    - None. All Greenfield Step 2 controller criteria and invariants are satisfied.
-    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-16896/recipe-fix-20261201-060327-be38)</sub>"
+    - Use .gemini/skills/reviewgen-greenfield-mockgcp/SKILL.md to conduct the review.
 onStart:
     comment: AI Factory started reviewing this pull request in a sandbox.
-runName: review-16905-4803b13-1796113128
+runName: review-16905-84a12a0-1796124024
 rule: review
 recipe: review
 apply: submit-review
