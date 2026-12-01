@@ -4,21 +4,21 @@ number: 16917
 priority: medium
 phase: 3
 createdAt: 2026-12-01T13:47:41Z
-enqueuedAt: 2026-12-01T16:21:42.948823257Z
-triggerEventTime: 2026-12-01T16:18:01Z
+enqueuedAt: 2026-12-01T19:38:01.445921211Z
+triggerEventTime: 2026-12-01T19:35:35Z
 triggerReason: PRCheckFailed
-triggerNotes: Earliest CI failure in 'tests-e2e-fixtures-networkservices' (failure) at 2026-12-01T16:18:01Z; total 5 failed check(s) on commit 3b2916c
-startedAt: 2026-12-01T16:21:52.614141267Z
-completedAt: 2026-12-01T16:56:37.509717589Z
+triggerNotes: Earliest CI failure in 'test-mockgcp' (failure) at 2026-12-01T19:35:35Z; total 1 failed check(s) on commit 9e8d769
+startedAt: 2026-12-01T19:38:16.377641461Z
+completedAt: 2026-12-01T19:44:16.100949252Z
 assignee: hopper-coder-bot
 status: Completed
-commitSHA: 3b2916c4dd71c13b722268e88da00bc458d90131
+commitSHA: 9e8d769e18ce2fd39080c17c0bf4017ced459f14
 onStart:
     comment: |-
         AI Factory started investigating CI check failures for this pull request.
 
         Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
-runName: ci-16917-3b2916c-1796142102
+runName: ci-16917-9e8d769-1796153881
 rule: ci
 recipe: care-ci
 apply: post-replies
