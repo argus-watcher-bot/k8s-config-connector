@@ -4,18 +4,16 @@ number: 16878
 priority: medium
 phase: 1
 createdAt: 2026-12-01T00:56:22Z
-enqueuedAt: 2026-12-01T00:57:28.794424047Z
-triggerEventTime: 2026-12-01T00:56:53Z
+enqueuedAt: 2026-12-01T02:32:06.840498698Z
+triggerEventTime: 2026-12-01T01:58:13Z
 triggerReason: RuleDecided
 triggerNotes: The file-validate-bug rule decided to run on commit 2c75456
-startedAt: 2026-12-01T00:57:41.981453027Z
-completedAt: 2026-12-01T01:27:54.015299699Z
+startedAt: 2026-12-01T02:32:38.471812612Z
+completedAt: 2026-12-01T02:42:31.748715135Z
 assignee: hopper-coder-bot
-status: Failed
-error: 'exit status 1: step 4:ask: agent: prompt failed: RPC error [503]: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; falling back to another model: Post "http://127.0.0.1:49990/v1/sessions": EOF'
-engineUnavailable: true
+status: Completed
 commitSHA: 2c7545630a5a7c2773c78273aa3f53b0f1ae4edc
-runName: file-validate-bug-16878-2c75456-1796086648
+runName: file-validate-bug-16878-2c75456-1796092326
 rule: file-validate-bug
 recipe: file-validate-bug
 apply: open-issues

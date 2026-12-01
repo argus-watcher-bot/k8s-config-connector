@@ -1,0 +1,26 @@
+type: issue-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/16883
+number: 16883
+priority: medium
+phase: 3
+createdAt: 2026-12-01T02:56:10Z
+enqueuedAt: 2026-12-01T02:57:44.240144852Z
+triggerEventTime: 2026-12-01T02:56:12Z
+triggerReason: IssueLabeled
+triggerNotes: 'Issue #16883 created at 2026-12-01T02:56:10Z; trigger label ''overseer'' added by argus-watcher-bot at 2026-12-01T02:56:12Z'
+startedAt: 2026-12-01T02:57:57.690949939Z
+completedAt: 2026-12-01T03:17:16.017611171Z
+assignee: hopper-coder-bot
+status: Failed
+error: 'exit status 1: step 6:ask: agent: prompt failed: RPC error [503]: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; falling back to another model: Post "http://127.0.0.1:49990/v1/sessions": EOF'
+engineUnavailable: true
+onSuccess:
+    label:
+        - overseer/triaged
+    unlabel:
+        - overseer/triage
+        - overseer
+runName: greenfield-triage-16883-head-1796093864
+rule: greenfield-triage
+recipe: greenfield-triage
+apply: comment,label

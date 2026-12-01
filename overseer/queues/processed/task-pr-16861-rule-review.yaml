@@ -1,0 +1,30 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/16861
+number: 16861
+priority: medium
+phase: 1
+createdAt: 2026-11-30T22:13:18Z
+enqueuedAt: 2026-12-01T03:26:01.399297698Z
+triggerEventTime: 2026-12-01T03:19:23Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-01T03:19:23Z for commit 3ee3a4a (committer date 2026-12-01T02:42:55Z)
+startedAt: 2026-12-01T03:26:30.27882973Z
+completedAt: 2026-12-01T03:35:13.020056336Z
+assignee: neumann-coder-bot
+status: Completed
+commitSHA: 3ee3a4a485889efca088016da5f604550d2c566d
+instructions:
+    - Use .gemini/skills/reviewgen-brownfield-new-types/SKILL.md to conduct the review.
+    - '### KCC Auto-Review Results'
+    - '**Trigger criteria matched**: Yes'
+    - '**API Version Check**: Pass - `apis/identityplatform/v1alpha1/`, matching baseline CRD version `v1alpha1`'
+    - '**Go Type Pointers**: Pass - All optional scalar primitives are pointers; required primitives are values; slices are non-pointers'
+    - '**Schema Compatibility**: Pass - `dev/tasks/diff-crds --allow-status-external-ref-addition` reports empty diff'
+    - '**References/Identity**: Pass - `IdentityPlatformInboundSAMLConfigIdentity` and `IdentityPlatformInboundSAMLConfigRef` implemented and tested'
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-16855/recipe-care-ci-20261130-235226-b6ad)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-16861-3ee3a4a-1796095561
+rule: review
+recipe: review
+apply: submit-review
