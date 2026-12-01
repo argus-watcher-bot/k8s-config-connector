@@ -1,0 +1,32 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/16925
+number: 16925
+priority: medium
+phase: 1
+createdAt: 2026-12-01T20:05:23Z
+enqueuedAt: 2026-12-01T21:05:37.024257799Z
+triggerEventTime: 2026-12-01T21:04:57Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-01T21:04:57Z for commit 74d983f (committer date 2026-12-01T19:52:35Z)
+startedAt: 2026-12-01T21:05:53.927462339Z
+completedAt: 2026-12-01T21:12:34.206208781Z
+assignee: lovelace-coder-bot
+status: Completed
+commitSHA: 74d983f74632a19c716bac496ed5520f3fbfb8b5
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-controller/SKILL.md to conduct the review.
+    - '### KCC Greenfield Controller Auto-Review Results'
+    - '**Trigger criteria matched**: Yes'
+    - '**Post-Judgement, One-Shot Generation, & `static_config.go`**: Pass - (`judgement_queue.yaml` is resolved, `apis/vertexai/generate.sh` does NOT invoke `generate-controller` or `generate-fuzzer`, `static_config.go` is up-to-date, and `VertexAIFeatureGroup` remains in `BLOCKED_KINDS`)'
+    - '**Client Creation & Reference Normalization**: Pass - (`gcp.NewFeatureRegistryRESTClient` with `m.config.RESTClientOptions()` and `common.NormalizeReferences` called in `AdapterForObject`)'
+    - '**CompareGreenfieldSpec & Structured Reporting**: Pass - (`common.CompareGreenfieldSpec` and `structuredreporting.ReportDiff` used in `Update`)'
+    - '**LRO Wait & Mandatory Status Updates**: Pass - (LRO wait followed by `GetFeatureGroup`; status updated on both create and all update paths)'
+    - '**Fuzzer & Real-GCP Test Coverage**: Pass - (`vertexaifeaturegroup_fuzzer.go` passes 200 seeds, minimal and maximal fixtures recorded on real GCP with 7/7 HTTP lifecycle checks passing, authentic `_audit_probe.log` generated with `RECORD_AUDIT_PROBE=1`, and ratcheting enabled)'
+    - '#### Detailed Findings / Actions Required:'
+    - None. All Greenfield Step 2 controller criteria and invariants are satisfied.
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-16925-74d983f-1796159137
+rule: review
+recipe: review
+apply: submit-review
