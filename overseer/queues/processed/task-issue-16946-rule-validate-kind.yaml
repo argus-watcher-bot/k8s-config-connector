@@ -1,0 +1,25 @@
+type: issue-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/16946
+number: 16946
+priority: medium
+phase: 3
+createdAt: 2026-12-02T01:23:32Z
+enqueuedAt: 2026-12-02T01:32:34.032399318Z
+triggerEventTime: 2026-12-02T01:23:32Z
+triggerReason: IssueCreated
+triggerNotes: 'Issue #16946 created at 2026-12-02T01:23:32Z with trigger label ''overseer'''
+startedAt: 2026-12-02T01:32:44.32147674Z
+completedAt: 2026-12-02T02:14:34.939348313Z
+assignee: neumann-coder-bot
+status: Completed
+onStart:
+    assign:
+        - '{{bot}}'
+    comment: AI Factory started validating this Kind against real GCP in a sandbox.
+runName: validate-kind-16946-head-1796175154
+rule: validate-kind
+recipe: validate-kind
+apply: open-pr
+inputs:
+    draft: "false"
+prLabels: true
