@@ -1,0 +1,19 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/16944
+number: 16944
+priority: medium
+phase: 1
+createdAt: 2026-12-02T00:42:25Z
+enqueuedAt: 2026-12-02T00:48:33.937893321Z
+triggerEventTime: 2026-12-02T00:43:00Z
+triggerReason: RuleDecided
+triggerNotes: The file-validate-bug rule decided to run on commit 28f90ac
+startedAt: 2026-12-02T00:49:06.997982885Z
+completedAt: 2026-12-02T01:23:33.824493342Z
+assignee: hopper-coder-bot
+status: Completed
+commitSHA: 28f90ac8939d48761c81597bf4fc0ff434f65dee
+runName: file-validate-bug-16944-28f90ac-1796172513
+rule: file-validate-bug
+recipe: file-validate-bug
+apply: open-issues
