@@ -4,20 +4,20 @@ number: 16858
 priority: medium
 phase: 1
 createdAt: 2026-11-30T21:21:35Z
-enqueuedAt: 2026-12-02T03:36:06.739917568Z
-triggerEventTime: 2026-12-02T03:32:28Z
+enqueuedAt: 2026-12-02T06:15:09.543825676Z
+triggerEventTime: 2026-12-02T06:08:08Z
 triggerReason: PRReadyForReview
-triggerNotes: Automated review triggered; all CI checks passed at 2026-12-02T03:32:28Z for commit 91b85a1 (committer date 2026-12-02T02:44:04Z)
-startedAt: 2026-12-02T03:36:33.564640942Z
-completedAt: 2026-12-02T03:47:41.152541901Z
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-02T06:08:08Z for commit ce5926a (committer date 2026-12-02T04:46:10Z)
+startedAt: 2026-12-02T06:15:29.844694343Z
+completedAt: 2026-12-02T06:30:10.412200942Z
 assignee: hopper-coder-bot
 status: Completed
-commitSHA: 91b85a19c5790d8bf404557a97142e6a4c366d7e
+commitSHA: ce5926ab1e6715c8471c373c3505cddf31bccb26
 instructions:
-    - Use .gemini/skills/reviewgen-greenfield-mockgcp/SKILL.md to conduct the review.
+    - Use .gemini/skills/reviewgen-greenfield-release/SKILL.md to conduct the review.
 onStart:
     comment: AI Factory started reviewing this pull request in a sandbox.
-runName: review-16858-91b85a1-1796182566
+runName: review-16858-ce5926a-1796192109
 rule: review
 recipe: review
 apply: submit-review
