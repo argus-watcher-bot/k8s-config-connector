@@ -4,21 +4,21 @@ number: 16934
 priority: medium
 phase: 3
 createdAt: 2026-12-01T22:13:26Z
-enqueuedAt: 2026-12-02T08:31:18.635435301Z
-triggerEventTime: 2026-12-02T08:27:49Z
+enqueuedAt: 2026-12-02T19:51:13.625412883Z
+triggerEventTime: 2026-12-02T19:45:21Z
 triggerReason: PRCheckFailed
-triggerNotes: Earliest CI failure in 'unit-tests-1-of-4' (failure) at 2026-12-02T08:27:49Z; total 2 failed check(s) on commit c98a450
-startedAt: 2026-12-02T08:31:38.77635974Z
-completedAt: 2026-12-02T08:46:24.444255834Z
+triggerNotes: Earliest CI failure in 'unit-tests-1-of-4' (failure) at 2026-12-02T19:45:21Z; total 1 failed check(s) on commit add66a5
+startedAt: 2026-12-02T19:51:26.259127579Z
+completedAt: 2026-12-02T20:52:13.501116544Z
 assignee: hopper-coder-bot
 status: Completed
-commitSHA: c98a450f8fb03c923491b168d546cc80964e32ae
+commitSHA: add66a5f3d1e32dfda4ce8cda5037ef001af783d
 onStart:
     comment: |-
         AI Factory started investigating CI check failures for this pull request.
 
         Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
-runName: ci-16934-c98a450-1796200278
+runName: ci-16934-add66a5-1796241073
 rule: ci
 recipe: care-ci
 apply: post-replies

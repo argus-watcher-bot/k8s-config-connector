@@ -4,21 +4,21 @@ number: 14948
 priority: medium
 phase: 3
 createdAt: 2026-11-05T02:40:37Z
-enqueuedAt: 2026-11-10T20:46:08.878592314Z
-triggerEventTime: 2026-11-10T20:37:36Z
+enqueuedAt: 2026-12-02T19:15:12.296994465Z
+triggerEventTime: 2026-12-02T19:06:41Z
 triggerReason: PRCheckFailed
-triggerNotes: Earliest CI failure in 'unit-tests-1-of-4' (failure) at 2026-11-10T20:37:36Z; total 2 failed check(s) on commit f57c667
-startedAt: 2026-11-10T20:46:18.40231088Z
-completedAt: 2026-11-10T21:01:10.908822454Z
+triggerNotes: Earliest CI failure in 'tests-e2e-fixtures-translate' (failure) at 2026-12-02T19:06:41Z; total 5 failed check(s) on commit 0c9d7c3
+startedAt: 2026-12-02T19:15:30.780544434Z
+completedAt: 2026-12-02T19:21:04.004503527Z
 assignee: lovelace-coder-bot
 status: Completed
-commitSHA: f57c667604d591f32011b5e38b3566b35e240933
+commitSHA: 0c9d7c3264b28a054caaa45450f7c75e17f4ac2b
 onStart:
     comment: |-
         AI Factory started investigating CI check failures for this pull request.
 
         Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
-runName: ci-14948-f57c667-1794343568
+runName: ci-14948-0c9d7c3-1796238912
 rule: ci
 recipe: care-ci
 apply: post-replies
