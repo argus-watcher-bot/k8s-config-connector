@@ -4,16 +4,19 @@ number: 16437
 priority: medium
 phase: 1
 createdAt: 2026-11-25T04:13:46Z
-enqueuedAt: 2026-11-25T08:05:09.49227396Z
-triggerEventTime: 2026-11-25T07:33:17Z
+enqueuedAt: 2026-12-02T04:07:55.356547226Z
+triggerEventTime: 2026-12-02T03:52:03Z
 triggerReason: RuleDecided
-triggerNotes: The assess-release-step rule decided to run on commit 26fd3eb
-startedAt: 2026-11-25T08:05:39.269365818Z
-completedAt: 2026-11-25T08:13:54.539907298Z
+triggerNotes: The assess-release-step rule decided to run on commit 0ab172e
+startedAt: 2026-12-02T04:08:07.590075787Z
+completedAt: 2026-12-02T04:19:38.698966257Z
 assignee: hopper-coder-bot
 status: Completed
-commitSHA: 26fd3eb19d07e151e624d8a5c2a9aedba6f51169
-runName: assess-release-step-16437-26fd3eb-1795593909
+commitSHA: 0ab172e85457474f891dd5fbdc1733a961815127
+onStart:
+    unlabel:
+        - overseer/assessment/good
+runName: assess-release-step-16437-0ab172e-1796184475
 rule: assess-release-step
 recipe: assess-controller
 apply: comment,label
