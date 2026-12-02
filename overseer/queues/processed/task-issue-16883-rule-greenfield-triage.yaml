@@ -4,23 +4,21 @@ number: 16883
 priority: medium
 phase: 3
 createdAt: 2026-12-01T02:56:10Z
-enqueuedAt: 2026-12-01T02:57:44.240144852Z
-triggerEventTime: 2026-12-01T02:56:12Z
+enqueuedAt: 2026-12-02T19:27:03.894645235Z
+triggerEventTime: 2026-12-02T19:27:00Z
 triggerReason: IssueLabeled
-triggerNotes: 'Issue #16883 created at 2026-12-01T02:56:10Z; trigger label ''overseer'' added by argus-watcher-bot at 2026-12-01T02:56:12Z'
-startedAt: 2026-12-01T02:57:57.690949939Z
-completedAt: 2026-12-01T03:17:16.017611171Z
+triggerNotes: 'Issue #16883 created at 2026-12-01T02:56:10Z; trigger label ''overseer'' added by argus-watcher-bot at 2026-12-02T19:27:00Z'
+startedAt: 2026-12-02T19:27:21.97102456Z
+completedAt: 2026-12-02T19:35:48.537489964Z
 assignee: hopper-coder-bot
-status: Failed
-error: 'exit status 1: step 6:ask: agent: prompt failed: RPC error [503]: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; falling back to another model: Post "http://127.0.0.1:49990/v1/sessions": EOF'
-engineUnavailable: true
+status: Completed
 onSuccess:
     label:
         - overseer/triaged
     unlabel:
         - overseer/triage
         - overseer
-runName: greenfield-triage-16883-head-1796093864
+runName: greenfield-triage-16883-head-1796239623
 rule: greenfield-triage
 recipe: greenfield-triage
 apply: comment,label

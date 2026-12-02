@@ -1,0 +1,21 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/16233
+number: 16233
+priority: medium
+phase: 1
+createdAt: 2026-11-20T12:53:04Z
+enqueuedAt: 2026-12-02T19:39:12.074473134Z
+triggerEventTime: 2026-12-02T19:37:03Z
+triggerReason: PRCommentsAdded
+triggerNotes: Oldest unaddressed comment by barney-s added at 2026-12-02T19:37:03Z (ID 7356455862) since last commit b68deb2 (committer date 2026-11-20T16:20:51Z)
+startedAt: 2026-12-02T19:39:34.692412255Z
+assignee: ada-coder-bot
+status: Running
+commitSHA: b68deb20cba830fdb667faa3e6caaaa9b2107606
+acknowledge: feedback
+onStart:
+    comment: AI Factory started addressing review feedback for this pull request.
+runName: comments-16233-b68deb2-1796240352
+rule: comments
+recipe: care-comments
+apply: post-replies
