@@ -1,0 +1,24 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17017
+number: 17017
+priority: medium
+phase: 3
+createdAt: 2026-12-02T22:35:45Z
+enqueuedAt: 2026-12-03T07:10:19.514910263Z
+triggerEventTime: 2026-12-03T07:04:32Z
+triggerReason: PRCheckFailed
+triggerNotes: Earliest CI failure in 'smoketest-with-kind' (failure) at 2026-12-03T07:04:32Z; total 2 failed check(s) on commit eccb397
+startedAt: 2026-12-03T07:10:51.774903572Z
+completedAt: 2026-12-03T07:38:01.008368379Z
+assignee: neumann-coder-bot
+status: Completed
+commitSHA: eccb39792a3ebd2eb960e33d96044c65cd945e24
+onStart:
+    comment: |-
+        AI Factory started investigating CI check failures for this pull request.
+
+        Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
+runName: ci-17017-eccb397-1796281819
+rule: ci
+recipe: care-ci
+apply: post-replies
