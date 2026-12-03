@@ -4,19 +4,16 @@ number: 14948
 priority: medium
 phase: 1
 createdAt: 2026-11-05T02:40:37Z
-enqueuedAt: 2026-11-18T20:32:34.015671315Z
-triggerEventTime: 2026-11-18T19:38:17Z
+enqueuedAt: 2026-12-02T23:40:48.646359887Z
+triggerEventTime: 2026-12-02T23:19:00Z
 triggerReason: RuleDecided
-triggerNotes: The assess-controller-step rule decided to run on commit d4f3ca6
-startedAt: 2026-11-18T20:33:00.159784674Z
-completedAt: 2026-11-18T20:51:55.953951619Z
+triggerNotes: The assess-controller-step rule decided to run on commit 695d719
+startedAt: 2026-12-02T23:41:01.822449889Z
+completedAt: 2026-12-03T00:00:08.998136888Z
 assignee: lovelace-coder-bot
 status: Completed
-commitSHA: d4f3ca65d16fb3934c958d11556e61a87f50d479
-onStart:
-    unlabel:
-        - overseer/assessment/fair
-runName: assess-controller-step-14948-d4f3ca6-1795033954
+commitSHA: 695d719a149bbc1304f72f707f5e71163ad775f0
+runName: assess-controller-step-14948-695d719-1796254848
 rule: assess-controller-step
 recipe: assess-controller
 apply: comment,label
