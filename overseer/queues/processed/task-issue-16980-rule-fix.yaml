@@ -9,14 +9,14 @@ triggerEventTime: 2026-12-02T20:08:46Z
 triggerReason: IssueLabeled
 triggerNotes: 'Issue #16980 created at 2026-12-02T20:08:44Z; trigger label ''overseer'' added by argus-watcher-bot at 2026-12-02T20:08:46Z'
 startedAt: 2026-12-02T20:11:09.057815589Z
+completedAt: 2026-12-03T01:44:01.745192788Z
 assignee: ada-coder-bot
-status: Pending
+status: Completed
 onStart:
     assign:
         - '{{bot}}'
     comment: AI Factory started fixing this issue in a sandbox.
 runName: fix-16980-head-1796242245
-recovered: true
 rule: fix
 recipe: fix
 apply: open-pr
