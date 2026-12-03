@@ -4,21 +4,21 @@ number: 17035
 priority: medium
 phase: 3
 createdAt: 2026-12-03T01:43:58Z
-enqueuedAt: 2026-12-03T12:15:43.194789015Z
-triggerEventTime: 2026-12-03T12:13:47Z
+enqueuedAt: 2026-12-03T16:13:12.15234706Z
+triggerEventTime: 2026-12-03T16:03:03Z
 triggerReason: PRCheckFailed
-triggerNotes: Earliest CI failure in 'tests-e2e-fixtures-dialogflow' (failure) at 2026-12-03T12:13:47Z; total 1 failed check(s) on commit ccf3cab
-startedAt: 2026-12-03T12:15:52.630637089Z
-completedAt: 2026-12-03T12:42:39.075999296Z
+triggerNotes: Earliest CI failure in 'test-mockgcp' (failure) at 2026-12-03T16:03:03Z; total 1 failed check(s) on commit 1561a7b
+startedAt: 2026-12-03T16:13:36.329682592Z
+completedAt: 2026-12-03T16:37:18.631405075Z
 assignee: ada-coder-bot
 status: Completed
-commitSHA: ccf3cab77c725e14a619ed06534d9c6e2abdabcb
+commitSHA: 1561a7b230b948042b0adb5b9506285863827ec1
 onStart:
     comment: |-
         AI Factory started investigating CI check failures for this pull request.
 
         Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
-runName: ci-17035-ccf3cab-1796300143
+runName: ci-17035-1561a7b-1796314392
 rule: ci
 recipe: care-ci
 apply: post-replies
