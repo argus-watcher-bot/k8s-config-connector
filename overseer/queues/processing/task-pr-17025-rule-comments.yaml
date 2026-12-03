@@ -1,0 +1,21 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17025
+number: 17025
+priority: medium
+phase: 1
+createdAt: 2026-12-03T00:07:08Z
+enqueuedAt: 2026-12-03T18:45:22.585804895Z
+triggerEventTime: 2026-12-03T18:44:39Z
+triggerReason: PRCommentsAdded
+triggerNotes: Oldest unaddressed inline review comment by anhdle-sso added at 2026-12-03T18:44:39Z (ID 4789634915) since last commit e4ad58c (committer date 2026-12-03T06:51:00Z)
+startedAt: 2026-12-03T18:45:35.383672858Z
+assignee: ada-coder-bot
+status: Running
+commitSHA: e4ad58c37cd15c3ae194267926d09f3517133e91
+acknowledge: feedback
+onStart:
+    comment: AI Factory started addressing review feedback for this pull request.
+runName: comments-17025-e4ad58c-1796323522
+rule: comments
+recipe: care-comments
+apply: post-replies
