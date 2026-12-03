@@ -4,22 +4,21 @@ number: 17035
 priority: medium
 phase: 3
 createdAt: 2026-12-03T01:43:58Z
-enqueuedAt: 2026-12-03T10:13:49.956807012Z
-triggerEventTime: 2026-12-03T10:09:53Z
+enqueuedAt: 2026-12-03T12:15:43.194789015Z
+triggerEventTime: 2026-12-03T12:13:47Z
 triggerReason: PRCheckFailed
-triggerNotes: Earliest CI failure in 'test-mockgcp' (failure) at 2026-12-03T10:09:53Z; total 1 failed check(s) on commit 8d3b379
-startedAt: 2026-12-03T10:14:17.026291147Z
-completedAt: 2026-12-03T10:14:57.937000393Z
+triggerNotes: Earliest CI failure in 'tests-e2e-fixtures-dialogflow' (failure) at 2026-12-03T12:13:47Z; total 1 failed check(s) on commit ccf3cab
+startedAt: 2026-12-03T12:15:52.630637089Z
+completedAt: 2026-12-03T12:42:39.075999296Z
 assignee: ada-coder-bot
-status: Failed
-error: 'exit status 1: running recipe: task failed with exit code 137'
-commitSHA: 8d3b379b9ec549e44da2d5a39f5e9e7c63cea5e2
+status: Completed
+commitSHA: ccf3cab77c725e14a619ed06534d9c6e2abdabcb
 onStart:
     comment: |-
         AI Factory started investigating CI check failures for this pull request.
 
         Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
-runName: ci-17035-8d3b379-1796292829
+runName: ci-17035-ccf3cab-1796300143
 rule: ci
 recipe: care-ci
 apply: post-replies
