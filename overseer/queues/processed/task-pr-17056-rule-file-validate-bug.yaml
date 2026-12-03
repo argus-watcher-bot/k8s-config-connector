@@ -1,0 +1,19 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17056
+number: 17056
+priority: medium
+phase: 1
+createdAt: 2026-12-03T08:29:16Z
+enqueuedAt: 2026-12-03T08:33:46.183915794Z
+triggerEventTime: 2026-12-03T08:29:55Z
+triggerReason: RuleDecided
+triggerNotes: The file-validate-bug rule decided to run on commit 304048b
+startedAt: 2026-12-03T08:34:17.988592378Z
+completedAt: 2026-12-03T08:47:29.538470498Z
+assignee: lovelace-coder-bot
+status: Completed
+commitSHA: 304048b9d377caba93463937ade7f2befac59634
+runName: file-validate-bug-17056-304048b-1796286826
+rule: file-validate-bug
+recipe: file-validate-bug
+apply: open-issues

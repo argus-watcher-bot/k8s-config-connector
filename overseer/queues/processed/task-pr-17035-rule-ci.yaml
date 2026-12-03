@@ -4,21 +4,22 @@ number: 17035
 priority: medium
 phase: 3
 createdAt: 2026-12-03T01:43:58Z
-enqueuedAt: 2026-12-03T02:28:30.702032001Z
-triggerEventTime: 2026-12-03T02:24:26Z
+enqueuedAt: 2026-12-03T10:13:49.956807012Z
+triggerEventTime: 2026-12-03T10:09:53Z
 triggerReason: PRCheckFailed
-triggerNotes: Earliest CI failure in 'test-fuzz-random-mappers' (failure) at 2026-12-03T02:24:26Z; total 1 failed check(s) on commit 46bf74e
-startedAt: 2026-12-03T02:28:48.41622251Z
-completedAt: 2026-12-03T03:00:44.109904736Z
+triggerNotes: Earliest CI failure in 'test-mockgcp' (failure) at 2026-12-03T10:09:53Z; total 1 failed check(s) on commit 8d3b379
+startedAt: 2026-12-03T10:14:17.026291147Z
+completedAt: 2026-12-03T10:14:57.937000393Z
 assignee: ada-coder-bot
-status: Completed
-commitSHA: 46bf74e4cef2ffdcd77286de8504cdb288976f38
+status: Failed
+error: 'exit status 1: running recipe: task failed with exit code 137'
+commitSHA: 8d3b379b9ec549e44da2d5a39f5e9e7c63cea5e2
 onStart:
     comment: |-
         AI Factory started investigating CI check failures for this pull request.
 
         Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
-runName: ci-17035-46bf74e-1796264910
+runName: ci-17035-8d3b379-1796292829
 rule: ci
 recipe: care-ci
 apply: post-replies

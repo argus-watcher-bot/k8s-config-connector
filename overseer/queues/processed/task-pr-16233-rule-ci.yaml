@@ -4,21 +4,21 @@ number: 16233
 priority: medium
 phase: 3
 createdAt: 2026-11-20T12:53:04Z
-enqueuedAt: 2026-12-03T06:28:29.39237448Z
-triggerEventTime: 2026-12-03T06:17:01Z
+enqueuedAt: 2026-12-03T10:13:53.037007978Z
+triggerEventTime: 2026-12-03T10:05:42Z
 triggerReason: PRCheckFailed
-triggerNotes: Earliest CI failure in 'unit-tests-2-of-4' (failure) at 2026-12-03T06:17:01Z; total 2 failed check(s) on commit 34ebaf1
-startedAt: 2026-12-03T06:28:56.185360043Z
-completedAt: 2026-12-03T07:08:34.127259955Z
+triggerNotes: Earliest CI failure in 'tests-e2e-fixtures-recaptchaenterprise' (failure) at 2026-12-03T10:05:42Z; total 5 failed check(s) on commit 390940b
+startedAt: 2026-12-03T10:14:22.50547213Z
+completedAt: 2026-12-03T10:32:18.809626031Z
 assignee: ada-coder-bot
 status: Completed
-commitSHA: 34ebaf1b6b1f61425029451269482e70f75c5729
+commitSHA: 390940b3e6ffc898e024e0eeafedfceee137222d
 onStart:
     comment: |-
         AI Factory started investigating CI check failures for this pull request.
 
         Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
-runName: ci-16233-34ebaf1-1796279309
+runName: ci-16233-390940b-1796292833
 rule: ci
 recipe: care-ci
 apply: post-replies
