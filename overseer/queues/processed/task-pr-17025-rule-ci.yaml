@@ -4,20 +4,21 @@ number: 17025
 priority: medium
 phase: 3
 createdAt: 2026-12-03T00:07:08Z
-enqueuedAt: 2026-12-03T00:16:47.1058852Z
-triggerEventTime: 2026-12-03T00:08:50Z
+enqueuedAt: 2026-12-03T02:06:29.692332311Z
+triggerEventTime: 2026-12-03T02:00:34Z
 triggerReason: PRCheckFailed
-triggerNotes: Earliest CI failure in 'Validate PR Release Note' (failure) at 2026-12-03T00:08:50Z; total 1 failed check(s) on commit d89a81f
-startedAt: 2026-12-03T00:16:59.796328027Z
+triggerNotes: Earliest CI failure in 'Validate PR Release Note' (failure) at 2026-12-03T02:00:34Z; total 1 failed check(s) on commit 81da92f
+startedAt: 2026-12-03T02:06:55.295041189Z
+completedAt: 2026-12-03T02:24:34.949190143Z
 assignee: ada-coder-bot
-status: Running
-commitSHA: d89a81f8d51c3f41e4e66a011d81a1a2b6521fba
+status: Completed
+commitSHA: 81da92ff3c4a3f0913503d26e9a957b052211af3
 onStart:
     comment: |-
         AI Factory started investigating CI check failures for this pull request.
 
         Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
-runName: ci-17025-d89a81f-1796257007
+runName: ci-17025-81da92f-1796263589
 rule: ci
 recipe: care-ci
 apply: post-replies
