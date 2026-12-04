@@ -4,20 +4,20 @@ number: 17162
 priority: medium
 phase: 1
 createdAt: 2026-12-04T07:47:15Z
-enqueuedAt: 2026-12-04T10:31:41.703865141Z
-triggerEventTime: 2026-12-04T10:27:13Z
+enqueuedAt: 2026-12-04T18:07:19.24035967Z
+triggerEventTime: 2026-12-04T18:03:48Z
 triggerReason: RuleDecided
-triggerNotes: The assess-types-judgement rule decided to run on commit 53d6d89
-startedAt: 2026-12-04T10:32:08.187681096Z
-completedAt: 2026-12-04T10:42:33.898028508Z
+triggerNotes: The assess-types-judgement rule decided to run on commit 71db237
+startedAt: 2026-12-04T18:07:40.287931189Z
+completedAt: 2026-12-04T18:15:26.72555372Z
 assignee: lovelace-coder-bot
 status: Completed
-commitSHA: 53d6d89bf89f7861d7c824da74edd608b0d74d02
+commitSHA: 71db237c893bc689f4992a85cc983b0b9e43614b
 onStart:
     unlabel:
         - overseer/assessment/poor
         - overseer/needs-human
-runName: assess-types-judgement-17162-53d6d89-1796380301
+runName: assess-types-judgement-17162-71db237-1796407639
 rule: assess-types-judgement
 recipe: assess-types-judgement
 apply: comment,label
