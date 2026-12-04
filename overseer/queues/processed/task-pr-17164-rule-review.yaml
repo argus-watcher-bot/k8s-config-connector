@@ -1,0 +1,33 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17164
+number: 17164
+priority: medium
+phase: 1
+createdAt: 2026-12-04T08:54:13Z
+enqueuedAt: 2026-12-04T11:39:52.409411617Z
+triggerEventTime: 2026-12-04T11:38:06Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-04T11:38:06Z for commit 698244e (committer date 2026-12-04T10:37:12Z)
+startedAt: 2026-12-04T11:40:14.114236606Z
+completedAt: 2026-12-04T11:55:33.459377084Z
+assignee: lovelace-coder-bot
+status: Completed
+commitSHA: 698244e99fb60efbf7c8b244e4c67c1fe64ced6f
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-new-types/SKILL.md to conduct the review.
+    - '### KCC Greenfield Step 1 (Prepopulate) Auto-Review Results'
+    - '**Trigger criteria matched**: Yes'
+    - '**`generate.sh` & Flags Check**: Pass - (`generate-types --prepopulate-resource`, `generate-identity`, `generate-mapper --prepopulate-resource`, and no `--allow-non-ga-proto`)'
+    - '**Judgement Queue Open Check**: Pass - (`apis/run/judgement_queue.yaml` has `untriaged-bulk-generation` with `status: open` and no premature manual resolutions)'
+    - '**Mechanical Output & Idempotency**: Pass - (`./apis/run/generate.sh` produces zero diff and `runinstance_types.go` was not hand-edited)'
+    - '**Release Bundle Blocklist (`BLOCKED_KINDS`)**: Pass - (`RunInstance` added in strict alphabetical order to `BLOCKED_KINDS` in `dev/tasks/build-release-bundle`)'
+    - '**Mapper Compilation & `apichecks`**: Pass - (`apis/run/...` and `pkg/controller/direct/run/...` build cleanly and `tests/apichecks/...` passes without unauthorized exception edits)'
+    - '#### Detailed Findings / Actions Required:'
+    - None. All Greenfield Step 1a prepopulate requirements and invariants are satisfied.
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17152/recipe-fix-20261204-080609-69c7)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-17164-698244e-1796384392
+rule: review
+recipe: review
+apply: submit-review
