@@ -1,0 +1,25 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17102
+number: 17102
+priority: medium
+phase: 3
+createdAt: 2026-12-04T00:46:57Z
+enqueuedAt: 2026-12-04T00:56:24.403090473Z
+triggerEventTime: 2026-12-04T00:50:31Z
+triggerReason: PRCheckFailed
+triggerNotes: Earliest CI failure in 'Validate PR Release Note' (failure) at 2026-12-04T00:50:31Z; total 1 failed check(s) on commit 44da747
+startedAt: 2026-12-04T00:56:51.954875755Z
+completedAt: 2026-12-04T01:13:57.750177475Z
+assignee: daedalus-agent-bot
+status: Failed
+error: 'exit status 1: applying the Change for https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17102: rerunning run 47238687242: POST https://api.github.com/repos/GoogleCloudPlatform/k8s-config-connector/actions/runs/47238687242/rerun-failed-jobs: 403 Must have admin rights to Repository. []'
+commitSHA: 44da747f7f79e7d0a880f7846e555c75ff060637
+onStart:
+    comment: |-
+        AI Factory started investigating CI check failures for this pull request.
+
+        Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
+runName: ci-17102-44da747-1796345784
+rule: ci
+recipe: care-ci
+apply: post-replies
