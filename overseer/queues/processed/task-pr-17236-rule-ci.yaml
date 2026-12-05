@@ -4,21 +4,21 @@ number: 17236
 priority: medium
 phase: 3
 createdAt: 2026-12-05T13:52:52Z
-enqueuedAt: 2026-12-05T14:12:51.587494351Z
-triggerEventTime: 2026-12-05T14:06:22Z
+enqueuedAt: 2026-12-05T15:44:54.35406446Z
+triggerEventTime: 2026-12-05T15:42:34Z
 triggerReason: PRCheckFailed
-triggerNotes: Earliest CI failure in 'unit-tests-4-of-4' (failure) at 2026-12-05T14:06:22Z; total 2 failed check(s) on commit affab4f
-startedAt: 2026-12-05T14:13:02.083827224Z
-completedAt: 2026-12-05T14:47:53.60846917Z
+triggerNotes: Earliest CI failure in 'validate-generated-files' (failure) at 2026-12-05T15:42:34Z; total 2 failed check(s) on commit ff3dbdb
+startedAt: 2026-12-05T15:45:19.011340493Z
+completedAt: 2026-12-05T18:05:38.311889355Z
 assignee: neumann-coder-bot
 status: Completed
-commitSHA: affab4f9ba7477421ac0807ef7e30876005a4266
+commitSHA: ff3dbdb1f878846a686f79ec92beb47cabf30132
 onStart:
     comment: |-
         AI Factory started investigating CI check failures for this pull request.
 
         Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
-runName: ci-17236-affab4f-1796479971
+runName: ci-17236-ff3dbdb-1796485494
 rule: ci
 recipe: care-ci
 apply: post-replies
