@@ -1,0 +1,23 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17236
+number: 17236
+priority: medium
+phase: 3
+createdAt: 2026-12-05T13:52:52Z
+enqueuedAt: 2026-12-05T15:44:54.35406446Z
+triggerEventTime: 2026-12-05T15:42:34Z
+triggerReason: PRCheckFailed
+triggerNotes: Earliest CI failure in 'validate-generated-files' (failure) at 2026-12-05T15:42:34Z; total 2 failed check(s) on commit ff3dbdb
+startedAt: 2026-12-05T15:45:19.011340493Z
+assignee: neumann-coder-bot
+status: Running
+commitSHA: ff3dbdb1f878846a686f79ec92beb47cabf30132
+onStart:
+    comment: |-
+        AI Factory started investigating CI check failures for this pull request.
+
+        Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
+runName: ci-17236-ff3dbdb-1796485494
+rule: ci
+recipe: care-ci
+apply: post-replies

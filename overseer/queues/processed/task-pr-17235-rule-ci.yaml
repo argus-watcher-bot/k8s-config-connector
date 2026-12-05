@@ -4,21 +4,21 @@ number: 17235
 priority: medium
 phase: 3
 createdAt: 2026-12-05T12:29:50Z
-enqueuedAt: 2026-12-05T12:41:09.196473276Z
-triggerEventTime: 2026-12-05T12:35:30Z
+enqueuedAt: 2026-12-05T15:20:53.311981086Z
+triggerEventTime: 2026-12-05T15:18:54Z
 triggerReason: PRCheckFailed
-triggerNotes: Earliest CI failure in 'tests-e2e-fixtures-managedidentities' (failure) at 2026-12-05T12:35:30Z; total 5 failed check(s) on commit 500d856
-startedAt: 2026-12-05T12:41:27.40172457Z
-completedAt: 2026-12-05T12:49:01.924679786Z
+triggerNotes: Earliest CI failure in 'unit-tests-4-of-4' (failure) at 2026-12-05T15:18:54Z; total 2 failed check(s) on commit ee260d8
+startedAt: 2026-12-05T15:21:02.460128795Z
+completedAt: 2026-12-05T15:33:16.61022242Z
 assignee: ada-coder-bot
 status: Completed
-commitSHA: 500d85689286e07fb40e47b7e284895d7a9b59a6
+commitSHA: ee260d86639e3a01653008fabc4782ae8fdacbd6
 onStart:
     comment: |-
         AI Factory started investigating CI check failures for this pull request.
 
         Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
-runName: ci-17235-500d856-1796474469
+runName: ci-17235-ee260d8-1796484053
 rule: ci
 recipe: care-ci
 apply: post-replies
