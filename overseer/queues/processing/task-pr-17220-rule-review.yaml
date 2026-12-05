@@ -1,0 +1,32 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17220
+number: 17220
+priority: medium
+phase: 1
+createdAt: 2026-12-05T05:49:40Z
+enqueuedAt: 2026-12-05T06:36:02.379743512Z
+triggerEventTime: 2026-12-05T06:35:14Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-05T06:35:14Z for commit 2803648 (committer date 2026-12-05T05:38:25Z)
+startedAt: 2026-12-05T06:36:22.420118433Z
+assignee: lovelace-coder-bot
+status: Running
+commitSHA: 2803648f8fc72c51e1aba2ea1ef180b44ee3aa77
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-new-types/SKILL.md to conduct the review.
+    - '### KCC Greenfield Step 1 (Prepopulate) Auto-Review Results'
+    - '**Trigger criteria matched**: Yes'
+    - '**`generate.sh` & Flags Check**: Pass - (`generate-types --prepopulate-resource`, `generate-identity`, `generate-mapper --prepopulate-resource`, and no `--allow-non-ga-proto`)'
+    - '**Judgement Queue Open Check**: Pass - (`apis/advisorynotifications/judgement_queue.yaml` has `untriaged-bulk-generation` with `status: open` and no premature manual resolutions)'
+    - '**Mechanical Output & Idempotency**: Pass - (`./apis/advisorynotifications/generate.sh` produces zero diff and `advisorynotificationssettings_types.go` was not hand-edited)'
+    - '**Release Bundle Blocklist (`BLOCKED_KINDS`)**: Pass - (`AdvisoryNotificationsSettings` added in alphabetical order to `BLOCKED_KINDS` in `dev/tasks/build-release-bundle`)'
+    - '**Mapper Compilation & `apichecks`**: Pass - (`apis/advisorynotifications/...` and `pkg/controller/direct/advisorynotifications/...` build cleanly and `tests/apichecks/...` passes without unauthorized exception edits)'
+    - '#### Detailed Findings / Actions Required:'
+    - None. All Greenfield Step 1a prepopulate requirements and invariants are satisfied.
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17151/recipe-fix-20261205-050756-833f)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-17220-2803648-1796452562
+rule: review
+recipe: review
+apply: submit-review
