@@ -4,21 +4,21 @@ number: 15199
 priority: medium
 phase: 3
 createdAt: 2026-11-07T00:29:19Z
-enqueuedAt: 2026-12-05T09:05:32.767839595Z
-triggerEventTime: 2026-12-05T09:01:40Z
+enqueuedAt: 2026-12-05T15:08:48.981167095Z
+triggerEventTime: 2026-12-05T15:02:48Z
 triggerReason: PRCheckFailed
-triggerNotes: Earliest CI failure in 'test-mockgcp' (failure) at 2026-12-05T09:01:40Z; total 1 failed check(s) on commit 01ee4f4
-startedAt: 2026-12-05T09:05:59.162557288Z
-completedAt: 2026-12-05T09:11:28.774059225Z
+triggerNotes: Earliest CI failure in 'test-mockgcp' (failure) at 2026-12-05T15:02:48Z; total 1 failed check(s) on commit c754da3
+startedAt: 2026-12-05T15:09:21.739588053Z
+completedAt: 2026-12-05T15:46:37.697174115Z
 assignee: lovelace-coder-bot
 status: Completed
-commitSHA: 01ee4f42a9e8b66b794212dbbfabec1302d19251
+commitSHA: c754da340c5b2bbe11873b891ff191be86095db6
 onStart:
     comment: |-
         AI Factory started investigating CI check failures for this pull request.
 
         Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
-runName: ci-15199-01ee4f4-1796461532
+runName: ci-15199-c754da3-1796483328
 rule: ci
 recipe: care-ci
 apply: post-replies
