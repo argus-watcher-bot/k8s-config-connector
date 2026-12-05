@@ -1,0 +1,24 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17198
+number: 17198
+priority: medium
+phase: 1
+createdAt: 2026-12-05T00:25:57Z
+enqueuedAt: 2026-12-05T01:23:50.662384428Z
+triggerEventTime: 2026-12-05T01:14:17Z
+triggerReason: RuleDecided
+triggerNotes: The merge-validate-kind rule decided to run on commit 46c8f79
+startedAt: 2026-12-05T01:24:04.783307641Z
+completedAt: 2026-12-05T01:31:29.943762422Z
+assignee: neumann-coder-bot
+status: Completed
+commitSHA: 46c8f790b607a224e23f163c50d6ab4001109199
+runName: merge-validate-kind-17198-46c8f79-1796433830
+rule: merge-validate-kind
+recipe: merge
+inputs:
+    message: |
+        /lgtm
+        /approve
+
+        Approved for merge by the overseer: this validation PR meets the criteria for approval - its clean re-run passed every check (graded good by validate-kind), it changes only its Kind's hack/manual-validate files, its checks are green, and it is mergeable.
