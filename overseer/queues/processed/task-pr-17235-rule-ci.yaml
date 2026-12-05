@@ -1,0 +1,24 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17235
+number: 17235
+priority: medium
+phase: 3
+createdAt: 2026-12-05T12:29:50Z
+enqueuedAt: 2026-12-05T12:41:09.196473276Z
+triggerEventTime: 2026-12-05T12:35:30Z
+triggerReason: PRCheckFailed
+triggerNotes: Earliest CI failure in 'tests-e2e-fixtures-managedidentities' (failure) at 2026-12-05T12:35:30Z; total 5 failed check(s) on commit 500d856
+startedAt: 2026-12-05T12:41:27.40172457Z
+completedAt: 2026-12-05T12:49:01.924679786Z
+assignee: ada-coder-bot
+status: Completed
+commitSHA: 500d85689286e07fb40e47b7e284895d7a9b59a6
+onStart:
+    comment: |-
+        AI Factory started investigating CI check failures for this pull request.
+
+        Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
+runName: ci-17235-500d856-1796474469
+rule: ci
+recipe: care-ci
+apply: post-replies
