@@ -1,0 +1,23 @@
+type: issue-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/2894
+number: 2894
+priority: medium
+phase: 3
+createdAt: 2024-10-10T11:43:09Z
+enqueuedAt: 2026-12-05T07:39:33.162919261Z
+triggerEventTime: 2024-10-10T11:43:09Z
+triggerReason: IssueCreated
+triggerNotes: 'Issue #2894 created at 2024-10-10T11:43:09Z with trigger label ''overseer'''
+startedAt: 2026-12-05T07:39:52.865608794Z
+completedAt: 2026-12-05T07:52:08.759068396Z
+assignee: neumann-coder-bot
+status: Completed
+onSuccess:
+    label:
+        - overseer/triaged
+    unlabel:
+        - overseer/triage
+runName: issue-triage-2894-head-1796456373
+rule: issue-triage
+recipe: issue-triage
+apply: comment,label
