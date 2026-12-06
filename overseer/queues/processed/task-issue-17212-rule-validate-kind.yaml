@@ -4,21 +4,19 @@ number: 17212
 priority: medium
 phase: 3
 createdAt: 2026-12-05T04:41:45Z
-enqueuedAt: 2026-12-05T04:44:01.722522528Z
+enqueuedAt: 2026-12-06T09:58:12.278087498Z
 triggerEventTime: 2026-12-05T04:41:47Z
 triggerReason: IssueLabeled
 triggerNotes: 'Issue #17212 created at 2026-12-05T04:41:45Z; trigger label ''overseer'' added by argus-watcher-bot at 2026-12-05T04:41:47Z'
-startedAt: 2026-12-05T04:44:06.48981156Z
-completedAt: 2026-12-05T05:13:05.08802186Z
+startedAt: 2026-12-06T09:58:38.495703767Z
+completedAt: 2026-12-06T10:07:56.014343805Z
 assignee: neumann-coder-bot
 status: Completed
 onStart:
     assign:
         - '{{bot}}'
-    unassign:
-        - argus-watcher-bot
     comment: AI Factory started validating this Kind against real GCP in a sandbox.
-runName: validate-kind-17212-head-1796445841
+runName: validate-kind-17212-head-1796551092
 rule: validate-kind
 recipe: validate-kind
 apply: open-pr
