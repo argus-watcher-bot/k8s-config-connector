@@ -1,0 +1,26 @@
+type: issue-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/338
+number: 338
+priority: medium
+phase: 3
+createdAt: 2020-12-07T20:29:47Z
+enqueuedAt: 2026-12-06T21:17:23.13896167Z
+triggerEventTime: 2020-12-07T20:29:47Z
+triggerReason: IssueCreated
+triggerNotes: 'Issue #338 created at 2020-12-07T20:29:47Z with trigger label ''overseer'''
+startedAt: 2026-12-06T21:17:37.46918449Z
+completedAt: 2026-12-06T21:32:08.948316429Z
+assignee: lovelace-coder-bot
+status: Completed
+onSuccess:
+    label:
+        - overseer/planned
+onFailure:
+    comment: Planning failed; apply the plan label again to retry.
+onEnd:
+    unlabel:
+        - overseer/plan
+runName: plan-338-head-1796591843
+rule: plan
+recipe: plan
+apply: comment

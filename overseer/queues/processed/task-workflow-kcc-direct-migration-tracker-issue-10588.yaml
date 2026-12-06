@@ -4,17 +4,18 @@ number: 10588
 priority: medium
 phase: 4
 createdAt: 2026-06-20T16:03:35Z
-enqueuedAt: 2026-12-06T19:53:42.666706869Z
-triggerEventTime: 2026-12-06T19:47:36Z
+enqueuedAt: 2026-12-06T20:32:47.331049549Z
+triggerEventTime: 2026-12-06T20:27:57Z
 triggerReason: LinkedIssueClosed
-triggerNotes: 'Linked issue #340 was closed'
-startedAt: 2026-12-06T19:53:58.995505578Z
-completedAt: 2026-12-06T19:59:24.423009884Z
+triggerNotes: 'Linked issue #362 was closed'
+startedAt: 2026-12-06T20:33:12.692415814Z
+completedAt: 2026-12-06T20:33:47.693601282Z
 assignee: daedalus-agent-bot
-status: Completed
+status: Failed
+error: 'exit status 1: running recipe: task failed with exit code 137'
 agentFile: https://raw.githubusercontent.com/gke-labs/gemini-for-kubernetes-development/refs/heads/main/.agents/workflows/kcc-direct-migration-tracker.txt
 sessionId: issue-10588
 onStart:
     assign:
         - '{{bot}}'
-runName: agent-10588-1796586822
+runName: agent-10588-1796589167
