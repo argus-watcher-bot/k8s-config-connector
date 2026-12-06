@@ -1,0 +1,24 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17254
+number: 17254
+priority: medium
+phase: 1
+createdAt: 2026-12-06T04:15:20Z
+enqueuedAt: 2026-12-06T07:24:44.19965348Z
+triggerEventTime: 2026-12-06T05:16:19Z
+triggerReason: RuleDecided
+triggerNotes: The auto-merge rule decided to run on commit 642c693
+startedAt: 2026-12-06T07:25:17.783120357Z
+completedAt: 2026-12-06T07:25:46.289626447Z
+assignee: factorybot-robot
+status: Completed
+commitSHA: 642c693a921f976f4b536ee7ea1cd2a3704efb0c
+runName: auto-merge-17254-642c693-1796541884
+rule: auto-merge
+recipe: merge
+inputs:
+    message: |
+        /lgtm
+        /approve
+
+        Approved for merge by the overseer: this PR is opted in to auto-merge, was reviewed at its head with no changes requested, is graded good, its checks are green, and it is mergeable.
