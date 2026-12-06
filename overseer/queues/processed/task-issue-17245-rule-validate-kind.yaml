@@ -9,8 +9,9 @@ triggerEventTime: 2026-12-06T00:05:35Z
 triggerReason: IssueLabeled
 triggerNotes: 'Issue #17245 created at 2026-12-06T00:05:34Z; trigger label ''overseer'' added by argus-watcher-bot at 2026-12-06T00:05:35Z'
 startedAt: 2026-12-06T00:07:42.30425673Z
+completedAt: 2026-12-06T01:58:51.334884158Z
 assignee: hopper-coder-bot
-status: Pending
+status: Completed
 onStart:
     assign:
         - '{{bot}}'
@@ -18,7 +19,6 @@ onStart:
         - argus-watcher-bot
     comment: AI Factory started validating this Kind against real GCP in a sandbox.
 runName: validate-kind-17245-head-1796515661
-recovered: true
 rule: validate-kind
 recipe: validate-kind
 apply: open-pr
