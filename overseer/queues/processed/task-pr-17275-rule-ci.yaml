@@ -4,21 +4,21 @@ number: 17275
 priority: medium
 phase: 3
 createdAt: 2026-12-07T11:16:26Z
-enqueuedAt: 2026-12-07T11:26:05.041749826Z
-triggerEventTime: 2026-12-07T11:21:31Z
+enqueuedAt: 2026-12-07T19:30:30.077329357Z
+triggerEventTime: 2026-12-07T19:23:42Z
 triggerReason: PRCheckFailed
-triggerNotes: Earliest CI failure in 'test-fuzz-random-mappers' (failure) at 2026-12-07T11:21:31Z; total 1 failed check(s) on commit ee7bc79
-startedAt: 2026-12-07T11:26:29.976753092Z
-completedAt: 2026-12-07T12:06:27.374566545Z
+triggerNotes: Earliest CI failure in 'unit-tests-3-of-4' (failure) at 2026-12-07T19:23:42Z; total 2 failed check(s) on commit 296010c
+startedAt: 2026-12-07T19:31:00.115960139Z
+completedAt: 2026-12-07T19:36:47.713056762Z
 assignee: lovelace-coder-bot
 status: Completed
-commitSHA: ee7bc79adc7a137d8ef86bee087c94c66bbdbc22
+commitSHA: 296010c1a7ad0072802c62bbfd6a9f60e27efe63
 onStart:
     comment: |-
         AI Factory started investigating CI check failures for this pull request.
 
         Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
-runName: ci-17275-ee7bc79-1796642765
+runName: ci-17275-296010c-1796671830
 rule: ci
 recipe: care-ci
 apply: post-replies
