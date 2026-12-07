@@ -1,0 +1,27 @@
+type: issue-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/580
+number: 580
+priority: medium
+phase: 3
+createdAt: 2021-12-15T12:55:54Z
+enqueuedAt: 2026-12-07T08:15:21.313896654Z
+triggerEventTime: 2021-12-15T12:55:54Z
+triggerReason: IssueCreated
+triggerNotes: 'Issue #580 created at 2021-12-15T12:55:54Z with trigger label ''overseer'''
+startedAt: 2026-12-07T08:15:24.12879047Z
+completedAt: 2026-12-07T08:15:49.777808532Z
+assignee: neumann-coder-bot
+status: Failed
+error: 'exit status 1: running recipe: task failed with exit code 137'
+onSuccess:
+    label:
+        - overseer/planned
+onFailure:
+    comment: Planning failed; apply the plan label again to retry.
+onEnd:
+    unlabel:
+        - overseer/plan
+runName: plan-580-head-1796631321
+rule: plan
+recipe: plan
+apply: comment
