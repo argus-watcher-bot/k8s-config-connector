@@ -4,20 +4,20 @@ number: 17191
 priority: medium
 phase: 1
 createdAt: 2026-12-05T00:05:50Z
-enqueuedAt: 2026-12-07T01:02:12.954030119Z
-triggerEventTime: 2026-12-07T00:34:43Z
+enqueuedAt: 2026-12-07T06:21:19.924146902Z
+triggerEventTime: 2026-12-07T06:20:05Z
 triggerReason: RuleDecided
-triggerNotes: The assess-types-judgement rule decided to run on commit e90c818
-startedAt: 2026-12-07T01:02:41.9346364Z
-completedAt: 2026-12-07T01:13:30.232301398Z
+triggerNotes: The assess-types-judgement rule decided to run on commit a2f5079
+startedAt: 2026-12-07T06:21:42.947053375Z
+completedAt: 2026-12-07T06:27:46.681983665Z
 assignee: neumann-coder-bot
 status: Completed
-commitSHA: e90c81824c3028f7765a06f2a5ce8acbd8c47030
+commitSHA: a2f5079894fc5b8ccdd8d710305ce8a8715a378d
 onStart:
     unlabel:
         - overseer/assessment/poor
         - overseer/needs-human
-runName: assess-types-judgement-17191-e90c818-1796605332
+runName: assess-types-judgement-17191-a2f5079-1796624479
 rule: assess-types-judgement
 recipe: assess-types-judgement
 apply: comment,label
