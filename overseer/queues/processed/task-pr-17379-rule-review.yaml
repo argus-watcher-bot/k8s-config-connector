@@ -4,34 +4,20 @@ number: 17379
 priority: medium
 phase: 1
 createdAt: 2026-12-08T15:44:43Z
-enqueuedAt: 2026-12-08T16:27:11.291765673Z
-triggerEventTime: 2026-12-08T16:20:43Z
+enqueuedAt: 2026-12-08T19:34:31.206251183Z
+triggerEventTime: 2026-12-08T19:33:14Z
 triggerReason: PRReadyForReview
-triggerNotes: Automated review triggered; all CI checks passed at 2026-12-08T16:20:43Z for commit 38bfb42 (committer date 2026-12-08T15:34:52Z)
-startedAt: 2026-12-08T16:27:40.825185178Z
-completedAt: 2026-12-08T16:38:39.336789649Z
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-08T19:33:14Z for commit 45a1d41 (committer date 2026-12-08T17:23:53Z)
+startedAt: 2026-12-08T19:34:57.190936202Z
+completedAt: 2026-12-08T19:47:37.705363925Z
 assignee: hopper-coder-bot
 status: Completed
-commitSHA: 38bfb42ae6576b7a37bc7e5da0df73014fbb444c
+commitSHA: 45a1d415a6c717e72b0823fc5c87a0e8e2ec9b2c
 instructions:
-    - Use .gemini/skills/reviewgen-greenfield-controller/SKILL.md to conduct the review.
-    - '### KCC Greenfield Controller Auto-Review Results'
-    - '**Trigger criteria matched**: Yes'
-    - '**Post-Judgement, One-Shot Generation, & `static_config.go`**: Pass - (`judgement_queue.yaml` is resolved; `apis/migrationcenter/generate.sh` does not invoke `generate-controller` or `generate-fuzzer`; controller carries `// +generated:controller`; fuzzer carries `// +generated:fuzzer`; `static_config.go` is updated; `MigrationCenterSetting` remains in `BLOCKED_KINDS`)'
-    - '**Client Creation & Reference Normalization**: Pass - (GAPIC REST client used with `m.config.RESTClientOptions()`; `common.NormalizeGreenfieldReferences` called first in `AdapterForObject`)'
-    - '**CompareGreenfieldSpec & Structured Reporting**: Pass - (`common.CompareGreenfieldSpec` and `structuredreporting.ReportDiff` used in `Update`)'
-    - '**LRO Wait & Mandatory Status Updates**: Pass - (`op.Wait(ctx)` called for LROs; status updated on both mutating and no-op paths)'
-    - '**Fuzzer & Real-GCP Test Coverage**: Pass - (`migrationcentersetting_fuzzer.generated.go` passes 200-seed round-trip fuzzing; minimal and maximal fixtures recorded against real GCP project `cnrm-barni-4` with authentic `_http.log` and `_audit_probe.log`; parent fields match spec; ratcheting enabled)'
-    - '#### Detailed Findings / Actions Required:'
-    - None. All review criteria and invariants are satisfied.
-    - '### Real-GCP Recording Evidence'
-    - '**GCP Project Used**: `cnrm-barni-4`'
-    - '**Location**: `us-central1`'
-    - '**Audit Logs Query**: `gcloud logging read ''logName:"audit" AND "migrationcenter"'' --freshness=3h --limit=50`'
-    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17367/recipe-fix-20261208-135629-581c)</sub>"
+    - Use .gemini/skills/reviewgen-greenfield-mockgcp/SKILL.md to conduct the review.
 onStart:
     comment: AI Factory started reviewing this pull request in a sandbox.
-runName: review-17379-38bfb42-1796747231
+runName: review-17379-45a1d41-1796758471
 rule: review
 recipe: review
 apply: submit-review
