@@ -1,0 +1,23 @@
+type: issue-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/697
+number: 697
+priority: medium
+phase: 3
+createdAt: 2022-08-12T01:17:58Z
+enqueuedAt: 2026-12-08T00:14:08.97440484Z
+triggerEventTime: 2022-08-12T01:17:58Z
+triggerReason: IssueCreated
+triggerNotes: 'Issue #697 created at 2022-08-12T01:17:58Z with trigger label ''overseer'''
+startedAt: 2026-12-08T00:14:40.32046352Z
+completedAt: 2026-12-08T00:27:04.199650278Z
+assignee: hopper-coder-bot
+status: Completed
+onSuccess:
+    label:
+        - overseer/triaged
+    unlabel:
+        - overseer/triage
+runName: issue-triage-697-head-1796688848
+rule: issue-triage
+recipe: issue-triage
+apply: comment,label,block,close

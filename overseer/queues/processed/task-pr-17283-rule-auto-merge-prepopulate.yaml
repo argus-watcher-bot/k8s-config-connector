@@ -1,0 +1,24 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17283
+number: 17283
+priority: medium
+phase: 1
+createdAt: 2026-12-07T20:41:58Z
+enqueuedAt: 2026-12-07T22:42:02.987995612Z
+triggerEventTime: 2026-12-07T22:32:02Z
+triggerReason: RuleDecided
+triggerNotes: The auto-merge-prepopulate rule decided to run on commit baa5272
+startedAt: 2026-12-07T22:42:20.545682318Z
+completedAt: 2026-12-07T22:44:45.53151102Z
+assignee: neumann-coder-bot
+status: Completed
+commitSHA: baa527224778c96d98f839a192fd893e234d420d
+runName: auto-merge-prepopulate-17283-baa5272-1796683322
+rule: auto-merge-prepopulate
+recipe: merge
+inputs:
+    message: |
+        /lgtm
+        /approve
+
+        Approved for merge by the overseer: this prepopulate-only PR (generated types, identity and judgement queue, gated on its own) was reviewed at its head with no changes requested, its checks are green, and it is mergeable. The judgement queue is triaged in the types-judgement step.
