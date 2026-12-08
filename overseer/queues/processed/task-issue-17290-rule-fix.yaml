@@ -4,19 +4,19 @@ number: 17290
 priority: medium
 phase: 3
 createdAt: 2026-12-07T23:47:25Z
-enqueuedAt: 2026-12-07T23:47:42.904638647Z
+enqueuedAt: 2026-12-08T02:23:17.177502948Z
 triggerEventTime: 2026-12-07T23:47:26Z
 triggerReason: IssueLabeled
 triggerNotes: 'Issue #17290 created at 2026-12-07T23:47:25Z; trigger label ''overseer'' added by argus-watcher-bot at 2026-12-07T23:47:26Z'
-startedAt: 2026-12-07T23:48:06.622282567Z
-completedAt: 2026-12-07T23:55:04.268479188Z
+startedAt: 2026-12-08T02:23:34.218210863Z
+completedAt: 2026-12-08T02:35:32.374964982Z
 assignee: lovelace-coder-bot
 status: Completed
 onStart:
     assign:
         - '{{bot}}'
     comment: AI Factory started fixing this issue in a sandbox.
-runName: fix-17290-head-1796687262
+runName: fix-17290-head-1796696597
 rule: fix
 recipe: fix
 apply: open-pr

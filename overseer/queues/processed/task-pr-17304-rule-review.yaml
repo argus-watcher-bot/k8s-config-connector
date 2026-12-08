@@ -1,0 +1,31 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17304
+number: 17304
+priority: medium
+phase: 1
+createdAt: 2026-12-08T02:35:29Z
+enqueuedAt: 2026-12-08T03:15:28.615289299Z
+triggerEventTime: 2026-12-08T03:13:13Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-08T03:13:13Z for commit 0bc723a (committer date 2026-12-08T02:30:56Z)
+startedAt: 2026-12-08T03:16:03.350260316Z
+completedAt: 2026-12-08T03:26:33.834541821Z
+assignee: lovelace-coder-bot
+status: Completed
+commitSHA: 0bc723abb4987787a73bf56aab95ecc1fa7b88bb
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-release/SKILL.md to conduct the review.
+    - '### KCC Greenfield Release Auto-Review Results'
+    - '**Only `BLOCKED_KINDS` Changed**: Pass'
+    - '**Fixture Evidence (`_http.log`, `_audit_probe.log`, `_http_mock.log`)**: Pass'
+    - '**Parent Fields (one `parentRef` for a child resource)**: Pass (approved exception: uses inlined `ProjectAndLocationRef` and `collectionID` per GCP API design)'
+    - '**Release Note**: Pass'
+    - '#### Detailed Findings / Actions Required:'
+    - None. All criteria and invariants are satisfied.
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17290/recipe-fix-20261208-022507-0efc)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-17304-0bc723a-1796699728
+rule: review
+recipe: review
+apply: submit-review
