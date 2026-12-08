@@ -1,0 +1,31 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17283
+number: 17283
+priority: medium
+phase: 1
+createdAt: 2026-12-07T20:41:58Z
+enqueuedAt: 2026-12-07T21:46:17.313744426Z
+triggerEventTime: 2026-12-07T21:44:21Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-07T21:44:21Z for commit baa5272 (committer date 2026-12-07T20:28:09Z)
+startedAt: 2026-12-07T21:46:42.353043263Z
+completedAt: 2026-12-07T22:11:22.01167238Z
+assignee: neumann-coder-bot
+status: Completed
+commitSHA: baa527224778c96d98f839a192fd893e234d420d
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-new-types/SKILL.md to conduct the review.
+    - '### KCC Greenfield Step 1 (Prepopulate) Auto-Review Results'
+    - '**Trigger criteria matched**: Yes'
+    - '**`generate.sh` & Flags Check**: Pass - (`generate-types --prepopulate-resource`, `generate-identity`, `generate-mapper --prepopulate-resource`, and no `--allow-non-ga-proto`)'
+    - '**Judgement Queue Open Check**: Pass - (`apis/agentregistry/judgement_queue.yaml` has `untriaged-bulk-generation` with `status: open`)'
+    - '**Mechanical Output & Idempotency**: Pass - (`./apis/agentregistry/generate.sh` produces zero diff and generated files contain no manual edits)'
+    - '**Release Bundle Blocklist (`BLOCKED_KINDS`)**: Pass - (`AgentRegistrySkillEncryptionSpec` added in alphabetical order to `BLOCKED_KINDS` in `dev/tasks/build-release-bundle`)'
+    - '**Mapper Compilation & `apichecks`**: Pass - (`apis/agentregistry/...` and `pkg/controller/direct/agentregistry/...` build, `tests/apichecks/...` passes)'
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17281/recipe-fix-20261207-193348-6ee2)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-17283-baa5272-1796679977
+rule: review
+recipe: review
+apply: submit-review
