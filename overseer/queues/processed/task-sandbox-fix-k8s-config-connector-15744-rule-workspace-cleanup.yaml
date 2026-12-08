@@ -1,0 +1,19 @@
+type: sandbox-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector
+number: 0
+priority: low
+phase: 4
+createdAt: 2026-12-08T11:16:48.547546417Z
+enqueuedAt: 2026-12-08T11:16:48.547546417Z
+triggerReason: RuleDecided
+triggerNotes: workspace 49.0/58.8 GB used, 9.8 GB free
+startedAt: 2026-12-08T11:17:18.564477741Z
+completedAt: 2026-12-08T11:17:30.980086903Z
+assignee: lovelace-coder-bot
+status: Completed
+runName: workspace-cleanup-fix-k8s-config-connector-15744-1796728608
+rule: workspace-cleanup
+recipe: workspace-cleanup
+sandbox: fix-k8s-config-connector-15744
+inputs:
+    target_bytes: "21474836480"

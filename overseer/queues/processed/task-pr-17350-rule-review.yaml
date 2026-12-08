@@ -1,0 +1,33 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17350
+number: 17350
+priority: medium
+phase: 1
+createdAt: 2026-12-08T10:26:47Z
+enqueuedAt: 2026-12-08T11:21:48.534695767Z
+triggerEventTime: 2026-12-08T11:17:13Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-08T11:17:13Z for commit 00eea8f (committer date 2026-12-08T10:17:49Z)
+startedAt: 2026-12-08T11:21:59.768365962Z
+completedAt: 2026-12-08T11:38:20.399040098Z
+assignee: neumann-coder-bot
+status: Completed
+commitSHA: 00eea8f474f52b0951be1c906fb7f1e5971e95c3
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-new-types/SKILL.md to conduct the review.
+    - '### KCC Greenfield Step 2 (Judgement Queue) Auto-Review Results'
+    - '**Trigger criteria matched**: Yes'
+    - '**Judgement Queue Completeness**: Pass - (`untriaged-bulk-generation` and all 4 actionable entries for `ReCAPTCHAEnterprisePolicy` are `resolved`, no entries were deleted, and no `+kcc:guess` comments remain in handwritten files)'
+    - '**Queue Resolution Accuracy**: Pass - (`Policy` proto has no output-only fields or `etag`; `parentRef` properly modeled; doc link updated to valid REST page; no comments altered to evade checks)'
+    - '**Parent, Identity & References**: Pass - (Singleton child resource of `RecaptchaEnterpriseKey` modeled with required immutable `spec.parentRef`, `generate-identity` handles singleton `/policy` format, and `recaptchaenterprisepolicy_identity_generated_test.go` passes conformance)'
+    - '**Unflagged Proto-vs-KRM Audit & Struct Isolation**: Pass - (All fields audited against proto; no unflagged references; primitives are pointers; `ObservedState` omitted from Status)'
+    - '**Generated Files, Pre-Existing Controller/Fuzzer Sync, & `BLOCKED_KINDS`**: Pass - (CRD and deepcopy in sync; no controller/fuzzer existed yet for `ReCAPTCHAEnterprisePolicy`; `apis/recaptchaenterprise/generate.sh` has no `generate-controller`/`generate-fuzzer` invocations; `ReCAPTCHAEnterprisePolicy` remains in `BLOCKED_KINDS`)'
+    - '#### Detailed Findings / Actions Required:'
+    - None. All review criteria and invariants are satisfied.
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17344/recipe-fix-20261208-094340-0c40)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-17350-00eea8f-1796728908
+rule: review
+recipe: review
+apply: submit-review

@@ -1,0 +1,31 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17348
+number: 17348
+priority: medium
+phase: 1
+createdAt: 2026-12-08T10:01:35Z
+enqueuedAt: 2026-12-08T10:59:58.878730274Z
+triggerEventTime: 2026-12-08T10:49:26Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-08T10:49:26Z for commit 3f2bbcc (committer date 2026-12-08T09:48:59Z)
+startedAt: 2026-12-08T11:00:11.383751868Z
+completedAt: 2026-12-08T11:11:10.89750211Z
+assignee: ada-coder-bot
+status: Completed
+commitSHA: 3f2bbcceec1bdb77e0de5a71d7c46dae37bff627
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-new-types/SKILL.md to conduct the review.
+    - '### KCC Greenfield Step 2 (Judgement Queue) Auto-Review Results'
+    - '**Trigger criteria matched**: Yes'
+    - '**Judgement Queue Completeness**: Pass - (`untriaged-bulk-generation` and all actionable entries for `ArtifactRegistryProjectSettings` resolved, no entries deleted, no `+kcc:guess` markers remain)'
+    - '**Queue Resolution Accuracy**: Pass - (Resource docs link updated to 200 URL, confirmed no output-only fields in proto, inapplicable `ResourceID` removed from singleton spec)'
+    - '**Parent, Identity & References**: Pass - (Project-scoped singleton resource pattern properly modeled and conformant with `IdentityV2`)'
+    - '**Unflagged Proto-vs-KRM Audit & Struct Isolation**: Pass - (ObservedState commented out, all primitives are pointers)'
+    - '**Generated Files, Pre-Existing Controller/Fuzzer Sync, & `BLOCKED_KINDS`**: Pass - (CRD and deepcopy in sync; no pre-existing controller/fuzzer on master; `BLOCKED_KINDS` retains kind)'
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17340/recipe-fix-20261208-090655-7abd)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-17348-3f2bbcc-1796727598
+rule: review
+recipe: review
+apply: submit-review
