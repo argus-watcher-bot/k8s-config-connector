@@ -1,0 +1,31 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17325
+number: 17325
+priority: medium
+phase: 1
+createdAt: 2026-12-08T05:50:12Z
+enqueuedAt: 2026-12-08T06:34:26.00428121Z
+triggerEventTime: 2026-12-08T06:27:04Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-08T06:27:04Z for commit da5599b (committer date 2026-12-08T05:31:28Z)
+startedAt: 2026-12-08T06:34:45.28770899Z
+completedAt: 2026-12-08T06:58:24.171291345Z
+assignee: neumann-coder-bot
+status: Completed
+commitSHA: da5599b1d9ee9efbd3c791ab2d44b0889c1a7dab
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-new-types/SKILL.md to conduct the review.
+    - '### KCC Greenfield Step 1 (Prepopulate) Auto-Review Results'
+    - '**Trigger criteria matched**: Yes'
+    - '**`generate.sh` & Flags Check**: Pass - (`generate-types --prepopulate-resource`, `generate-identity`, `generate-mapper --prepopulate-resource`, and no `--allow-non-ga-proto`)'
+    - '**Judgement Queue Open Check**: Pass - (`apis/artifactregistry/judgement_queue.yaml` has `untriaged-bulk-generation` with `status: open`)'
+    - '**Mechanical Output & Idempotency**: Pass - (`./apis/artifactregistry/generate.sh` produces zero diff and generated files contain no manual edits)'
+    - '**Release Bundle Blocklist (`BLOCKED_KINDS`)**: Pass - (`ArtifactRegistryProjectSettings` added in alphabetical order to `BLOCKED_KINDS` in `dev/tasks/build-release-bundle`)'
+    - '**Mapper Compilation & `apichecks`**: Pass - (`apis/artifactregistry/...` and `pkg/controller/direct/artifactregistry/...` build, `tests/apichecks/...` passes)'
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17316/recipe-fix-20261208-045227-356f)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-17325-da5599b-1796711666
+rule: review
+recipe: review
+apply: submit-review

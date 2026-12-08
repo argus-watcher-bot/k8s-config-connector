@@ -1,0 +1,19 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17304
+number: 17304
+priority: medium
+phase: 1
+createdAt: 2026-12-08T02:35:29Z
+enqueuedAt: 2026-12-08T04:16:39.815323505Z
+triggerEventTime: 2026-12-08T04:06:18Z
+triggerReason: RuleDecided
+triggerNotes: The assess-release-step rule decided to run on commit 0bc723a
+startedAt: 2026-12-08T04:16:51.827292135Z
+completedAt: 2026-12-08T04:29:52.15226156Z
+assignee: lovelace-coder-bot
+status: Completed
+commitSHA: 0bc723abb4987787a73bf56aab95ecc1fa7b88bb
+runName: assess-release-step-17304-0bc723a-1796703399
+rule: assess-release-step
+recipe: assess-controller
+apply: comment,label

@@ -1,0 +1,31 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17320
+number: 17320
+priority: medium
+phase: 1
+createdAt: 2026-12-08T05:32:28Z
+enqueuedAt: 2026-12-08T06:12:25.599722552Z
+triggerEventTime: 2026-12-08T06:10:04Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-08T06:10:04Z for commit 3daac65 (committer date 2026-12-08T05:14:23Z)
+startedAt: 2026-12-08T06:12:44.017075772Z
+completedAt: 2026-12-08T06:36:49.699181049Z
+assignee: neumann-coder-bot
+status: Completed
+commitSHA: 3daac656d3a501bd9e106a9bed20165c4b357d20
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-new-types/SKILL.md to conduct the review.
+    - '### KCC Greenfield Step 1 (Prepopulate) Auto-Review Results'
+    - '**Trigger criteria matched**: Yes'
+    - '**`generate.sh` & Flags Check**: Pass - (`generate-types --prepopulate-resource`, `generate-identity`, `generate-mapper --prepopulate-resource`, and no `--allow-non-ga-proto`)'
+    - '**Judgement Queue Open Check**: Pass - (`apis/configdeployment/judgement_queue.yaml` has `untriaged-bulk-generation` with `status: open`)'
+    - '**Mechanical Output & Idempotency**: Pass - (`./apis/configdeployment/generate.sh` produces zero diff and generated files contain no manual edits)'
+    - '**Release Bundle Blocklist (`BLOCKED_KINDS`)**: Pass - (`ConfigAutoMigrationConfig` added in alphabetical order to `BLOCKED_KINDS` in `dev/tasks/build-release-bundle`)'
+    - '**Mapper Compilation & `apichecks`**: Pass - (`apis/configdeployment/...` and `pkg/controller/direct/configdeployment/...` build, `tests/apichecks/...` passes)'
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17314/recipe-fix-20261208-044702-bace)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-17320-3daac65-1796710345
+rule: review
+recipe: review
+apply: submit-review
