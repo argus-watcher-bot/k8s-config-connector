@@ -1,0 +1,31 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17333
+number: 17333
+priority: medium
+phase: 1
+createdAt: 2026-12-08T06:47:36Z
+enqueuedAt: 2026-12-08T08:18:01.139346855Z
+triggerEventTime: 2026-12-08T07:24:27Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-08T07:24:27Z for commit 3362fa7 (committer date 2026-12-08T06:21:27Z)
+startedAt: 2026-12-08T08:18:29.573405653Z
+completedAt: 2026-12-08T08:43:29.450787638Z
+assignee: hopper-coder-bot
+status: Completed
+commitSHA: 3362fa767d892ca356dc430d1c11e91decb267ee
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-new-types/SKILL.md to conduct the review.
+    - '### KCC Greenfield Step 1 (Prepopulate) Auto-Review Results'
+    - '**Trigger criteria matched**: Yes'
+    - '**`generate.sh` & Flags Check**: Pass - (`generate-types --prepopulate-resource`, `generate-identity`, `generate-mapper --prepopulate-resource`, and no `--allow-non-ga-proto`)'
+    - '**Judgement Queue Open Check**: Pass - (`apis/bigqueryreservation/judgement_queue.yaml` has `untriaged-bulk-generation` with `status: open`)'
+    - '**Mechanical Output & Idempotency**: Pass - (`./apis/bigqueryreservation/generate.sh` produces zero diff and generated files contain no manual edits)'
+    - '**Release Bundle Blocklist (`BLOCKED_KINDS`)**: Pass - (`BigQueryReservationBiReservation` added in alphabetical order to `BLOCKED_KINDS` in `dev/tasks/build-release-bundle`)'
+    - '**Mapper Compilation & `apichecks`**: Pass - (`apis/bigqueryreservation/...` and `pkg/controller/direct/bigqueryreservation/...` build, `tests/apichecks/...` passes)'
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17324/recipe-fix-20261208-054148-cbd7)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-17333-3362fa7-1796717881
+rule: review
+recipe: review
+apply: submit-review

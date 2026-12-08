@@ -1,0 +1,31 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17330
+number: 17330
+priority: medium
+phase: 1
+createdAt: 2026-12-08T06:13:20Z
+enqueuedAt: 2026-12-08T08:42:12.370966998Z
+triggerEventTime: 2026-12-08T08:38:28Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-08T08:38:28Z for commit 82a29c1 (committer date 2026-12-08T07:45:47Z)
+startedAt: 2026-12-08T08:42:46.791052204Z
+completedAt: 2026-12-08T09:02:50.732444231Z
+assignee: hopper-coder-bot
+status: Completed
+commitSHA: 82a29c12d3b020c3860f58aac856e64f760d6b5c
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-new-types/SKILL.md to conduct the review.
+    - '### KCC Greenfield Step 1 (Prepopulate) Auto-Review Results'
+    - '**Trigger criteria matched**: Yes'
+    - '**`generate.sh` & Flags Check**: Pass - (`generate-types --prepopulate-resource`, `generate-identity`, `generate-mapper --prepopulate-resource`, and no `--allow-non-ga-proto`)'
+    - '**Judgement Queue Open Check**: Pass - (`apis/migrationcenter/judgement_queue.yaml` has `untriaged-bulk-generation` with `status: open`)'
+    - '**Mechanical Output & Idempotency**: Pass - (`./apis/migrationcenter/generate.sh` produces zero diff and generated files contain no manual edits)'
+    - '**Release Bundle Blocklist (`BLOCKED_KINDS`)**: Pass - (`MigrationCenterSetting` added in alphabetical order to `BLOCKED_KINDS` in `dev/tasks/build-release-bundle`)'
+    - '**Mapper Compilation & `apichecks`**: Pass - (`apis/migrationcenter/...` and `pkg/controller/direct/migrationcenter/...` build, `tests/apichecks/...` passes)'
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17322/recipe-care-comments-20261208-073255-da03)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-17330-82a29c1-1796719332
+rule: review
+recipe: review
+apply: submit-review
