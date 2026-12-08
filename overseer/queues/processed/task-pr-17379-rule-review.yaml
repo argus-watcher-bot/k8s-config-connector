@@ -1,0 +1,37 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17379
+number: 17379
+priority: medium
+phase: 1
+createdAt: 2026-12-08T15:44:43Z
+enqueuedAt: 2026-12-08T16:27:11.291765673Z
+triggerEventTime: 2026-12-08T16:20:43Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-08T16:20:43Z for commit 38bfb42 (committer date 2026-12-08T15:34:52Z)
+startedAt: 2026-12-08T16:27:40.825185178Z
+completedAt: 2026-12-08T16:38:39.336789649Z
+assignee: hopper-coder-bot
+status: Completed
+commitSHA: 38bfb42ae6576b7a37bc7e5da0df73014fbb444c
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-controller/SKILL.md to conduct the review.
+    - '### KCC Greenfield Controller Auto-Review Results'
+    - '**Trigger criteria matched**: Yes'
+    - '**Post-Judgement, One-Shot Generation, & `static_config.go`**: Pass - (`judgement_queue.yaml` is resolved; `apis/migrationcenter/generate.sh` does not invoke `generate-controller` or `generate-fuzzer`; controller carries `// +generated:controller`; fuzzer carries `// +generated:fuzzer`; `static_config.go` is updated; `MigrationCenterSetting` remains in `BLOCKED_KINDS`)'
+    - '**Client Creation & Reference Normalization**: Pass - (GAPIC REST client used with `m.config.RESTClientOptions()`; `common.NormalizeGreenfieldReferences` called first in `AdapterForObject`)'
+    - '**CompareGreenfieldSpec & Structured Reporting**: Pass - (`common.CompareGreenfieldSpec` and `structuredreporting.ReportDiff` used in `Update`)'
+    - '**LRO Wait & Mandatory Status Updates**: Pass - (`op.Wait(ctx)` called for LROs; status updated on both mutating and no-op paths)'
+    - '**Fuzzer & Real-GCP Test Coverage**: Pass - (`migrationcentersetting_fuzzer.generated.go` passes 200-seed round-trip fuzzing; minimal and maximal fixtures recorded against real GCP project `cnrm-barni-4` with authentic `_http.log` and `_audit_probe.log`; parent fields match spec; ratcheting enabled)'
+    - '#### Detailed Findings / Actions Required:'
+    - None. All review criteria and invariants are satisfied.
+    - '### Real-GCP Recording Evidence'
+    - '**GCP Project Used**: `cnrm-barni-4`'
+    - '**Location**: `us-central1`'
+    - '**Audit Logs Query**: `gcloud logging read ''logName:"audit" AND "migrationcenter"'' --freshness=3h --limit=50`'
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17367/recipe-fix-20261208-135629-581c)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-17379-38bfb42-1796747231
+rule: review
+recipe: review
+apply: submit-review
