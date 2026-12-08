@@ -4,30 +4,20 @@ number: 17370
 priority: medium
 phase: 1
 createdAt: 2026-12-08T14:37:00Z
-enqueuedAt: 2026-12-08T15:23:18.938625534Z
-triggerEventTime: 2026-12-08T15:17:06Z
+enqueuedAt: 2026-12-08T21:57:29.399463434Z
+triggerEventTime: 2026-12-08T21:53:32Z
 triggerReason: PRReadyForReview
-triggerNotes: Automated review triggered; all CI checks passed at 2026-12-08T15:17:06Z for commit 0333175 (committer date 2026-12-08T14:01:35Z)
-startedAt: 2026-12-08T15:23:26.837110964Z
-completedAt: 2026-12-08T15:42:21.500666991Z
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-08T21:53:32Z for commit a5c5e32 (committer date 2026-12-08T20:49:25Z)
+startedAt: 2026-12-08T21:57:48.936236097Z
+completedAt: 2026-12-08T22:05:15.00298399Z
 assignee: lovelace-coder-bot
 status: Completed
-commitSHA: 0333175c75c224f5e76a2ec4158b887ae33c403c
+commitSHA: a5c5e322d6dc452139f48cf78631542e6283e422
 instructions:
-    - Use .gemini/skills/reviewgen-greenfield-controller/SKILL.md to conduct the review.
-    - '### KCC Greenfield Controller Auto-Review Results'
-    - '**Trigger criteria matched**: Yes'
-    - '**Post-Judgement, One-Shot Generation, & `static_config.go`**: Pass - (Confirmed `judgement_queue.yaml` is resolved, `generate.sh` does not invoke `generate-controller` / `generate-fuzzer` for `DataformConfig`, files have `+generated:controller` / `+generated:fuzzer`, `static_config.go` is updated, and `DataformConfig` is in `BLOCKED_KINDS`)'
-    - '**Client Creation & Reference Normalization**: Pass - (GAPIC REST client and `common.NormalizeGreenfieldReferences` called first in `AdapterForObject`)'
-    - '**CompareGreenfieldSpec & Structured Reporting**: Pass - (`common.CompareGreenfieldSpec` and `structuredreporting.ReportDiff` used in `Update`)'
-    - '**LRO Wait & Mandatory Status Updates**: Pass - (`DataformConfig` update is synchronous; status updated on all reconcile paths; deletion supported as finalizer removal)'
-    - '**Fuzzer & Real-GCP Test Coverage**: Pass - (`dataformconfig_fuzzer.generated.go` passes 200/200 seeds; minimal/maximal fixtures with real-GCP `_http.log` & `_audit_probe.log` pass 7/7 validation checks; ratcheting enabled)'
-    - '#### Detailed Findings / Actions Required:'
-    - None. All review criteria and invariants are satisfied.
-    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17363/recipe-fix-20261208-132252-400d)</sub>"
+    - Use .gemini/skills/reviewgen-greenfield-release/SKILL.md to conduct the review.
 onStart:
     comment: AI Factory started reviewing this pull request in a sandbox.
-runName: review-17370-0333175-1796743398
+runName: review-17370-a5c5e32-1796767049
 rule: review
 recipe: review
 apply: submit-review

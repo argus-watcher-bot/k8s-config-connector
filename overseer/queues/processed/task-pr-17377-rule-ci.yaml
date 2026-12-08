@@ -4,21 +4,21 @@ number: 17377
 priority: medium
 phase: 3
 createdAt: 2026-12-08T15:37:40Z
-enqueuedAt: 2026-12-08T15:57:21.434247102Z
-triggerEventTime: 2026-12-08T15:55:24Z
+enqueuedAt: 2026-12-08T21:21:33.960437894Z
+triggerEventTime: 2026-12-08T21:17:18Z
 triggerReason: PRCheckFailed
-triggerNotes: Earliest CI failure in 'fuzz-roundtrippers-1-of-8' (failure) at 2026-12-08T15:55:24Z; total 1 failed check(s) on commit e14be16
-startedAt: 2026-12-08T15:57:54.044103242Z
-completedAt: 2026-12-08T16:13:49.66052114Z
+triggerNotes: Earliest CI failure in 'fuzz-roundtrippers-1-of-8' (failure) at 2026-12-08T21:17:18Z; total 1 failed check(s) on commit e43db59
+startedAt: 2026-12-08T21:21:49.010608589Z
+completedAt: 2026-12-08T21:33:13.216094548Z
 assignee: hopper-coder-bot
 status: Completed
-commitSHA: e14be160c6d80f274bd181c2bf539741147f0afd
+commitSHA: e43db590745669848aa9e95cd5a411fb015285b8
 onStart:
     comment: |-
         AI Factory started investigating CI check failures for this pull request.
 
         Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
-runName: ci-17377-e14be16-1796745441
+runName: ci-17377-e43db59-1796764893
 rule: ci
 recipe: care-ci
 apply: post-replies

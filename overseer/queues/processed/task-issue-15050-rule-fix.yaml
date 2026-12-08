@@ -4,19 +4,19 @@ number: 15050
 priority: medium
 phase: 3
 createdAt: 2026-11-05T20:51:48Z
-enqueuedAt: 2026-11-05T23:17:17.605166011Z
+enqueuedAt: 2026-12-08T21:22:54.382257651Z
 triggerEventTime: 2026-11-05T22:37:54Z
 triggerReason: IssueLabeled
 triggerNotes: 'Issue #15050 created at 2026-11-05T20:51:48Z; trigger label ''overseer'' added by fkc1e100 at 2026-11-05T22:37:54Z'
-startedAt: 2026-11-05T23:17:33.339259696Z
-completedAt: 2026-11-06T01:01:59.398980238Z
+startedAt: 2026-12-08T21:23:25.880631539Z
+completedAt: 2026-12-08T23:12:32.976429709Z
 assignee: lovelace-coder-bot
 status: Completed
 onStart:
     assign:
         - '{{bot}}'
     comment: AI Factory started fixing this issue in a sandbox.
-runName: fix-15050-head-1793920637
+runName: fix-15050-head-1796764974
 rule: fix
 recipe: fix
 apply: open-pr
