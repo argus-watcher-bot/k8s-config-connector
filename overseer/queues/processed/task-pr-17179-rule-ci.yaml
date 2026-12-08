@@ -4,21 +4,21 @@ number: 17179
 priority: medium
 phase: 3
 createdAt: 2026-12-04T20:39:41Z
-enqueuedAt: 2026-12-04T23:28:08.009042073Z
-triggerEventTime: 2026-12-04T21:48:35Z
+enqueuedAt: 2026-12-08T21:33:41.741153845Z
+triggerEventTime: 2026-12-08T21:21:51Z
 triggerReason: PRCheckFailed
-triggerNotes: Earliest CI failure in 'unit-tests-2-of-4' (failure) at 2026-12-04T21:48:35Z; total 9 failed check(s) on commit eea8651
-startedAt: 2026-12-04T23:28:26.313087864Z
-completedAt: 2026-12-04T23:51:57.65162046Z
+triggerNotes: Earliest CI failure in 'golangci-lint' (failure) at 2026-12-08T21:21:51Z; total 1 failed check(s) on commit 7b8dbf9
+startedAt: 2026-12-08T21:33:55.541953716Z
+completedAt: 2026-12-08T22:07:40.197514443Z
 assignee: lovelace-coder-bot
 status: Completed
-commitSHA: eea86514076af5046a6fcd687d691fae7e16be17
+commitSHA: 7b8dbf9d8af01c1c1bc3bc005eb66e7fea9de66a
 onStart:
     comment: |-
         AI Factory started investigating CI check failures for this pull request.
 
         Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
-runName: ci-17179-eea8651-1796426888
+runName: ci-17179-7b8dbf9-1796765621
 rule: ci
 recipe: care-ci
 apply: post-replies

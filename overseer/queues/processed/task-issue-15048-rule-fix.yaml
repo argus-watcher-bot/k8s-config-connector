@@ -4,19 +4,19 @@ number: 15048
 priority: medium
 phase: 3
 createdAt: 2026-11-05T20:51:44Z
-enqueuedAt: 2026-11-05T22:09:05.340791787Z
-triggerEventTime: 2026-11-05T21:41:21Z
-triggerReason: IssueLabeled
-triggerNotes: 'Issue #15048 created at 2026-11-05T20:51:44Z; trigger label ''overseer'' added by fkc1e100 at 2026-11-05T21:41:21Z'
-startedAt: 2026-11-05T22:09:29.388544769Z
-completedAt: 2026-11-05T23:25:12.324630924Z
+enqueuedAt: 2026-12-08T21:23:05.810409746Z
+triggerEventTime: 2026-11-05T20:51:44Z
+triggerReason: IssueCreated
+triggerNotes: 'Issue #15048 created by fkc1e100 at 2026-11-05T20:51:44Z; trigger label ''overseer'' auto-applied by watcher'
+startedAt: 2026-12-08T21:23:27.160390744Z
+completedAt: 2026-12-08T21:30:34.026327811Z
 assignee: ada-coder-bot
 status: Completed
 onStart:
     assign:
         - '{{bot}}'
     comment: AI Factory started fixing this issue in a sandbox.
-runName: fix-15048-head-1793916545
+runName: fix-15048-head-1796764985
 rule: fix
 recipe: fix
 apply: open-pr

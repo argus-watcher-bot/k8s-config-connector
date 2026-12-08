@@ -4,20 +4,20 @@ number: 17313
 priority: medium
 phase: 1
 createdAt: 2026-12-08T04:40:10Z
-enqueuedAt: 2026-12-08T14:13:17.269181464Z
-triggerEventTime: 2026-12-08T14:12:32Z
+enqueuedAt: 2026-12-08T21:11:28.848567534Z
+triggerEventTime: 2026-12-08T21:07:14Z
 triggerReason: PRReadyForReview
-triggerNotes: Automated review triggered; all CI checks passed at 2026-12-08T14:12:32Z for commit 60ad5cc (committer date 2026-12-08T13:22:59Z)
-startedAt: 2026-12-08T14:13:26.474969913Z
-completedAt: 2026-12-08T14:26:01.045066161Z
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-08T21:07:14Z for commit 6fe162d (committer date 2026-12-08T19:10:28Z)
+startedAt: 2026-12-08T21:11:35.29253956Z
+completedAt: 2026-12-08T21:14:35.541351399Z
 assignee: ada-coder-bot
 status: Completed
-commitSHA: 60ad5cc65be36ce3ee1c36ed6ed8b3796d7cab43
+commitSHA: 6fe162ddc3d0c5b03acb7307ff4eea4159fca028
 instructions:
-    - Use .gemini/skills/reviewgen-greenfield-mockgcp/SKILL.md to conduct the review.
+    - Use .gemini/skills/reviewgen-greenfield-release/SKILL.md to conduct the review.
 onStart:
     comment: AI Factory started reviewing this pull request in a sandbox.
-runName: review-17313-60ad5cc-1796739197
+runName: review-17313-6fe162d-1796764288
 rule: review
 recipe: review
 apply: submit-review
