@@ -1,0 +1,24 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17326
+number: 17326
+priority: medium
+phase: 3
+createdAt: 2026-12-08T05:58:19Z
+enqueuedAt: 2026-12-08T06:12:14.195097789Z
+triggerEventTime: 2026-12-08T06:11:24Z
+triggerReason: PRCheckFailed
+triggerNotes: Earliest CI failure in 'test-fuzz-random-mappers' (failure) at 2026-12-08T06:11:24Z; total 1 failed check(s) on commit 7b92727
+startedAt: 2026-12-08T06:12:47.517532799Z
+completedAt: 2026-12-08T06:54:24.186861509Z
+assignee: neumann-coder-bot
+status: Completed
+commitSHA: 7b927275d4c9892fa030f510e9b3ef778e1f92d5
+onStart:
+    comment: |-
+        AI Factory started investigating CI check failures for this pull request.
+
+        Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
+runName: ci-17326-7b92727-1796710334
+rule: ci
+recipe: care-ci
+apply: post-replies
