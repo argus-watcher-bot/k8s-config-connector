@@ -1,0 +1,31 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17301
+number: 17301
+priority: medium
+phase: 1
+createdAt: 2026-12-08T01:04:05Z
+enqueuedAt: 2026-12-08T02:09:50.98034729Z
+triggerEventTime: 2026-12-08T02:07:36Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-08T02:07:36Z for commit c6c6161 (committer date 2026-12-08T00:57:24Z)
+startedAt: 2026-12-08T02:10:06.248601719Z
+completedAt: 2026-12-08T02:20:55.636492386Z
+assignee: lovelace-coder-bot
+status: Completed
+commitSHA: c6c61618bb5a9977ff64bbf8fb45100dd0e148ae
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-new-types/SKILL.md to conduct the review.
+    - '### KCC Greenfield Step 2 (Judgement Queue) Auto-Review Results'
+    - '**Trigger criteria matched**: Yes'
+    - '**Judgement Queue Completeness**: Pass - (`untriaged-bulk-generation` and all actionable entries for `AgentRegistrySkillEncryptionSpec` resolved, no entries deleted, no `+kcc:guess` markers remain)'
+    - '**Queue Resolution Accuracy**: Pass - (`cryptoKeyName` converted to `cryptoKeyRef *kmsv1beta1.KMSCryptoKeyRef`, `parent.ProjectAndLocationRef` inlined)'
+    - '**Parent, Identity & References**: Pass - (Regional project-parented resource with singleton pattern properly modeled per `go/kcc-oneparent`)'
+    - '**Unflagged Proto-vs-KRM Audit & Struct Isolation**: Pass - (ObservedState contains `createTime` and `updateTime`, all primitives are pointers except inlined location)'
+    - '**Generated Files, Pre-Existing Controller/Fuzzer Sync, & `BLOCKED_KINDS`**: Pass - (CRD and deepcopy in sync; no controller/fuzzer existed for `SkillEncryptionSpec` due to client library pending proto generation; `BLOCKED_KINDS` retains kind)'
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17299/recipe-fix-20261208-004457-f474)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-17301-c6c6161-1796695790
+rule: review
+recipe: review
+apply: submit-review

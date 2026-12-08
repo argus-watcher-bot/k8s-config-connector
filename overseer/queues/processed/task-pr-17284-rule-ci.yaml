@@ -4,12 +4,12 @@ number: 17284
 priority: medium
 phase: 3
 createdAt: 2026-12-07T21:23:45Z
-enqueuedAt: 2026-12-07T23:52:06.038528032Z
+enqueuedAt: 2026-12-08T02:09:58.357764767Z
 triggerEventTime: 2026-12-07T21:59:06Z
 triggerReason: PRCheckFailed
 triggerNotes: Earliest CI failure in 'Validate PR Release Note' (failure) at 2026-12-07T21:59:06Z; total 1 failed check(s) on commit 42dfeb2
-startedAt: 2026-12-07T23:52:23.446615876Z
-completedAt: 2026-12-08T00:05:21.200777534Z
+startedAt: 2026-12-08T02:10:20.203937036Z
+completedAt: 2026-12-08T02:19:37.352041082Z
 assignee: hopper-coder-bot
 status: Completed
 commitSHA: 42dfeb2a24590a59026c85d76141227a08eef3a7
@@ -18,7 +18,7 @@ onStart:
         AI Factory started investigating CI check failures for this pull request.
 
         Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
-runName: ci-17284-42dfeb2-1796687526
+runName: ci-17284-42dfeb2-1796695798
 rule: ci
 recipe: care-ci
 apply: post-replies
