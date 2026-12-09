@@ -1,0 +1,24 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17411
+number: 17411
+priority: medium
+phase: 3
+createdAt: 2026-12-09T00:38:44Z
+enqueuedAt: 2026-12-09T02:20:06.328674339Z
+triggerEventTime: 2026-12-09T02:09:09Z
+triggerReason: PRCheckFailed
+triggerNotes: Earliest CI failure in 'tests-e2e-fixtures-dialogflowcx' (failure) at 2026-12-09T02:09:09Z; total 5 failed check(s) on commit 7e5c95a
+startedAt: 2026-12-09T02:20:21.932139684Z
+completedAt: 2026-12-09T02:23:41.0254927Z
+assignee: ada-coder-bot
+status: Completed
+commitSHA: 7e5c95aaa6d3cae00db9e098c970b3a3582aab25
+onStart:
+    comment: |-
+        AI Factory started investigating CI check failures for this pull request.
+
+        Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
+runName: ci-17411-7e5c95a-1796782806
+rule: ci
+recipe: care-ci
+apply: post-replies

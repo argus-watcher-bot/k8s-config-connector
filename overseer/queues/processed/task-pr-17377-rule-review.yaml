@@ -4,30 +4,20 @@ number: 17377
 priority: medium
 phase: 1
 createdAt: 2026-12-08T15:37:40Z
-enqueuedAt: 2026-12-08T17:08:30.340085468Z
-triggerEventTime: 2026-12-08T17:05:29Z
+enqueuedAt: 2026-12-09T00:12:18.94497645Z
+triggerEventTime: 2026-12-09T00:03:34Z
 triggerReason: PRReadyForReview
-triggerNotes: Automated review triggered; all CI checks passed at 2026-12-08T17:05:29Z for commit e14be16 (committer date 2026-12-08T14:51:45Z)
-startedAt: 2026-12-08T17:09:00.229034165Z
-completedAt: 2026-12-08T17:21:07.822938136Z
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-09T00:03:34Z for commit e43db59 (committer date 2026-12-08T19:46:47Z)
+startedAt: 2026-12-09T00:12:25.540331742Z
+completedAt: 2026-12-09T00:21:44.144967199Z
 assignee: hopper-coder-bot
 status: Completed
-commitSHA: e14be160c6d80f274bd181c2bf539741147f0afd
+commitSHA: e43db590745669848aa9e95cd5a411fb015285b8
 instructions:
-    - Use .gemini/skills/reviewgen-greenfield-controller/SKILL.md to conduct the review.
-    - '### KCC Greenfield Controller Auto-Review Results'
-    - '**Trigger criteria matched**: Yes'
-    - '**Post-Judgement, One-Shot Generation, & `static_config.go`**: Pass - (`apis/cloudtasks/judgement_queue.yaml` entries resolved; `generate.sh` does not invoke `generate-controller` or `generate-fuzzer`; controller and fuzzer carry `+generated:` markers; `static_config.go` updated; `TasksCMEKConfig` remains in `BLOCKED_KINDS`)'
-    - '**Client Creation & Reference Normalization**: Pass - (GAPIC REST client used with `RESTClientOptions()`; `common.NormalizeGreenfieldReferences` called in `AdapterForObject`)'
-    - '**CompareGreenfieldSpec & Structured Reporting**: Pass - (`common.CompareGreenfieldSpec` and `structuredreporting.ReportDiff` used in `Update`)'
-    - '**LRO Wait & Mandatory Status Updates**: Pass - (`setStatus` called on both mutating and no-op update paths; `Delete` removes finalizer for non-deletable singleton)'
-    - '**Fuzzer & Real-GCP Test Coverage**: Pass - (Fuzzer passes round-trip tests; minimal and maximal E2E fixtures recorded against real GCP with clean HTTP logs and audit probes; all 7 validation checks pass; ratcheting enabled)'
-    - '#### Detailed Findings / Actions Required:'
-    - None. All criteria satisfied.
-    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17364/recipe-fix-20261208-132234-d350)</sub>"
+    - Use .gemini/skills/reviewgen-greenfield-mockgcp/SKILL.md to conduct the review.
 onStart:
     comment: AI Factory started reviewing this pull request in a sandbox.
-runName: review-17377-e14be16-1796749710
+runName: review-17377-e43db59-1796775138
 rule: review
 recipe: review
 apply: submit-review

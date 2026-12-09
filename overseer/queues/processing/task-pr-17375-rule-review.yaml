@@ -1,0 +1,22 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17375
+number: 17375
+priority: medium
+phase: 1
+createdAt: 2026-12-08T15:05:18Z
+enqueuedAt: 2026-12-09T02:20:09.466109198Z
+triggerEventTime: 2026-12-09T02:08:27Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-09T02:08:27Z for commit daf2330 (committer date 2026-12-09T01:02:25Z)
+startedAt: 2026-12-09T02:20:17.429716946Z
+assignee: hopper-coder-bot
+status: Running
+commitSHA: daf2330650fb410c1902dcb57e05df908b66e222
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-mockgcp/SKILL.md to conduct the review.
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-17375-daf2330-1796782809
+rule: review
+recipe: review
+apply: submit-review
