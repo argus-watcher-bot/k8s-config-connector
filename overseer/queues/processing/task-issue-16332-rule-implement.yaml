@@ -1,0 +1,29 @@
+type: issue-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/16332
+number: 16332
+priority: medium
+phase: 3
+createdAt: 2026-11-23T09:51:11Z
+enqueuedAt: 2026-12-09T05:19:13.527883108Z
+triggerEventTime: 2026-11-23T09:51:11Z
+triggerReason: IssueCreated
+triggerNotes: 'Issue #16332 created at 2026-11-23T09:51:11Z with trigger label ''overseer'''
+startedAt: 2026-12-09T05:19:43.446367247Z
+assignee: ada-coder-bot
+status: Running
+onStart:
+    assign:
+        - '{{bot}}'
+    comment: AI Factory started implementing this issue's plan in a sandbox.
+onFailure:
+    comment: Implementing the plan failed; apply the implement label again to retry.
+onEnd:
+    unlabel:
+        - overseer/implement
+runName: implement-16332-head-1796793553
+rule: implement
+recipe: fix-with-plan
+apply: open-pr
+inputs:
+    draft: "false"
+    labels: overseer
