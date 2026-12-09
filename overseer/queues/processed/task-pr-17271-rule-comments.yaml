@@ -4,19 +4,20 @@ number: 17271
 priority: medium
 phase: 1
 createdAt: 2026-12-07T08:28:55Z
-enqueuedAt: 2026-12-08T07:22:01.768179324Z
-triggerEventTime: 2026-12-08T07:12:58Z
+enqueuedAt: 2026-12-09T07:21:50.758880077Z
+triggerEventTime: 2026-12-09T07:03:46Z
 triggerReason: PRCommentsAdded
-triggerNotes: Oldest unaddressed review by acpana added at 2026-12-08T07:12:58Z (ID 6235851470) since last commit ca68371 (committer date 2026-12-08T01:25:37Z)
-startedAt: 2026-12-08T07:22:17.892760502Z
-completedAt: 2026-12-08T08:24:52.552493452Z
+triggerNotes: Retrying the failed address-comments task (retry 1) on commit 1b19ca1
+startedAt: 2026-12-09T07:22:20.154254163Z
+completedAt: 2026-12-09T07:42:29.832044343Z
 assignee: hopper-coder-bot
 status: Completed
-commitSHA: ca683719a069a37a1af4e8f9e35b479ab337d88f
+commitSHA: 1b19ca197e34df6f8730d70646ee464d124ae5ba
+retryCount: 1
 acknowledge: feedback
 onStart:
     comment: AI Factory started addressing review feedback for this pull request.
-runName: comments-17271-ca68371-1796714521
+runName: comments-17271-1b19ca1-1796800910
 rule: comments
 recipe: care-comments
 apply: post-replies

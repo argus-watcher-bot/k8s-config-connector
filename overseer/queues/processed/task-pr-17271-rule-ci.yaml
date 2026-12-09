@@ -4,21 +4,21 @@ number: 17271
 priority: medium
 phase: 3
 createdAt: 2026-12-07T08:28:55Z
-enqueuedAt: 2026-12-08T08:52:08.168398513Z
-triggerEventTime: 2026-12-08T08:46:13Z
+enqueuedAt: 2026-12-09T06:27:54.089086256Z
+triggerEventTime: 2026-12-09T06:22:47Z
 triggerReason: PRCheckFailed
-triggerNotes: Earliest CI failure in 'golangci-lint' (failure) at 2026-12-08T08:46:13Z; total 1 failed check(s) on commit 7415b37
-startedAt: 2026-12-08T08:52:57.018107595Z
-completedAt: 2026-12-08T09:00:04.988955241Z
+triggerNotes: Earliest CI failure in 'tests-preview' (failure) at 2026-12-09T06:22:47Z; total 1 failed check(s) on commit 1b19ca1
+startedAt: 2026-12-09T06:28:03.414468765Z
+completedAt: 2026-12-09T06:32:51.655283102Z
 assignee: hopper-coder-bot
 status: Completed
-commitSHA: 7415b378a91fb1983eea14efe50d7531e6cf0b12
+commitSHA: 1b19ca197e34df6f8730d70646ee464d124ae5ba
 onStart:
     comment: |-
         AI Factory started investigating CI check failures for this pull request.
 
         Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
-runName: ci-17271-7415b37-1796719928
+runName: ci-17271-1b19ca1-1796797674
 rule: ci
 recipe: care-ci
 apply: post-replies
