@@ -4,12 +4,12 @@ number: 17288
 priority: medium
 phase: 3
 createdAt: 2026-12-07T22:42:24Z
-enqueuedAt: 2026-12-08T03:54:31.458506657Z
+enqueuedAt: 2026-12-09T19:45:28.76582104Z
 triggerEventTime: 2026-12-07T23:30:55Z
 triggerReason: PRCheckFailed
 triggerNotes: Earliest CI failure in 'Validate PR Release Note' (failure) at 2026-12-07T23:30:55Z; total 1 failed check(s) on commit a9d17e2
-startedAt: 2026-12-08T03:54:56.415880826Z
-completedAt: 2026-12-08T03:58:44.746795699Z
+startedAt: 2026-12-09T19:46:06.521023442Z
+completedAt: 2026-12-09T19:56:45.452179254Z
 assignee: neumann-coder-bot
 status: Completed
 commitSHA: a9d17e2b89abe136fa59b3ffc49217327bfce394
@@ -18,7 +18,7 @@ onStart:
         AI Factory started investigating CI check failures for this pull request.
 
         Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
-runName: ci-17288-a9d17e2-1796702071
+runName: ci-17288-a9d17e2-1796845528
 rule: ci
 recipe: care-ci
 apply: post-replies
