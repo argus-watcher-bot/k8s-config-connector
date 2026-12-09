@@ -1,0 +1,26 @@
+type: issue-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/4755
+number: 4755
+priority: medium
+phase: 3
+createdAt: 2025-07-02T21:59:41Z
+enqueuedAt: 2026-12-09T05:07:11.874258419Z
+triggerEventTime: 2025-07-02T21:59:41Z
+triggerReason: IssueCreated
+triggerNotes: 'Issue #4755 created at 2025-07-02T21:59:41Z with trigger label ''overseer'''
+startedAt: 2026-12-09T05:07:17.06721449Z
+completedAt: 2026-12-09T05:17:45.798076309Z
+assignee: hopper-coder-bot
+status: Completed
+onSuccess:
+    label:
+        - overseer/planned
+onFailure:
+    comment: Planning failed; apply the plan label again to retry.
+onEnd:
+    unlabel:
+        - overseer/plan
+runName: plan-4755-head-1796792831
+rule: plan
+recipe: plan
+apply: comment
