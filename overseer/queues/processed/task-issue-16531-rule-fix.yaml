@@ -4,19 +4,19 @@ number: 16531
 priority: medium
 phase: 3
 createdAt: 2026-11-26T13:57:52Z
-enqueuedAt: 2026-11-26T13:59:54.231992908Z
+enqueuedAt: 2026-12-09T18:41:20.418105677Z
 triggerEventTime: 2026-11-26T13:57:53Z
 triggerReason: IssueLabeled
 triggerNotes: 'Issue #16531 created at 2026-11-26T13:57:52Z; trigger label ''overseer'' added by argus-watcher-bot at 2026-11-26T13:57:53Z'
-startedAt: 2026-11-26T13:59:56.398876131Z
-completedAt: 2026-11-26T15:41:39.185434343Z
+startedAt: 2026-12-09T18:41:41.879124388Z
+completedAt: 2026-12-09T19:57:02.649122125Z
 assignee: neumann-coder-bot
 status: Completed
 onStart:
     assign:
         - '{{bot}}'
     comment: AI Factory started fixing this issue in a sandbox.
-runName: fix-16531-head-1795701594
+runName: fix-16531-head-1796841680
 rule: fix
 recipe: fix
 apply: open-pr
