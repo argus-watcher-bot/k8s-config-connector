@@ -1,0 +1,31 @@
+type: issue-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/16041
+number: 16041
+priority: medium
+phase: 3
+createdAt: 2026-11-18T18:25:29Z
+enqueuedAt: 2026-12-09T05:57:30.452716984Z
+triggerEventTime: 2026-11-18T21:40:42Z
+triggerReason: IssueLabeled
+triggerNotes: 'Issue #16041 created at 2026-11-18T18:25:29Z; trigger label ''overseer'' added by acpana at 2026-11-18T21:40:42Z'
+startedAt: 2026-12-09T06:02:58.017221412Z
+completedAt: 2026-12-09T06:03:30.125403826Z
+assignee: lovelace-coder-bot
+status: Failed
+error: 'exit status 1: running recipe: task failed with exit code 137'
+onStart:
+    assign:
+        - '{{bot}}'
+    comment: AI Factory started implementing this issue's plan in a sandbox.
+onFailure:
+    comment: Implementing the plan failed; apply the implement label again to retry.
+onEnd:
+    unlabel:
+        - overseer/implement
+runName: implement-16041-head-1796795850
+rule: implement
+recipe: fix-with-plan
+apply: open-pr
+inputs:
+    draft: "false"
+    labels: overseer

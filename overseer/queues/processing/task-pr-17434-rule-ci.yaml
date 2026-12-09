@@ -1,0 +1,23 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17434
+number: 17434
+priority: medium
+phase: 3
+createdAt: 2026-12-09T05:32:48Z
+enqueuedAt: 2026-12-09T07:55:58.788198135Z
+triggerEventTime: 2026-12-09T07:50:56Z
+triggerReason: PRCheckFailed
+triggerNotes: Earliest CI failure in 'fuzz-roundtrippers-1-of-8' (failure) at 2026-12-09T07:50:56Z; total 2 failed check(s) on commit 2415d6e
+startedAt: 2026-12-09T07:56:26.366524384Z
+assignee: neumann-coder-bot
+status: Running
+commitSHA: 2415d6e51980ddff7410be5b0343a4eca18f3c8d
+onStart:
+    comment: |-
+        AI Factory started investigating CI check failures for this pull request.
+
+        Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
+runName: ci-17434-2415d6e-1796802958
+rule: ci
+recipe: care-ci
+apply: post-replies
