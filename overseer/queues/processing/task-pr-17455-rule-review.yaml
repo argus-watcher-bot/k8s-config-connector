@@ -1,0 +1,32 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17455
+number: 17455
+priority: medium
+phase: 1
+createdAt: 2026-12-09T10:25:08Z
+enqueuedAt: 2026-12-09T11:02:44.760248988Z
+triggerEventTime: 2026-12-09T11:02:38Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-09T11:02:38Z for commit 67c1834 (committer date 2026-12-09T10:22:55Z)
+startedAt: 2026-12-09T11:02:59.474232269Z
+assignee: hopper-coder-bot
+status: Running
+commitSHA: 67c18345b8ad426153ebe5e5ad6a985ed231cc7c
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-controller/SKILL.md to conduct the review.
+    - '### KCC Greenfield Controller Auto-Review Results'
+    - '**Trigger criteria matched**: Yes'
+    - '**Post-Judgement, One-Shot Generation, & `static_config.go`**: Pass - (`judgement_queue.yaml` entries resolved, `generate.sh` does not invoke `generate-controller`/`generate-fuzzer`, files have `+generated:controller` / `+generated:fuzzer`, `static_config.go` updated, and `LoggingCMEKSetting` remains in `BLOCKED_KINDS`)'
+    - '**Client Creation & Reference Normalization**: Pass - (GAPIC REST client used with `m.config.RESTClientOptions()`, and `common.NormalizeGreenfieldReferences` called before `GetIdentity` in `AdapterForObject`)'
+    - '**CompareGreenfieldSpec & Structured Reporting**: Pass - (`common.CompareGreenfieldSpec` used, diff reported via `structuredreporting.ReportDiff`)'
+    - '**LRO Wait & Mandatory Status Updates**: Pass - (`UpdateCmekSettings` is a unary RPC, status `externalRef` updated on all reconcile paths)'
+    - '**Fuzzer & Real-GCP Test Coverage**: Pass - (`loggingcmeksetting_fuzzer.generated.go` passes round-trip fuzz tests; minimal and maximal fixtures recorded against real GCP `cnrm-barni-4` with authentic `_http.log` and `_audit_probe.log`; ratcheting enabled)'
+    - '#### Detailed Findings / Actions Required:'
+    - None. All Greenfield Controller step criteria and invariants are satisfied.
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17452/recipe-fix-20261209-081236-106b)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-17455-67c1834-1796814164
+rule: review
+recipe: review
+apply: submit-review
