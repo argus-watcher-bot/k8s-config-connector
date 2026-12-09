@@ -4,20 +4,19 @@ number: 17458
 priority: medium
 phase: 3
 createdAt: 2026-12-09T10:55:23Z
-enqueuedAt: 2026-12-09T10:56:37.972227741Z
+enqueuedAt: 2026-12-09T11:22:13.077216661Z
 triggerEventTime: 2026-12-09T10:55:25Z
 triggerReason: IssueLabeled
 triggerNotes: 'Issue #17458 created at 2026-12-09T10:55:23Z; trigger label ''overseer'' added by argus-watcher-bot at 2026-12-09T10:55:25Z'
-startedAt: 2026-12-09T10:56:50.227034165Z
-completedAt: 2026-12-09T10:57:17.025281734Z
+startedAt: 2026-12-09T11:22:40.812338521Z
+completedAt: 2026-12-09T11:32:57.835275874Z
 assignee: ada-coder-bot
-status: Failed
-error: 'exit status 1: running recipe: task failed with exit code 137'
+status: Completed
 onStart:
     assign:
         - '{{bot}}'
     comment: AI Factory started fixing this issue in a sandbox.
-runName: fix-17458-head-1796813797
+runName: fix-17458-head-1796815333
 rule: fix
 recipe: fix
 apply: open-pr
