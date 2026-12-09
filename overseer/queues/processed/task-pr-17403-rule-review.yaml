@@ -1,0 +1,31 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17403
+number: 17403
+priority: medium
+phase: 1
+createdAt: 2026-12-08T23:38:10Z
+enqueuedAt: 2026-12-09T00:58:14.91894872Z
+triggerEventTime: 2026-12-09T00:52:52Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-09T00:52:52Z for commit b95a1e0 (committer date 2026-12-08T23:23:26Z)
+startedAt: 2026-12-09T00:58:39.217516904Z
+completedAt: 2026-12-09T01:10:51.856653774Z
+assignee: neumann-coder-bot
+status: Completed
+commitSHA: b95a1e0a622db7525556f5a505c4fa9f69842991
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-new-types/SKILL.md to conduct the review.
+    - '### KCC Greenfield Step 1 (Prepopulate) Auto-Review Results'
+    - '**Trigger criteria matched**: Yes'
+    - '**`generate.sh` & Flags Check**: Pass - (`generate-types --prepopulate-resource`, `generate-identity`, `generate-mapper` with `--prepopulate-resource`, and no `--allow-non-ga-proto`)'
+    - '**Judgement Queue Open Check**: Pass - (`apis/logging/judgement_queue.yaml` has `untriaged-bulk-generation` with `status: open`)'
+    - '**Mechanical Output & Idempotency**: Pass - (`./apis/logging/generate.sh` produces zero diff and generated files contain no manual edits)'
+    - '**Release Bundle Blocklist (`BLOCKED_KINDS`)**: Pass - (`LoggingCMEKSettings` added in alphabetical order to `BLOCKED_KINDS` in `dev/tasks/build-release-bundle`)'
+    - '**Mapper Compilation & `apichecks`**: Pass - (`apis/logging/...` and `pkg/controller/direct/logging/...` build, `tests/apichecks/...` passes)'
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17399/recipe-fix-20261208-225444-d92d)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-17403-b95a1e0-1796777894
+rule: review
+recipe: review
+apply: submit-review

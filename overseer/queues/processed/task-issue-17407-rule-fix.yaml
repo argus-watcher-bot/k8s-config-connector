@@ -1,0 +1,25 @@
+type: issue-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/17407
+number: 17407
+priority: medium
+phase: 3
+createdAt: 2026-12-09T00:11:34Z
+enqueuedAt: 2026-12-09T00:15:36.068176006Z
+triggerEventTime: 2026-12-09T00:11:35Z
+triggerReason: IssueLabeled
+triggerNotes: 'Issue #17407 created at 2026-12-09T00:11:34Z; trigger label ''overseer'' added by feynman-agent-bot at 2026-12-09T00:11:35Z'
+startedAt: 2026-12-09T00:15:37.531825487Z
+completedAt: 2026-12-09T01:16:48.664173925Z
+assignee: hopper-coder-bot
+status: Completed
+onStart:
+    assign:
+        - '{{bot}}'
+    comment: AI Factory started fixing this issue in a sandbox.
+runName: fix-17407-head-1796775336
+rule: fix
+recipe: fix
+apply: open-pr
+inputs:
+    draft: "false"
+prLabels: true
