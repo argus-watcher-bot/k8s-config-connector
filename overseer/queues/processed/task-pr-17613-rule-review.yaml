@@ -1,0 +1,31 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17613
+number: 17613
+priority: medium
+phase: 1
+createdAt: 2026-12-10T07:08:01Z
+enqueuedAt: 2026-12-10T07:39:05.488591941Z
+triggerEventTime: 2026-12-10T07:38:32Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-10T07:38:32Z for commit 23db627 (committer date 2026-12-10T06:58:48Z)
+startedAt: 2026-12-10T07:39:39.989698743Z
+completedAt: 2026-12-10T07:54:14.066683256Z
+assignee: neumann-coder-bot
+status: Completed
+commitSHA: 23db6271cd9e16fcf051e1cb6b64aa935276775a
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-new-types/SKILL.md to conduct the review.
+    - '### KCC Greenfield Step 1 (Prepopulate) Auto-Review Results'
+    - '**Trigger criteria matched**: Yes'
+    - '**`generate.sh` & Flags Check**: Pass - (`generate-types --prepopulate-resource`, `generate-identity`, `generate-mapper --prepopulate-resource`, and no `--allow-non-ga-proto`)'
+    - '**Judgement Queue Open Check**: Pass - (`apis/logging/judgement_queue.yaml` has `untriaged-bulk-generation` with `status: open` and no premature manual resolutions)'
+    - '**Mechanical Output & Idempotency**: Pass - (`./apis/logging/generate.sh` produces zero diff and `<kind>_types.go` was not hand-edited)'
+    - '**Release Bundle Blocklist (`BLOCKED_KINDS`)**: Pass - (`LoggingSetting` is added in alphabetical order to `BLOCKED_KINDS` in `dev/tasks/build-release-bundle`)'
+    - '**Mapper Compilation & `apichecks`**: Pass - (`apis/logging/...` and `pkg/controller/direct/logging/...` build, `tests/apichecks/...` passes without unauthorized exception edits)'
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17600/recipe-fix-20261210-062839-b571)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-17613-23db627-1796888345
+rule: review
+recipe: review
+apply: submit-review

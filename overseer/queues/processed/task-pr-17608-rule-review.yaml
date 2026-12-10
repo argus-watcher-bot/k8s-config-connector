@@ -1,0 +1,31 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17608
+number: 17608
+priority: medium
+phase: 1
+createdAt: 2026-12-10T07:00:56Z
+enqueuedAt: 2026-12-10T07:51:34.215771529Z
+triggerEventTime: 2026-12-10T07:40:10Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-10T07:40:10Z for commit c12d302 (committer date 2026-12-10T06:49:03Z)
+startedAt: 2026-12-10T07:51:51.51917919Z
+completedAt: 2026-12-10T08:13:11.264893276Z
+assignee: neumann-coder-bot
+status: Completed
+commitSHA: c12d30241f67c0e566658d9f13efcd4ce55e8564
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-new-types/SKILL.md to conduct the review.
+    - '### KCC Greenfield Step 1 (Prepopulate) Auto-Review Results'
+    - '**Trigger criteria matched**: Yes'
+    - '**`generate.sh` & Flags Check**: Pass - (`generate-types --prepopulate-resource`, `generate-identity`, `generate-mapper --prepopulate-resource`, and no `--allow-non-ga-proto`)'
+    - '**Judgement Queue Open Check**: Pass - (`apis/observability/judgement_queue.yaml` has `untriaged-bulk-generation` with `status: open`)'
+    - '**Mechanical Output & Idempotency**: Pass - (`./apis/observability/generate.sh` produces zero diff and generated files contain no manual edits)'
+    - '**Release Bundle Blocklist (`BLOCKED_KINDS`)**: Pass - (`ObservabilityScope` added in alphabetical order to `BLOCKED_KINDS` in `dev/tasks/build-release-bundle`)'
+    - '**Mapper Compilation & `apichecks`**: Pass - (`apis/observability/...` and `pkg/controller/direct/observability/...` build, `tests/apichecks/...` passes)'
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17592/recipe-fix-20261210-062105-2914)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-17608-c12d302-1796889094
+rule: review
+recipe: review
+apply: submit-review

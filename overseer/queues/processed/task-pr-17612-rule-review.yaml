@@ -1,0 +1,31 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17612
+number: 17612
+priority: medium
+phase: 1
+createdAt: 2026-12-10T07:02:59Z
+enqueuedAt: 2026-12-10T07:51:36.074989349Z
+triggerEventTime: 2026-12-10T07:42:08Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-10T07:42:08Z for commit eca5bd3 (committer date 2026-12-10T06:51:11Z)
+startedAt: 2026-12-10T07:51:55.919209651Z
+completedAt: 2026-12-10T08:12:06.854500174Z
+assignee: ada-coder-bot
+status: Completed
+commitSHA: eca5bd3cab990ce2ed6649797706e7c148063550
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-new-types/SKILL.md to conduct the review.
+    - '### KCC Greenfield Step 1 (Prepopulate) Auto-Review Results'
+    - '**Trigger criteria matched**: Yes'
+    - '**`generate.sh` & Flags Check**: Pass - (`generate-types --prepopulate-resource`, `generate-identity`, `generate-mapper --prepopulate-resource`, and no `--allow-non-ga-proto`)'
+    - '**Judgement Queue Open Check**: Pass - (`apis/aiplatform/judgement_queue.yaml` has `untriaged-bulk-generation` with `status: open`)'
+    - '**Mechanical Output & Idempotency**: Pass - (`./apis/aiplatform/generate.sh` produces zero diff and generated files contain no manual edits)'
+    - '**Release Bundle Blocklist (`BLOCKED_KINDS`)**: Pass - (`AIPlatformMetadataSchema` added in alphabetical order to `BLOCKED_KINDS` in `dev/tasks/build-release-bundle`)'
+    - '**Mapper Compilation & `apichecks`**: Pass - (`apis/aiplatform/...` and `pkg/controller/direct/aiplatform/...` build, `tests/apichecks/...` passes)'
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17598/recipe-fix-20261210-062859-bac8)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-17612-eca5bd3-1796889096
+rule: review
+recipe: review
+apply: submit-review

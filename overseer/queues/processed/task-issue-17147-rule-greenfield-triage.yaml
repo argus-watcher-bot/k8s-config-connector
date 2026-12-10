@@ -4,12 +4,12 @@ number: 17147
 priority: medium
 phase: 3
 createdAt: 2026-12-04T05:03:09Z
-enqueuedAt: 2026-12-04T05:03:55.550306202Z
-triggerEventTime: 2026-12-04T05:03:11Z
+enqueuedAt: 2026-12-10T06:06:56.870420204Z
+triggerEventTime: 2026-12-10T06:06:33Z
 triggerReason: IssueLabeled
-triggerNotes: 'Issue #17147 created at 2026-12-04T05:03:09Z; trigger label ''overseer'' added by argus-watcher-bot at 2026-12-04T05:03:11Z'
-startedAt: 2026-12-04T05:03:58.528323685Z
-completedAt: 2026-12-04T05:14:15.392602588Z
+triggerNotes: 'Issue #17147 created at 2026-12-04T05:03:09Z; trigger label ''overseer'' added by argus-watcher-bot at 2026-12-10T06:06:33Z'
+startedAt: 2026-12-10T06:07:12.269894921Z
+completedAt: 2026-12-10T06:11:05.174106019Z
 assignee: hopper-coder-bot
 status: Completed
 onSuccess:
@@ -18,7 +18,7 @@ onSuccess:
     unlabel:
         - overseer/triage
         - overseer
-runName: greenfield-triage-17147-head-1796360635
+runName: greenfield-triage-17147-head-1796882816
 rule: greenfield-triage
 recipe: greenfield-triage
 apply: comment,label

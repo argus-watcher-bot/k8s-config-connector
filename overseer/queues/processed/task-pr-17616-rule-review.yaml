@@ -1,0 +1,31 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17616
+number: 17616
+priority: medium
+phase: 1
+createdAt: 2026-12-10T07:13:36Z
+enqueuedAt: 2026-12-10T07:51:25.795987725Z
+triggerEventTime: 2026-12-10T07:48:46Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-10T07:48:46Z for commit ac83a63 (committer date 2026-12-10T06:51:22Z)
+startedAt: 2026-12-10T07:51:39.930364988Z
+completedAt: 2026-12-10T08:05:55.269386552Z
+assignee: neumann-coder-bot
+status: Completed
+commitSHA: ac83a630d1314d468854dca9f6222a4f80123ab3
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-new-types/SKILL.md to conduct the review.
+    - '### KCC Greenfield Step 1 (Prepopulate) Auto-Review Results'
+    - '**Trigger criteria matched**: Yes'
+    - '**`generate.sh` & Flags Check**: Pass - (`generate-types --prepopulate-resource`, `generate-identity`, `generate-mapper --prepopulate-resource`, and no `--allow-non-ga-proto`)'
+    - '**Judgement Queue Open Check**: Pass - (`apis/speech/judgement_queue.yaml` has `untriaged-bulk-generation` with `status: open`)'
+    - '**Mechanical Output & Idempotency**: Pass - (`./apis/speech/generate.sh` produces zero diff and generated files contain no manual edits)'
+    - '**Release Bundle Blocklist (`BLOCKED_KINDS`)**: Pass - (`SpeechConfig` added in alphabetical order to `BLOCKED_KINDS` in `dev/tasks/build-release-bundle`)'
+    - '**Mapper Compilation & `apichecks`**: Pass - (`apis/speech/...` and `pkg/controller/direct/speech/...` build, `tests/apichecks/...` passes)'
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17590/recipe-fix-20261210-062032-90c0)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-17616-ac83a63-1796889085
+rule: review
+recipe: review
+apply: submit-review

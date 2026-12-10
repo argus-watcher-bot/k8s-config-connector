@@ -1,0 +1,31 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17607
+number: 17607
+priority: medium
+phase: 1
+createdAt: 2026-12-10T06:59:46Z
+enqueuedAt: 2026-12-10T07:39:18.2567835Z
+triggerEventTime: 2026-12-10T07:32:33Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-10T07:32:33Z for commit 4472ee1 (committer date 2026-12-10T06:47:09Z)
+startedAt: 2026-12-10T07:39:44.139357382Z
+completedAt: 2026-12-10T07:53:47.366881809Z
+assignee: ada-coder-bot
+status: Completed
+commitSHA: 4472ee1f7f17c7ba147520fa80abdef8b17ac7e8
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-new-types/SKILL.md to conduct the review.
+    - '### KCC Greenfield Step 1 (Prepopulate) Auto-Review Results'
+    - '**Trigger criteria matched**: Yes'
+    - '**`generate.sh` & Flags Check**: Pass - (`generate-types --prepopulate-resource`, `generate-identity`, and no `--allow-non-ga-proto`)'
+    - '**Judgement Queue Open Check**: Pass - (`apis/contactcenterinsights/judgement_queue.yaml` has `untriaged-bulk-generation` with `status: open`)'
+    - '**Mechanical Output & Idempotency**: Pass - (`./apis/contactcenterinsights/generate.sh` produces zero diff and generated files contain no manual edits)'
+    - '**Release Bundle Blocklist (`BLOCKED_KINDS`)**: Pass - (`CCInsightsSetting` added in alphabetical order to `BLOCKED_KINDS` in `dev/tasks/build-release-bundle`)'
+    - '**Mapper Compilation & `apichecks`**: Pass - (`apis/contactcenterinsights/...` and `pkg/controller/direct/contactcenterinsights/...` build, `tests/apichecks/...` passes)'
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17595/recipe-fix-20261210-062156-0e54)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-17607-4472ee1-1796888358
+rule: review
+recipe: review
+apply: submit-review

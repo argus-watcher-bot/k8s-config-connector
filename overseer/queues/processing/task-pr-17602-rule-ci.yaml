@@ -1,23 +1,23 @@
 type: pr-rule
-url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17507
-number: 17507
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17602
+number: 17602
 priority: medium
 phase: 3
-createdAt: 2026-12-09T22:58:52Z
-enqueuedAt: 2026-12-10T05:01:02.278777643Z
-triggerEventTime: 2026-12-10T04:53:19Z
+createdAt: 2026-12-10T06:40:04Z
+enqueuedAt: 2026-12-10T08:25:37.778695634Z
+triggerEventTime: 2026-12-10T08:20:55Z
 triggerReason: PRCheckFailed
-triggerNotes: Earliest CI failure in 'tests-e2e-fixtures-dataflow' (failure) at 2026-12-10T04:53:19Z; total 5 failed check(s) on commit b1ad2a1
-startedAt: 2026-12-10T05:01:46.458033442Z
+triggerNotes: Earliest CI failure in 'validate-manifests' (failure) at 2026-12-10T08:20:55Z; total 1 failed check(s) on commit 906f827
+startedAt: 2026-12-10T08:25:47.39664559Z
 assignee: hopper-coder-bot
 status: Running
-commitSHA: b1ad2a1e4159a007e8ae7f6f34a71f5c3a71dbae
+commitSHA: 906f827329a8a73565411a6872394780bd367dde
 onStart:
     comment: |-
         AI Factory started investigating CI check failures for this pull request.
 
         Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
-runName: ci-17507-b1ad2a1-1796878862
+runName: ci-17602-906f827-1796891137
 rule: ci
 recipe: care-ci
 apply: post-replies

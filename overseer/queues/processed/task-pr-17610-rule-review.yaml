@@ -1,0 +1,33 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17610
+number: 17610
+priority: medium
+phase: 1
+createdAt: 2026-12-10T07:01:12Z
+enqueuedAt: 2026-12-10T07:51:32.252373089Z
+triggerEventTime: 2026-12-10T07:40:03Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-10T07:40:03Z for commit 498deb6 (committer date 2026-12-10T06:44:46Z)
+startedAt: 2026-12-10T07:51:46.913503108Z
+completedAt: 2026-12-10T08:06:40.574075319Z
+assignee: ada-coder-bot
+status: Completed
+commitSHA: 498deb6793263810a22d9fe131487850fc74bb05
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-new-types/SKILL.md to conduct the review.
+    - '### KCC Greenfield Step 1 (Prepopulate) Auto-Review Results'
+    - '**Trigger criteria matched**: Yes'
+    - '**`generate.sh` & Flags Check**: Pass - (`generate-types --prepopulate-resource`, `generate-identity`, `generate-mapper --prepopulate-resource`, and no `--allow-non-ga-proto`)'
+    - '**Judgement Queue Open Check**: Pass - (`apis/livestream/judgement_queue.yaml` has `untriaged-bulk-generation` with `status: open`)'
+    - '**Mechanical Output & Idempotency**: Pass - (`./apis/livestream/generate.sh` produces zero diff and generated files contain no manual edits)'
+    - '**Release Bundle Blocklist (`BLOCKED_KINDS`)**: Pass - (`LiveStreamPool` added in alphabetical order to `BLOCKED_KINDS` in `dev/tasks/build-release-bundle`)'
+    - '**Mapper Compilation & `apichecks`**: Pass - (`apis/livestream/...` and `pkg/controller/direct/livestream/...` build, `tests/apichecks/...` passes)'
+    - '#### Detailed Findings / Actions Required:'
+    - None. All Greenfield Step 1a prepopulation criteria and invariants are satisfied.
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17594/recipe-fix-20261210-062033-0fbd)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-17610-498deb6-1796889092
+rule: review
+recipe: review
+apply: submit-review
