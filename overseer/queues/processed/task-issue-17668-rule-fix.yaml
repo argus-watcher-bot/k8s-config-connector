@@ -4,20 +4,19 @@ number: 17668
 priority: medium
 phase: 3
 createdAt: 2026-12-10T15:39:49Z
-enqueuedAt: 2026-12-10T15:40:23.203379665Z
+enqueuedAt: 2026-12-10T17:32:15.263887884Z
 triggerEventTime: 2026-12-10T15:39:51Z
 triggerReason: IssueLabeled
 triggerNotes: 'Issue #17668 created at 2026-12-10T15:39:49Z; trigger label ''overseer'' added by argus-watcher-bot at 2026-12-10T15:39:51Z'
-startedAt: 2026-12-10T15:40:24.766612767Z
-completedAt: 2026-12-10T17:12:10.175816522Z
+startedAt: 2026-12-10T17:32:19.427573839Z
+completedAt: 2026-12-10T20:29:19.916940316Z
 assignee: lovelace-coder-bot
-status: Failed
-error: 'exit status 1: applying the Change for https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/17668: opening the PR: POST https://api.github.com/repos/GoogleCloudPlatform/k8s-config-connector/pulls: 500  []'
+status: Completed
 onStart:
     assign:
         - '{{bot}}'
     comment: AI Factory started fixing this issue in a sandbox.
-runName: fix-17668-head-1796917223
+runName: fix-17668-head-1796923935
 rule: fix
 recipe: fix
 apply: open-pr
