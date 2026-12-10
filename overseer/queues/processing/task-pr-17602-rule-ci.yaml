@@ -4,20 +4,20 @@ number: 17602
 priority: medium
 phase: 3
 createdAt: 2026-12-10T06:40:04Z
-enqueuedAt: 2026-12-10T08:25:37.778695634Z
-triggerEventTime: 2026-12-10T08:20:55Z
+enqueuedAt: 2026-12-10T10:47:21.27409063Z
+triggerEventTime: 2026-12-10T10:43:21Z
 triggerReason: PRCheckFailed
-triggerNotes: Earliest CI failure in 'validate-manifests' (failure) at 2026-12-10T08:20:55Z; total 1 failed check(s) on commit 906f827
-startedAt: 2026-12-10T08:25:47.39664559Z
+triggerNotes: Earliest CI failure in 'validate-generated-files' (failure) at 2026-12-10T10:43:21Z; total 1 failed check(s) on commit 98d279d
+startedAt: 2026-12-10T10:47:49.886147647Z
 assignee: hopper-coder-bot
 status: Running
-commitSHA: 906f827329a8a73565411a6872394780bd367dde
+commitSHA: 98d279d19343b6da11062ce1abc19d4eab98232e
 onStart:
     comment: |-
         AI Factory started investigating CI check failures for this pull request.
 
         Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
-runName: ci-17602-906f827-1796891137
+runName: ci-17602-98d279d-1796899641
 rule: ci
 recipe: care-ci
 apply: post-replies

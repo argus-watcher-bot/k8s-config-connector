@@ -1,0 +1,31 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17617
+number: 17617
+priority: medium
+phase: 1
+createdAt: 2026-12-10T07:22:38Z
+enqueuedAt: 2026-12-10T09:19:18.824224366Z
+triggerEventTime: 2026-12-10T09:13:02Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-10T09:13:02Z for commit b97713a (committer date 2026-12-10T08:27:52Z)
+startedAt: 2026-12-10T09:19:42.78028481Z
+completedAt: 2026-12-10T09:40:40.78748161Z
+assignee: hopper-coder-bot
+status: Completed
+commitSHA: b97713a4160efe30524bd6cd9942e18e3d723a10
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-new-types/SKILL.md to conduct the review.
+    - '### KCC Greenfield Step 1 (Prepopulate) Auto-Review Results'
+    - '**Trigger criteria matched**: Yes'
+    - '**`generate.sh` & Flags Check**: Pass - (`generate-types --prepopulate-resource`, `generate-identity`, `generate-mapper --prepopulate-resource`, and no `--allow-non-ga-proto`)'
+    - '**Judgement Queue Open Check**: Pass - (`apis/networkconnectivity/judgement_queue.yaml` has `untriaged-bulk-generation` with `status: open`)'
+    - '**Mechanical Output & Idempotency**: Pass - (`./apis/networkconnectivity/generate.sh` produces zero uncommitted diffs and generated files contain no manual edits)'
+    - '**Release Bundle Blocklist (`BLOCKED_KINDS`)**: Pass - (`NetworkConnectivityServiceClass` added in alphabetical order to `BLOCKED_KINDS` in `dev/tasks/build-release-bundle`)'
+    - '**Mapper Compilation & `apichecks`**: Pass - (`apis/networkconnectivity/...` and `pkg/controller/direct/networkconnectivity/...` build cleanly, `tests/apichecks/...` passes)'
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17601/recipe-fix-20261210-064200-5838)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-17617-b97713a-1796894358
+rule: review
+recipe: review
+apply: submit-review

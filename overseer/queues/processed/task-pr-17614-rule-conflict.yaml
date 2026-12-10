@@ -4,20 +4,21 @@ number: 17614
 priority: medium
 phase: 2
 createdAt: 2026-12-10T07:08:06Z
-enqueuedAt: 2026-12-10T08:25:53.905827057Z
-triggerEventTime: 2026-12-10T06:51:23Z
+enqueuedAt: 2026-12-10T11:08:59.555925339Z
+triggerEventTime: 2026-12-10T08:31:00Z
 triggerReason: PRMergeConflict
-triggerNotes: 'PR #17614 has merge conflicts with base branch ''master''; head commit 8120158 committer date 2026-12-10T06:51:23Z, PR updated at 2026-12-10T07:15:26Z'
-startedAt: 2026-12-10T08:26:28.068264498Z
-assignee: neumann-coder-bot
-status: Running
-commitSHA: 81201586e2f10f64360e729f178d251f2b8b46d3
+triggerNotes: 'PR #17614 has merge conflicts with base branch ''master''; head commit fa3d77e committer date 2026-12-10T08:31:00Z, PR updated at 2026-12-10T10:38:30Z'
+startedAt: 2026-12-10T11:09:10.224402083Z
+completedAt: 2026-12-10T11:18:24.533385211Z
+assignee: factorybot-robot
+status: Completed
+commitSHA: fa3d77e83786932f94173cd738047c905b5de0cb
 onStart:
     comment: |-
         AI Factory started resolving merge conflicts / rebasing this pull request in a sandbox.
 
         Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
-runName: conflict-17614-8120158-1796891153
+runName: conflict-17614-fa3d77e-1796900939
 rule: conflict
 recipe: care-rebase
 apply: post-replies

@@ -1,0 +1,31 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17627
+number: 17627
+priority: medium
+phase: 1
+createdAt: 2026-12-10T09:31:14Z
+enqueuedAt: 2026-12-10T10:11:21.838600394Z
+triggerEventTime: 2026-12-10T10:06:20Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-10T10:06:20Z for commit b730ec6 (committer date 2026-12-10T08:57:04Z)
+startedAt: 2026-12-10T10:11:34.045797037Z
+completedAt: 2026-12-10T10:25:49.518674006Z
+assignee: ada-coder-bot
+status: Completed
+commitSHA: b730ec6a0bc0347d4a2615e13d749a4247253b1d
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-new-types/SKILL.md to conduct the review.
+    - '### KCC Greenfield Step 2 (Judgement Queue) Auto-Review Results'
+    - '**Trigger criteria matched**: Yes'
+    - '**Judgement Queue Completeness**: Pass - (`untriaged-bulk-generation` and all actionable entries for `SecretManagerBackup` are `resolved`, no entries were deleted, and no `+kcc:guess` comments remain in handwritten files)'
+    - '**Queue Resolution Accuracy**: Pass - (`source_secret` converted to `SourceSecretRef`, `etag` moved from Spec to `ObservedState`, `Labels` preserved in Spec, and valid resource docs URL provided)'
+    - '**Parent, Identity & References**: Pass - (Inlined `*parent.ProjectAndLocationRef` per `go/kcc-oneparent`, `generate-identity` output preserved, template matches proto, and `SecretManagerSecretRef` used for Secret reference)'
+    - '**Unflagged Proto-vs-KRM Audit & Struct Isolation**: Pass - (No subtle unflagged references or unannotated structs, scalar primitives are pointers except inlined location)'
+    - '**Generated Files, Pre-Existing Controller/Fuzzer Sync, & `BLOCKED_KINDS`**: Pass - (CRD/mapper/deepcopy in sync, no pre-existing controller/fuzzer broken, `generate.sh` has no `generate-controller`/`generate-fuzzer` invocation, `SecretManagerBackup` remains in `BLOCKED_KINDS`, and `missingrefs.txt` was not modified)'
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17620/recipe-fix-20261210-081718-cf4f)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-17627-b730ec6-1796897481
+rule: review
+recipe: review
+apply: submit-review

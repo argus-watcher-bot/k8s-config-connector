@@ -1,0 +1,31 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17636
+number: 17636
+priority: medium
+phase: 1
+createdAt: 2026-12-10T10:14:06Z
+enqueuedAt: 2026-12-10T10:57:13.629477724Z
+triggerEventTime: 2026-12-10T10:52:25Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-10T10:52:25Z for commit f469d15 (committer date 2026-12-10T10:08:06Z)
+startedAt: 2026-12-10T10:57:53.127209601Z
+completedAt: 2026-12-10T11:08:27.389525926Z
+assignee: neumann-coder-bot
+status: Completed
+commitSHA: f469d159ba498fa2888c1d3dba910cc21c247418
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-new-types/SKILL.md to conduct the review.
+    - '### KCC Greenfield Step 2 (Judgement Queue) Auto-Review Results'
+    - '**Trigger criteria matched**: Yes'
+    - '**Judgement Queue Completeness**: Pass - (`untriaged-bulk-generation` and all 4 actionable entries for `SpeechConfig` are `resolved`, no entries were deleted, and no `+kcc:guess` comments remain in handwritten files)'
+    - '**Queue Resolution Accuracy**: Pass - (`kmsKeyName` converted to `*kmsv1beta1.KMSCryptoKeyRef`, singleton identity confirmed and accepted, doc URL updated to valid REST reference, no doc comments stripped)'
+    - '**Parent, Identity & References**: Pass - (`*parent.ProjectAndLocationRef` inlined, `generate-identity` output preserved for singleton pattern `projects/{project}/locations/{location}/config` implementing `identity.IdentityV2`, `TestSpeechConfigIdentity_Conformance` passes)'
+    - '**Unflagged Proto-vs-KRM Audit & Struct Isolation**: Pass - (all fields audited against `Config` proto; `ObservedState` retains `UpdateTime`; all primitives are pointers or covered by `ProjectAndLocationRef`)'
+    - '**Generated Files, Pre-Existing Controller/Fuzzer Sync, & `BLOCKED_KINDS`**: Pass - (CRD, mapper, deepcopy updated in sync, no pre-existing controller or fuzzer exists for `SpeechConfig`, `generate.sh` has no `generate-controller`/`generate-fuzzer` calls, `SpeechConfig` remains in `BLOCKED_KINDS`, and `missingrefs.txt` untouched)'
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17631/recipe-fix-20261210-094839-620f)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-17636-f469d15-1796900233
+rule: review
+recipe: review
+apply: submit-review
