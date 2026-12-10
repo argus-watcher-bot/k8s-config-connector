@@ -4,15 +4,15 @@ number: 17674
 priority: medium
 phase: 1
 createdAt: 2026-12-10T16:32:56Z
-enqueuedAt: 2026-12-10T17:22:48.207965465Z
-triggerEventTime: 2026-12-10T17:12:35Z
+enqueuedAt: 2026-12-10T20:32:04.735731023Z
+triggerEventTime: 2026-12-10T20:27:39Z
 triggerReason: PRReadyForReview
-triggerNotes: Automated review triggered; all CI checks passed at 2026-12-10T17:12:35Z for commit 8152a85 (committer date 2026-12-10T16:17:44Z)
-startedAt: 2026-12-10T17:22:57.601430565Z
-completedAt: 2026-12-10T17:35:40.082520052Z
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-10T20:27:39Z for commit b6c4759 (committer date 2026-12-10T17:53:13Z)
+startedAt: 2026-12-10T20:32:21.161024857Z
+completedAt: 2026-12-10T20:45:36.299891847Z
 assignee: hopper-coder-bot
 status: Completed
-commitSHA: 8152a855783db19b7c551b3ad8e899b9cb431a36
+commitSHA: b6c4759315b7240570170580a6a704e5ea94ed81
 instructions:
     - Use .gemini/skills/reviewgen-greenfield-controller/SKILL.md to conduct the review.
     - '### KCC Greenfield Controller Auto-Review Results'
@@ -24,7 +24,7 @@ instructions:
     - '**Fuzzer & Real-GCP Test Coverage**: Pass - (`secretmanagerbackup_fuzzer.generated.go` passes round-trip fuzz tests; minimal and maximal fixtures recorded against real GCP `cnrm-barni-4` with authentic `_http.log` and `_audit_probe.log`; ratcheting enabled)'
 onStart:
     comment: AI Factory started reviewing this pull request in a sandbox.
-runName: review-17674-8152a85-1796923368
+runName: review-17674-b6c4759-1796934724
 rule: review
 recipe: review
 apply: submit-review

@@ -4,19 +4,20 @@ number: 15337
 priority: medium
 phase: 3
 createdAt: 2026-11-10T20:54:15Z
-enqueuedAt: 2026-12-04T20:03:03.488049375Z
+enqueuedAt: 2026-12-10T20:21:33.272316039Z
 triggerEventTime: 2026-12-04T01:03:32Z
 triggerReason: IssueLabeled
 triggerNotes: 'Issue #15337 created at 2026-11-10T20:54:15Z; trigger label ''overseer'' added by argus-watcher-bot at 2026-12-04T01:03:32Z'
-startedAt: 2026-12-04T20:03:30.478067307Z
-completedAt: 2026-12-04T20:14:46.829926738Z
+startedAt: 2026-12-10T20:21:59.964607133Z
+completedAt: 2026-12-10T20:25:09.449015233Z
 assignee: lovelace-coder-bot
 status: Completed
 onSuccess:
+    label:
+        - overseer/triaged
     unlabel:
         - overseer/triage
-        - overseer
-runName: greenfield-triage-15337-head-1796414583
+runName: greenfield-triage-15337-head-1796934093
 rule: greenfield-triage
 recipe: greenfield-triage
 apply: comment,label
