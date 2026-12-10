@@ -4,20 +4,20 @@ number: 17507
 priority: medium
 phase: 3
 createdAt: 2026-12-09T22:58:52Z
-enqueuedAt: 2026-12-10T02:55:18.848489653Z
-triggerEventTime: 2026-12-10T02:52:16Z
+enqueuedAt: 2026-12-10T05:01:02.278777643Z
+triggerEventTime: 2026-12-10T04:53:19Z
 triggerReason: PRCheckFailed
-triggerNotes: Earliest CI failure in 'tests-e2e-fixtures-vertexai' (failure) at 2026-12-10T02:52:16Z; total 7 failed check(s) on commit 639c553
-startedAt: 2026-12-10T02:55:44.462464346Z
+triggerNotes: Earliest CI failure in 'tests-e2e-fixtures-dataflow' (failure) at 2026-12-10T04:53:19Z; total 5 failed check(s) on commit b1ad2a1
+startedAt: 2026-12-10T05:01:46.458033442Z
 assignee: hopper-coder-bot
 status: Running
-commitSHA: 639c55333148ba3f67aad6f17b10933702efdabd
+commitSHA: b1ad2a1e4159a007e8ae7f6f34a71f5c3a71dbae
 onStart:
     comment: |-
         AI Factory started investigating CI check failures for this pull request.
 
         Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
-runName: ci-17507-639c553-1796871318
+runName: ci-17507-b1ad2a1-1796878862
 rule: ci
 recipe: care-ci
 apply: post-replies

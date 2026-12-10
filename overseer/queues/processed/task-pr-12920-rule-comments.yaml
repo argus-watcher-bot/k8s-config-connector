@@ -1,0 +1,22 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/12920
+number: 12920
+priority: medium
+phase: 1
+createdAt: 2026-09-12T05:55:11Z
+enqueuedAt: 2026-12-10T03:38:30.857462812Z
+triggerEventTime: 2026-12-03T05:30:54Z
+triggerReason: PRCommentsAdded
+triggerNotes: Oldest unaddressed comment by anfernee added at 2026-12-03T05:30:54Z (ID 7368820702) since last commit adbc1f8 (committer date 2026-10-02T01:37:45Z)
+startedAt: 2026-12-10T03:38:43.152310113Z
+completedAt: 2026-12-10T04:17:15.512879471Z
+assignee: neumann-coder-bot
+status: Completed
+commitSHA: adbc1f81021bf95c035a4b3d7cda9f04546cc461
+acknowledge: feedback
+onStart:
+    comment: AI Factory started addressing review feedback for this pull request.
+runName: comments-12920-adbc1f8-1796873910
+rule: comments
+recipe: care-comments
+apply: post-replies

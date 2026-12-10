@@ -4,22 +4,21 @@ number: 17521
 priority: medium
 phase: 3
 createdAt: 2026-12-09T23:38:45Z
-enqueuedAt: 2026-12-10T02:33:42.240323769Z
+enqueuedAt: 2026-12-10T03:35:36.87517972Z
 triggerEventTime: 2026-12-10T00:25:41Z
 triggerReason: PRCheckFailed
 triggerNotes: Earliest CI failure in 'unit-tests-1-of-4' (failure) at 2026-12-10T00:25:41Z; total 4 failed check(s) on commit da2f0cd
-startedAt: 2026-12-10T02:34:06.40213804Z
-completedAt: 2026-12-10T03:02:25.954911645Z
+startedAt: 2026-12-10T03:35:53.590832314Z
+completedAt: 2026-12-10T04:04:45.729526832Z
 assignee: lovelace-coder-bot
-status: Failed
-error: 'exit status 1: running recipe: task failed with exit code 1'
+status: Completed
 commitSHA: da2f0cde83266984f71ab2cb055c59deb241c1e0
 onStart:
     comment: |-
         AI Factory started investigating CI check failures for this pull request.
 
         Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
-runName: ci-17521-da2f0cd-1796870022
+runName: ci-17521-da2f0cd-1796873736
 rule: ci
 recipe: care-ci
 apply: post-replies
