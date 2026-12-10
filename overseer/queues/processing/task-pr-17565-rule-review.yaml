@@ -1,0 +1,30 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17565
+number: 17565
+priority: medium
+phase: 1
+createdAt: 2026-12-10T02:19:10Z
+enqueuedAt: 2026-12-10T03:05:42.614640643Z
+triggerEventTime: 2026-12-10T03:03:18Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-10T03:03:18Z for commit 94367ce (committer date 2026-12-10T02:08:56Z)
+startedAt: 2026-12-10T03:05:50.404517146Z
+assignee: ada-coder-bot
+status: Running
+commitSHA: 94367cedb526a42f458a9ea254a9d63a954fdf58
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-new-types/SKILL.md to conduct the review.
+    - '### KCC Greenfield Step 1 (Prepopulate) Auto-Review Results'
+    - '**Trigger criteria matched**: Yes'
+    - '**`generate.sh` & Flags Check**: Pass - (`generate-types --prepopulate-resource`, `generate-identity`, `generate-mapper --prepopulate-resource`, and no `--allow-non-ga-proto`)'
+    - '**Judgement Queue Open Check**: Pass - (`apis/servicemanagement/judgement_queue.yaml` has `untriaged-bulk-generation` with `status: open`)'
+    - '**Mechanical Output & Idempotency**: Pass - (`./apis/servicemanagement/generate.sh` produces zero diff and generated files contain no manual edits)'
+    - '**Release Bundle Blocklist (`BLOCKED_KINDS`)**: Pass - (`ServiceManagementManagedService` added in alphabetical order to `BLOCKED_KINDS` in `dev/tasks/build-release-bundle`)'
+    - '**Mapper Compilation & `apichecks`**: Pass - (`apis/servicemanagement/...` and `pkg/controller/direct/servicemanagement/...` build, `tests/apichecks/...` passes)'
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17562/recipe-fix-20261210-014403-9825)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-17565-94367ce-1796871942
+rule: review
+recipe: review
+apply: submit-review
