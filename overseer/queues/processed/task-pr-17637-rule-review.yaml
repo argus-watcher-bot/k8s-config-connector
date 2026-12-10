@@ -1,0 +1,24 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17637
+number: 17637
+priority: medium
+phase: 1
+createdAt: 2026-12-10T10:18:17Z
+enqueuedAt: 2026-12-10T10:57:08.903153263Z
+triggerEventTime: 2026-12-10T10:54:22Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-10T10:54:22Z for commit 65a1652 (committer date 2026-12-10T10:10:11Z)
+startedAt: 2026-12-10T10:57:45.485455498Z
+completedAt: 2026-12-10T11:13:51.603598859Z
+assignee: neumann-coder-bot
+status: Completed
+commitSHA: 65a1652dadf0d3a1c819b78e3b98ce549047dec5
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-new-types/SKILL.md to conduct the review.
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17628/recipe-fix-20261210-094028-2008)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-17637-65a1652-1796900228
+rule: review
+recipe: review
+apply: submit-review
