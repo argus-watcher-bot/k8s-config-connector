@@ -4,12 +4,12 @@ number: 17149
 priority: medium
 phase: 3
 createdAt: 2026-12-04T05:18:23Z
-enqueuedAt: 2026-12-04T05:20:03.376110814Z
-triggerEventTime: 2026-12-04T05:18:25Z
+enqueuedAt: 2026-12-10T06:06:54.300036331Z
+triggerEventTime: 2026-12-10T06:06:32Z
 triggerReason: IssueLabeled
-triggerNotes: 'Issue #17149 created at 2026-12-04T05:18:23Z; trigger label ''overseer'' added by argus-watcher-bot at 2026-12-04T05:18:25Z'
-startedAt: 2026-12-04T05:20:13.922220718Z
-completedAt: 2026-12-04T05:30:49.213261257Z
+triggerNotes: 'Issue #17149 created at 2026-12-04T05:18:23Z; trigger label ''overseer'' added by argus-watcher-bot at 2026-12-10T06:06:32Z'
+startedAt: 2026-12-10T06:07:11.037133174Z
+completedAt: 2026-12-10T06:12:15.090320922Z
 assignee: lovelace-coder-bot
 status: Completed
 onSuccess:
@@ -18,7 +18,7 @@ onSuccess:
     unlabel:
         - overseer/triage
         - overseer
-runName: greenfield-triage-17149-head-1796361603
+runName: greenfield-triage-17149-head-1796882814
 rule: greenfield-triage
 recipe: greenfield-triage
 apply: comment,label

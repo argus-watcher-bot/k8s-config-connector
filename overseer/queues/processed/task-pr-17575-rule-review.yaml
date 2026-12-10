@@ -4,30 +4,20 @@ number: 17575
 priority: medium
 phase: 1
 createdAt: 2026-12-10T03:15:16Z
-enqueuedAt: 2026-12-10T04:51:07.536501221Z
-triggerEventTime: 2026-12-10T04:40:24Z
+enqueuedAt: 2026-12-10T08:25:49.992756051Z
+triggerEventTime: 2026-12-10T08:17:06Z
 triggerReason: PRReadyForReview
-triggerNotes: Automated review triggered; all CI checks passed at 2026-12-10T04:40:24Z for commit 4061212 (committer date 2026-12-10T04:01:02Z)
-startedAt: 2026-12-10T04:51:37.075157329Z
-completedAt: 2026-12-10T04:59:28.144088585Z
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-10T08:17:06Z for commit 0f2b477 (committer date 2026-12-10T07:36:13Z)
+startedAt: 2026-12-10T08:26:22.617286125Z
+completedAt: 2026-12-10T08:39:09.913348313Z
 assignee: ada-coder-bot
 status: Completed
-commitSHA: 4061212bc5be6314f46d959dce9cd866f510e7b4
+commitSHA: 0f2b477336bb15f8d1620083af91b631ec66ce6d
 instructions:
-    - Use .gemini/skills/reviewgen-greenfield-controller/SKILL.md to conduct the review.
-    - '### KCC Greenfield Controller Auto-Review Results'
-    - '**Trigger criteria matched**: Yes'
-    - '**Post-Judgement, One-Shot Generation, & `static_config.go`**: Pass - (`apis/dialogflowcx/judgement_queue.yaml` entries resolved, `generate.sh` does not invoke `generate-controller`/`generate-fuzzer`, files have `+generated:controller` / `+generated:fuzzer`, `static_config.go` updated, and `DialogflowCXGenerativeSetting` remains in `BLOCKED_KINDS`)'
-    - '**Client Creation & Reference Normalization**: Pass - (GAPIC REST client used with `m.config.RESTClientOptions()`, endpoint formatted as `{location}-dialogflow.googleapis.com`, and `common.NormalizeGreenfieldReferences` called before `GetIdentity` in `AdapterForObject`)'
-    - '**CompareGreenfieldSpec & Structured Reporting**: Pass - (`common.CompareGreenfieldSpec` used with structured reporting of diff, custom `normalize` strips server-default frozen prompt templates)'
-    - '**LRO Wait & Mandatory Status Updates**: Pass - (`UpdateGenerativeSettings` is a unary RPC; status `externalRef` populated on all reconcile paths)'
-    - '**Fuzzer & Real-GCP Test Coverage**: Pass - (`dialogflowcxgenerativesetting_fuzzer.generated.go` passes round-trip fuzz tests; minimal and maximal fixtures recorded against real GCP `cnrm-barni-4` with authentic `_http.log` and `_audit_probe.log`; ratcheting enabled)'
-    - '#### Detailed Findings / Actions Required:'
-    - None. All Greenfield Controller step criteria and invariants are satisfied.
-    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17566/recipe-fix-20261210-022230-2544)</sub>"
+    - Use .gemini/skills/reviewgen-greenfield-mockgcp/SKILL.md to conduct the review.
 onStart:
     comment: AI Factory started reviewing this pull request in a sandbox.
-runName: review-17575-4061212-1796878267
+runName: review-17575-0f2b477-1796891149
 rule: review
 recipe: review
 apply: submit-review

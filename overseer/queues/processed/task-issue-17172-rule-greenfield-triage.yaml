@@ -4,12 +4,12 @@ number: 17172
 priority: medium
 phase: 3
 createdAt: 2026-12-04T18:11:21Z
-enqueuedAt: 2026-12-04T18:13:05.49912136Z
-triggerEventTime: 2026-12-04T18:11:23Z
+enqueuedAt: 2026-12-10T06:06:42.749335232Z
+triggerEventTime: 2026-12-10T06:06:31Z
 triggerReason: IssueLabeled
-triggerNotes: 'Issue #17172 created at 2026-12-04T18:11:21Z; trigger label ''overseer'' added by argus-watcher-bot at 2026-12-04T18:11:23Z'
-startedAt: 2026-12-04T18:13:13.532079464Z
-completedAt: 2026-12-04T18:20:25.64751987Z
+triggerNotes: 'Issue #17172 created at 2026-12-04T18:11:21Z; trigger label ''overseer'' added by argus-watcher-bot at 2026-12-10T06:06:31Z'
+startedAt: 2026-12-10T06:07:08.563143685Z
+completedAt: 2026-12-10T06:11:41.781804518Z
 assignee: neumann-coder-bot
 status: Completed
 onSuccess:
@@ -18,7 +18,7 @@ onSuccess:
     unlabel:
         - overseer/triage
         - overseer
-runName: greenfield-triage-17172-head-1796407985
+runName: greenfield-triage-17172-head-1796882802
 rule: greenfield-triage
 recipe: greenfield-triage
 apply: comment,label

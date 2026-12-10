@@ -4,21 +4,21 @@ number: 17570
 priority: medium
 phase: 3
 createdAt: 2026-12-10T02:37:51Z
-enqueuedAt: 2026-12-10T02:55:26.219355255Z
-triggerEventTime: 2026-12-10T02:41:33Z
+enqueuedAt: 2026-12-10T06:55:04.789831791Z
+triggerEventTime: 2026-12-10T06:31:30Z
 triggerReason: PRCheckFailed
-triggerNotes: Earliest CI failure in 'validate-ensure' (failure) at 2026-12-10T02:41:33Z; total 9 failed check(s) on commit ea55dc4
-startedAt: 2026-12-10T02:55:53.370329314Z
-completedAt: 2026-12-10T03:54:13.530511508Z
+triggerNotes: Earliest CI failure in 'tests-e2e-fixtures-cloudsecuritycompliance' (failure) at 2026-12-10T06:31:30Z; total 5 failed check(s) on commit 3f39312
+startedAt: 2026-12-10T06:55:16.890205203Z
+completedAt: 2026-12-10T06:57:24.232025848Z
 assignee: hopper-coder-bot
 status: Completed
-commitSHA: ea55dc4fa222816c22f4de8c3ece83dec04bd638
+commitSHA: 3f393123b87630378941da3189f175ece4cef53a
 onStart:
     comment: |-
         AI Factory started investigating CI check failures for this pull request.
 
         Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
-runName: ci-17570-ea55dc4-1796871326
+runName: ci-17570-3f39312-1796885704
 rule: ci
 recipe: care-ci
 apply: post-replies
