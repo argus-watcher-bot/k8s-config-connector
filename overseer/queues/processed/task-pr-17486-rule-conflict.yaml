@@ -1,0 +1,24 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17486
+number: 17486
+priority: medium
+phase: 2
+createdAt: 2026-12-09T21:33:33Z
+enqueuedAt: 2026-12-09T21:34:46.465501233Z
+triggerEventTime: 2026-12-09T21:31:39Z
+triggerReason: PRMergeConflict
+triggerNotes: 'PR #17486 has merge conflicts with base branch ''master''; head commit f0604b3 committer date 2026-12-09T21:31:39Z, PR updated at 2026-12-09T21:33:53Z'
+startedAt: 2026-12-09T21:35:17.85444816Z
+completedAt: 2026-12-09T21:46:03.730268958Z
+assignee: ada-coder-bot
+status: Completed
+commitSHA: f0604b375128450d8365f3f868d1e8b3321b645c
+onStart:
+    comment: |-
+        AI Factory started resolving merge conflicts / rebasing this pull request in a sandbox.
+
+        Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
+runName: conflict-17486-f0604b3-1796852086
+rule: conflict
+recipe: care-rebase
+apply: post-replies

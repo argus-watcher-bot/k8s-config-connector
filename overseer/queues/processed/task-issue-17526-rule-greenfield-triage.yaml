@@ -1,0 +1,24 @@
+type: issue-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/17526
+number: 17526
+priority: medium
+phase: 3
+createdAt: 2026-12-09T23:47:34Z
+enqueuedAt: 2026-12-09T23:50:53.330185541Z
+triggerEventTime: 2026-12-09T23:47:36Z
+triggerReason: IssueLabeled
+triggerNotes: 'Issue #17526 created at 2026-12-09T23:47:34Z; trigger label ''overseer'' added by argus-watcher-bot at 2026-12-09T23:47:36Z'
+startedAt: 2026-12-09T23:51:06.612631457Z
+completedAt: 2026-12-10T00:04:07.003980538Z
+assignee: ada-coder-bot
+status: Completed
+onSuccess:
+    label:
+        - overseer/triaged
+    unlabel:
+        - overseer/triage
+        - overseer
+runName: greenfield-triage-17526-head-1796860253
+rule: greenfield-triage
+recipe: greenfield-triage
+apply: comment,label

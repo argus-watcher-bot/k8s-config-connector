@@ -4,21 +4,21 @@ number: 17186
 priority: medium
 phase: 3
 createdAt: 2026-12-04T22:41:00Z
-enqueuedAt: 2026-12-09T03:13:34.441824802Z
-triggerEventTime: 2026-12-09T03:06:32Z
+enqueuedAt: 2026-12-09T21:34:57.553827939Z
+triggerEventTime: 2026-12-09T21:25:55Z
 triggerReason: PRCheckFailed
-triggerNotes: Earliest CI failure in 'tests-e2e-fixtures-compute-4-of-4' (failure) at 2026-12-09T03:06:32Z; total 6 failed check(s) on commit 1007dc5
-startedAt: 2026-12-09T03:13:58.480546732Z
-completedAt: 2026-12-09T03:39:41.627582772Z
+triggerNotes: Earliest CI failure in 'tests-preview' (failure) at 2026-12-09T21:25:55Z; total 1 failed check(s) on commit 2238704
+startedAt: 2026-12-09T21:35:29.734337349Z
+completedAt: 2026-12-09T21:41:35.625821664Z
 assignee: neumann-coder-bot
 status: Completed
-commitSHA: 1007dc5b5d946cfac291fba840c585e497237dd3
+commitSHA: 2238704f06b91d61159320d68914b009824d9293
 onStart:
     comment: |-
         AI Factory started investigating CI check failures for this pull request.
 
         Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
-runName: ci-17186-1007dc5-1796786014
+runName: ci-17186-2238704-1796852097
 rule: ci
 recipe: care-ci
 apply: post-replies

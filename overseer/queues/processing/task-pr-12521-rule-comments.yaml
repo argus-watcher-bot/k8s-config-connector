@@ -1,0 +1,21 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/12521
+number: 12521
+priority: medium
+phase: 1
+createdAt: 2026-08-23T08:54:34Z
+enqueuedAt: 2026-12-09T23:56:31.700617696Z
+triggerEventTime: 2026-12-03T05:32:52Z
+triggerReason: PRCommentsAdded
+triggerNotes: Oldest unaddressed comment by anfernee added at 2026-12-03T05:32:52Z (ID 7368855951) since last commit 4e94076 (committer date 2026-08-27T05:33:00Z)
+startedAt: 2026-12-09T23:56:56.085497833Z
+assignee: hopper-coder-bot
+status: Running
+commitSHA: 4e94076d6f563d094c53ce0a5e37da445a4b0b20
+acknowledge: feedback
+onStart:
+    comment: AI Factory started addressing review feedback for this pull request.
+runName: comments-12521-4e94076-1796860591
+rule: comments
+recipe: care-comments
+apply: post-replies

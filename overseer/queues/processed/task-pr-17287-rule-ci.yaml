@@ -4,21 +4,21 @@ number: 17287
 priority: medium
 phase: 3
 createdAt: 2026-12-07T22:22:47Z
-enqueuedAt: 2026-12-08T01:01:58.520168861Z
-triggerEventTime: 2026-12-07T23:30:10Z
+enqueuedAt: 2026-12-09T21:03:11.854816798Z
+triggerEventTime: 2026-12-09T20:43:39Z
 triggerReason: PRCheckFailed
-triggerNotes: Earliest CI failure in 'tests-e2e-fixtures-notebooks' (failure) at 2026-12-07T23:30:10Z; total 7 failed check(s) on commit 3c16b5f
-startedAt: 2026-12-08T01:02:33.238040095Z
-completedAt: 2026-12-08T01:24:58.475315214Z
+triggerNotes: Earliest CI failure in 'test-mockgcp' (failure) at 2026-12-09T20:43:39Z; total 6 failed check(s) on commit 767a7f4
+startedAt: 2026-12-09T21:03:27.22426542Z
+completedAt: 2026-12-09T21:35:42.587502118Z
 assignee: ada-coder-bot
 status: Completed
-commitSHA: 3c16b5f8b57ef5b341bb4c3eabdb9e03fc512dd4
+commitSHA: 767a7f4403521fe061fb6fb458ac796d2ed0ee4d
 onStart:
     comment: |-
         AI Factory started investigating CI check failures for this pull request.
 
         Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
-runName: ci-17287-3c16b5f-1796691718
+runName: ci-17287-767a7f4-1796850191
 rule: ci
 recipe: care-ci
 apply: post-replies
