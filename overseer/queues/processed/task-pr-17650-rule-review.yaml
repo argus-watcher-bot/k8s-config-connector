@@ -4,21 +4,20 @@ number: 17650
 priority: medium
 phase: 1
 createdAt: 2026-12-10T12:23:54Z
-enqueuedAt: 2026-12-10T12:58:36.228794138Z
-triggerEventTime: 2026-12-10T12:57:15Z
+enqueuedAt: 2026-12-10T16:49:01.885888236Z
+triggerEventTime: 2026-12-10T16:39:48Z
 triggerReason: PRReadyForReview
-triggerNotes: Automated review triggered; all CI checks passed at 2026-12-10T12:57:15Z for commit 627ef60 (committer date 2026-12-10T12:07:44Z)
-startedAt: 2026-12-10T12:58:59.769318082Z
-completedAt: 2026-12-10T13:27:55.980263011Z
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-10T16:39:48Z for commit e117963 (committer date 2026-12-10T15:36:51Z)
+startedAt: 2026-12-10T16:49:18.39258087Z
+completedAt: 2026-12-10T16:59:23.468953928Z
 assignee: hopper-coder-bot
 status: Completed
-commitSHA: 627ef60010305193e3447aaa3629bfa0f086bf03
+commitSHA: e11796354c0300ef3418029011e0163640d63baa
 instructions:
-    - Use .gemini/skills/reviewgen-greenfield-controller/SKILL.md to conduct the review.
-    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17639/recipe-fix-20261210-105645-d80e)</sub>"
+    - Use .gemini/skills/reviewgen-greenfield-mockgcp/SKILL.md to conduct the review.
 onStart:
     comment: AI Factory started reviewing this pull request in a sandbox.
-runName: review-17650-627ef60-1796907516
+runName: review-17650-e117963-1796921341
 rule: review
 recipe: review
 apply: submit-review

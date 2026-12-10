@@ -1,0 +1,26 @@
+type: issue-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/17672
+number: 17672
+priority: medium
+phase: 3
+createdAt: 2026-12-10T16:08:25Z
+enqueuedAt: 2026-12-10T16:10:20.099143908Z
+triggerEventTime: 2026-12-10T16:08:26Z
+triggerReason: IssueLabeled
+triggerNotes: 'Issue #17672 created at 2026-12-10T16:08:25Z; trigger label ''overseer'' added by argus-watcher-bot at 2026-12-10T16:08:26Z'
+startedAt: 2026-12-10T16:10:32.272342945Z
+completedAt: 2026-12-10T17:04:09.783744372Z
+assignee: ada-coder-bot
+status: Failed
+error: 'exit status 1: applying the Change for https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/17672: opening the PR: POST https://api.github.com/repos/GoogleCloudPlatform/k8s-config-connector/pulls: 500  []'
+onStart:
+    assign:
+        - '{{bot}}'
+    comment: AI Factory started fixing this issue in a sandbox.
+runName: fix-17672-head-1796919020
+rule: fix
+recipe: fix
+apply: open-pr
+inputs:
+    draft: "false"
+prLabels: true
