@@ -1,0 +1,21 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17584
+number: 17584
+priority: medium
+phase: 1
+createdAt: 2026-12-10T05:26:23Z
+enqueuedAt: 2026-12-10T13:10:42.643352116Z
+triggerEventTime: 2026-12-10T13:02:34Z
+triggerReason: PRCommentsAdded
+triggerNotes: Oldest unaddressed review by reviewbot-robot added at 2026-12-10T13:02:34Z (ID 6280302444) since last commit ca858df (committer date 2026-12-10T11:46:33Z)
+startedAt: 2026-12-10T13:11:09.494426629Z
+assignee: ada-coder-bot
+status: Running
+commitSHA: ca858df2916d36e6e2f63e1b3a248cbf7b268715
+acknowledge: feedback
+onStart:
+    comment: AI Factory started addressing review feedback for this pull request.
+runName: comments-17584-ca858df-1796908242
+rule: comments
+recipe: care-comments
+apply: post-replies

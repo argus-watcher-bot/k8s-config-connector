@@ -1,0 +1,26 @@
+type: issue-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/17658
+number: 17658
+priority: medium
+phase: 3
+createdAt: 2026-12-10T13:03:36Z
+enqueuedAt: 2026-12-10T13:03:54.711721731Z
+triggerEventTime: 2026-12-10T13:03:38Z
+triggerReason: IssueLabeled
+triggerNotes: 'Issue #17658 created at 2026-12-10T13:03:36Z; trigger label ''overseer'' added by argus-watcher-bot at 2026-12-10T13:03:38Z'
+startedAt: 2026-12-10T13:04:24.693471534Z
+completedAt: 2026-12-10T13:44:10.402952121Z
+assignee: neumann-coder-bot
+status: Failed
+error: 'exit status 1: running recipe: task failed with exit code 1'
+onStart:
+    assign:
+        - '{{bot}}'
+    comment: AI Factory started fixing this issue in a sandbox.
+runName: fix-17658-head-1796907834
+rule: fix
+recipe: fix
+apply: open-pr
+inputs:
+    draft: "false"
+prLabels: true
