@@ -1,0 +1,23 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17517
+number: 17517
+priority: medium
+phase: 3
+createdAt: 2026-12-09T23:34:46Z
+enqueuedAt: 2026-12-10T02:55:35.424536316Z
+triggerEventTime: 2026-12-10T02:36:53Z
+triggerReason: PRCheckFailed
+triggerNotes: Earliest CI failure in 'tests-e2e-fixtures-memorystore' (failure) at 2026-12-10T02:36:53Z; total 6 failed check(s) on commit dce9cd5
+startedAt: 2026-12-10T02:55:57.752910252Z
+assignee: neumann-coder-bot
+status: Running
+commitSHA: dce9cd577358d427132d550dbf920b54449ad62e
+onStart:
+    comment: |-
+        AI Factory started investigating CI check failures for this pull request.
+
+        Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
+runName: ci-17517-dce9cd5-1796871335
+rule: ci
+recipe: care-ci
+apply: post-replies

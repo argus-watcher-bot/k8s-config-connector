@@ -4,22 +4,21 @@ number: 17509
 priority: medium
 phase: 3
 createdAt: 2026-12-09T23:12:13Z
-enqueuedAt: 2026-12-09T23:40:57.226041628Z
-triggerEventTime: 2026-12-09T23:33:04Z
+enqueuedAt: 2026-12-10T01:15:28.753306753Z
+triggerEventTime: 2026-12-10T01:05:55Z
 triggerReason: PRCheckFailed
-triggerNotes: Earliest CI failure in 'Validate PR Release Note' (failure) at 2026-12-09T23:33:04Z; total 1 failed check(s) on commit 38100af
-startedAt: 2026-12-09T23:41:04.752718876Z
-completedAt: 2026-12-09T23:41:38.919152451Z
+triggerNotes: Earliest CI failure in 'tests-e2e-fixtures-pubsub' (failure) at 2026-12-10T01:05:55Z; total 7 failed check(s) on commit 753acb1
+startedAt: 2026-12-10T01:15:37.902524951Z
+completedAt: 2026-12-10T01:42:04.359150702Z
 assignee: lovelace-coder-bot
-status: Failed
-error: 'exit status 1: running recipe: task failed with exit code 137'
-commitSHA: 38100af3085ea808a5b48a4bb3a6ab91ada1c3a6
+status: Completed
+commitSHA: 753acb13f755ed58913af368734778abc195af0a
 onStart:
     comment: |-
         AI Factory started investigating CI check failures for this pull request.
 
         Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
-runName: ci-17509-38100af-1796859657
+runName: ci-17509-753acb1-1796865328
 rule: ci
 recipe: care-ci
 apply: post-replies

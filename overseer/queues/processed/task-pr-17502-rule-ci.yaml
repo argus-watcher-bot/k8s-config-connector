@@ -4,21 +4,21 @@ number: 17502
 priority: medium
 phase: 3
 createdAt: 2026-12-09T22:44:01Z
-enqueuedAt: 2026-12-09T23:16:50.67581112Z
-triggerEventTime: 2026-12-09T23:14:30Z
+enqueuedAt: 2026-12-10T01:59:13.781035946Z
+triggerEventTime: 2026-12-10T01:58:54Z
 triggerReason: PRCheckFailed
-triggerNotes: Earliest CI failure in 'Validate PR Release Note' (failure) at 2026-12-09T23:14:30Z; total 1 failed check(s) on commit e2513a9
-startedAt: 2026-12-09T23:16:59.840740345Z
-completedAt: 2026-12-09T23:18:52.66567174Z
+triggerNotes: Earliest CI failure in 'tests-e2e-fixtures-discoveryengine' (failure) at 2026-12-10T01:58:54Z; total 2 failed check(s) on commit d432890
+startedAt: 2026-12-10T01:59:30.782203208Z
+completedAt: 2026-12-10T02:42:14.747239321Z
 assignee: lovelace-coder-bot
 status: Completed
-commitSHA: e2513a9abab6ac382ab9bb85936570860dba1689
+commitSHA: d432890f33603faa340808b61d05f0d2c029520a
 onStart:
     comment: |-
         AI Factory started investigating CI check failures for this pull request.
 
         Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
-runName: ci-17502-e2513a9-1796858210
+runName: ci-17502-d432890-1796867953
 rule: ci
 recipe: care-ci
 apply: post-replies
