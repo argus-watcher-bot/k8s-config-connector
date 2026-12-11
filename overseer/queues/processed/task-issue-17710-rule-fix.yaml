@@ -1,0 +1,25 @@
+type: issue-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/17710
+number: 17710
+priority: medium
+phase: 3
+createdAt: 2026-12-10T23:44:19Z
+enqueuedAt: 2026-12-10T23:45:20.72548982Z
+triggerEventTime: 2026-12-10T23:44:20Z
+triggerReason: IssueLabeled
+triggerNotes: 'Issue #17710 created at 2026-12-10T23:44:19Z; trigger label ''overseer'' added by argus-watcher-bot at 2026-12-10T23:44:20Z'
+startedAt: 2026-12-10T23:45:36.164342977Z
+completedAt: 2026-12-11T00:11:12.158698455Z
+assignee: lovelace-coder-bot
+status: Completed
+onStart:
+    assign:
+        - '{{bot}}'
+    comment: AI Factory started fixing this issue in a sandbox.
+runName: fix-17710-head-1796946320
+rule: fix
+recipe: fix
+apply: open-pr
+inputs:
+    draft: "false"
+prLabels: true
