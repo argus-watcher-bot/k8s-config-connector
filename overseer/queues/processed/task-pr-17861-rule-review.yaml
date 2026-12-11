@@ -1,0 +1,31 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17861
+number: 17861
+priority: medium
+phase: 1
+createdAt: 2026-12-11T17:54:57Z
+enqueuedAt: 2026-12-11T18:35:38.235155123Z
+triggerEventTime: 2026-12-11T18:28:03Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-11T18:28:03Z for commit de7f3ce (committer date 2026-12-11T17:46:02Z)
+startedAt: 2026-12-11T18:35:53.938304565Z
+completedAt: 2026-12-11T18:48:00.39014179Z
+assignee: lovelace-coder-bot
+status: Completed
+commitSHA: de7f3ce9e7f8e9ddb23b7631677a10ad0a0dca79
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-new-types/SKILL.md to conduct the review.
+    - '### KCC Greenfield Step 2 (Judgement Queue) Auto-Review Results'
+    - '**Trigger criteria matched**: Yes'
+    - '**Judgement Queue Completeness**: Pass - (`untriaged-bulk-generation` and all 4 actionable entries for `ComputeSnapshotSetting` are `status: resolved`, no entries were deleted, and all `+kcc:guess` markers were removed)'
+    - '**Queue Resolution Accuracy**: Pass - (`empty-observedstate` verified with no output-only fields in proto; `verify-resource-docs-link` updated to official REST documentation; `location-parent-unknown` resolved by removing `location` and `resourceID` for global singleton; `message-map-derived` accepted after verifying clean mapping)'
+    - '**Parent, Identity & References**: Pass - (Parent is `spec.projectRef` as a global singleton resource; `controllerbuilder generate-identity` generated conformance tests pass with `TestComputeSnapshotSettingIdentity_Conformance`)'
+    - '**Unflagged Proto-vs-KRM Audit & Struct Isolation**: Pass - (No unflagged references or non-pointer primitive scalar fields; `ObservedState` kept commented out cleanly)'
+    - '**Generated Files, Pre-Existing Controller/Fuzzer Sync, & `BLOCKED_KINDS`**: Pass - (CRD and deepcopy code regenerated and in sync; no pre-existing controller or fuzzer exists yet for `ComputeSnapshotSetting`; `apis/compute/generate.sh` contains no `generate-controller` or `generate-fuzzer` commands; `ComputeSnapshotSetting` remains listed in `BLOCKED_KINDS` in `dev/tasks/build-release-bundle`; `missingrefs.txt` untouched)'
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17858/recipe-fix-20261211-171744-7135)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-17861-de7f3ce-1797014138
+rule: review
+recipe: review
+apply: submit-review
