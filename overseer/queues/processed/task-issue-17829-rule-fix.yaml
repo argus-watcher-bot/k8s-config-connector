@@ -9,14 +9,14 @@ triggerEventTime: 2026-12-11T12:11:46Z
 triggerReason: IssueLabeled
 triggerNotes: 'Issue #17829 created at 2026-12-11T12:11:44Z; trigger label ''overseer'' added by argus-watcher-bot at 2026-12-11T12:11:46Z'
 startedAt: 2026-12-11T12:13:41.644360505Z
+completedAt: 2026-12-11T19:31:03.741800216Z
 assignee: hopper-coder-bot
-status: Pending
+status: Completed
 onStart:
     assign:
         - '{{bot}}'
     comment: AI Factory started fixing this issue in a sandbox.
 runName: fix-17829-head-1796991199
-recovered: true
 rule: fix
 recipe: fix
 apply: open-pr
