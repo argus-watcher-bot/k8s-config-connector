@@ -4,19 +4,19 @@ number: 17689
 priority: medium
 phase: 3
 createdAt: 2026-12-10T19:44:22Z
-enqueuedAt: 2026-12-10T19:45:13.898504686Z
+enqueuedAt: 2026-12-11T03:21:19.504007919Z
 triggerEventTime: 2026-12-10T19:44:23Z
 triggerReason: IssueLabeled
 triggerNotes: 'Issue #17689 created at 2026-12-10T19:44:22Z; trigger label ''overseer'' added by argus-watcher-bot at 2026-12-10T19:44:23Z'
-startedAt: 2026-12-10T19:45:45.34143447Z
-completedAt: 2026-12-10T21:56:58.452485702Z
+startedAt: 2026-12-11T03:21:34.221725511Z
+completedAt: 2026-12-11T03:27:23.658120181Z
 assignee: neumann-coder-bot
 status: Completed
 onStart:
     assign:
         - '{{bot}}'
     comment: AI Factory started fixing this issue in a sandbox.
-runName: fix-17689-head-1796931913
+runName: fix-17689-head-1796959279
 rule: fix
 recipe: fix
 apply: open-pr

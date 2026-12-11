@@ -4,21 +4,21 @@ number: 17493
 priority: medium
 phase: 3
 createdAt: 2026-12-09T22:02:24Z
-enqueuedAt: 2026-12-10T00:29:46.034621759Z
-triggerEventTime: 2026-12-09T22:45:01Z
+enqueuedAt: 2026-12-11T02:24:02.666572218Z
+triggerEventTime: 2026-12-11T02:12:17Z
 triggerReason: PRCheckFailed
-triggerNotes: Earliest CI failure in 'Validate PR Release Note' (failure) at 2026-12-09T22:45:01Z; total 4 failed check(s) on commit 1312973
-startedAt: 2026-12-10T00:30:02.655700795Z
-completedAt: 2026-12-10T01:20:52.996112622Z
+triggerNotes: Earliest CI failure in 'tests-e2e-fixtures-dns' (failure) at 2026-12-11T02:12:17Z; total 2 failed check(s) on commit 95a8d18
+startedAt: 2026-12-11T02:24:53.350560127Z
+completedAt: 2026-12-11T02:44:28.599054Z
 assignee: hopper-coder-bot
 status: Completed
-commitSHA: 1312973cb3a6749f357a6c0a63d7b8e0d5252174
+commitSHA: 95a8d18e3be7ca1f8f477dcdb80db817746ccb0e
 onStart:
     comment: |-
         AI Factory started investigating CI check failures for this pull request.
 
         Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
-runName: ci-17493-1312973-1796862586
+runName: ci-17493-95a8d18-1796955842
 rule: ci
 recipe: care-ci
 apply: post-replies
