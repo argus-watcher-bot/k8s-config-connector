@@ -1,0 +1,31 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17764
+number: 17764
+priority: medium
+phase: 1
+createdAt: 2026-12-11T04:56:37Z
+enqueuedAt: 2026-12-11T05:42:04.206325466Z
+triggerEventTime: 2026-12-11T05:37:20Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-11T05:37:20Z for commit ac97700 (committer date 2026-12-11T04:44:53Z)
+startedAt: 2026-12-11T05:42:17.44540218Z
+completedAt: 2026-12-11T06:04:56.918140183Z
+assignee: lovelace-coder-bot
+status: Completed
+commitSHA: ac9770034777d7394fae292014293f40355f7e6b
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-new-types/SKILL.md to conduct the review.
+    - '### KCC Greenfield Step 1 (Prepopulate) Auto-Review Results'
+    - '**Trigger criteria matched**: Yes'
+    - '**`generate.sh` & Flags Check**: Pass - (`generate-types --prepopulate-resource`, `generate-identity`, `generate-mapper --prepopulate-resource`, and no `--allow-non-ga-proto`)'
+    - '**Judgement Queue Open Check**: Pass - (`apis/vmwareengine/judgement_queue.yaml` has `untriaged-bulk-generation` and related entries with `status: open`)'
+    - '**Mechanical Output & Idempotency**: Pass - (`./apis/vmwareengine/generate.sh` produces zero diff and generated files contain no manual edits)'
+    - '**Release Bundle Blocklist (`BLOCKED_KINDS`)**: Pass - (`VMwareEngineDNSBindPermission` added in alphabetical order to `BLOCKED_KINDS` in `dev/tasks/build-release-bundle`)'
+    - '**Mapper Compilation & `apichecks`**: Pass - (`apis/vmwareengine/...` and `pkg/controller/direct/vmwareengine/...` build, `tests/apichecks/...` passes)'
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17754/recipe-fix-20261211-043309-8265)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-17764-ac97700-1796967724
+rule: review
+recipe: review
+apply: submit-review

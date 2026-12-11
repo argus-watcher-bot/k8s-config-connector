@@ -1,0 +1,23 @@
+type: issue-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/5627
+number: 5627
+priority: medium
+phase: 3
+createdAt: 2025-11-14T02:18:46Z
+enqueuedAt: 2026-12-11T05:59:58.201129422Z
+triggerEventTime: 2025-11-14T02:18:46Z
+triggerReason: IssueCreated
+triggerNotes: 'Issue #5627 created at 2025-11-14T02:18:46Z with trigger label ''overseer'''
+startedAt: 2026-12-11T06:00:22.292321727Z
+completedAt: 2026-12-11T06:07:14.898957427Z
+assignee: hopper-coder-bot
+status: Completed
+onSuccess:
+    label:
+        - overseer/triaged
+    unlabel:
+        - overseer/triage
+runName: issue-triage-5627-head-1796968798
+rule: issue-triage
+recipe: issue-triage
+apply: comment,label,block,close
