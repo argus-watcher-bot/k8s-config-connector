@@ -1,0 +1,31 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17787
+number: 17787
+priority: medium
+phase: 1
+createdAt: 2026-12-11T07:07:03Z
+enqueuedAt: 2026-12-11T07:45:44.326422369Z
+triggerEventTime: 2026-12-11T07:43:22Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-11T07:43:22Z for commit bcdf22e (committer date 2026-12-11T06:50:38Z)
+startedAt: 2026-12-11T07:46:13.452552312Z
+completedAt: 2026-12-11T07:57:28.919126751Z
+assignee: lovelace-coder-bot
+status: Completed
+commitSHA: bcdf22e567bf8baf8ea6e8f8ae7d521ba37b6717
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-controller/SKILL.md to conduct the review.
+    - '### KCC Greenfield Controller Auto-Review Results'
+    - '**Trigger criteria matched**: Yes'
+    - '**Post-Judgement, One-Shot Generation, & `static_config.go`**: Pass - (`generate.sh` was not modified with `generate-controller`/`generate-fuzzer`, files have `+generated:controller` and `+generated:fuzzer`, `static_config.go` registers direct reconciler, and `ArtifactRegistryVPCSCConfig` remains in `BLOCKED_KINDS`)'
+    - '**Client Creation & Reference Normalization**: Pass - (GAPIC REST client initialized via `gcp.NewRESTClient`, `common.NormalizeGreenfieldReferences` called in `AdapterForObject`)'
+    - '**CompareGreenfieldSpec & Structured Reporting**: Pass - (`common.CompareGreenfieldSpec` and `structuredreporting.ReportDiff` used in `Update`)'
+    - '**LRO Wait & Mandatory Status Updates**: Pass - (Unary singleton API without LRO; status `externalRef` set on all reconcile paths)'
+    - '**Fuzzer & Test Coverage**: Pass - (`artifactregistryvpcscconfig_fuzzer.generated.go` passes 200-seed round-trip fuzzing; minimal and maximal E2E fixtures added; `alpha-missingfields.txt` updated)'
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17777/recipe-fix-20261211-061216-af80)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-17787-bcdf22e-1796975144
+rule: review
+recipe: review
+apply: submit-review

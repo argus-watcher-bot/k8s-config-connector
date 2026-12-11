@@ -1,0 +1,23 @@
+type: issue-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/5753
+number: 5753
+priority: medium
+phase: 3
+createdAt: 2025-12-04T17:21:24Z
+enqueuedAt: 2026-12-11T08:27:27.489698353Z
+triggerEventTime: 2025-12-04T17:21:24Z
+triggerReason: IssueCreated
+triggerNotes: 'Issue #5753 created at 2025-12-04T17:21:24Z with trigger label ''overseer'''
+startedAt: 2026-12-11T08:27:49.011107953Z
+completedAt: 2026-12-11T08:35:16.477983808Z
+assignee: lovelace-coder-bot
+status: Completed
+onSuccess:
+    label:
+        - overseer/triaged
+    unlabel:
+        - overseer/triage
+runName: issue-triage-5753-head-1796977647
+rule: issue-triage
+recipe: issue-triage
+apply: comment,label,block,close

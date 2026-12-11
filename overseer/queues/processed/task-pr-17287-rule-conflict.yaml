@@ -4,21 +4,21 @@ number: 17287
 priority: medium
 phase: 2
 createdAt: 2026-12-07T22:22:47Z
-enqueuedAt: 2026-12-11T00:14:39.823692591Z
-triggerEventTime: 2026-12-09T21:34:02Z
+enqueuedAt: 2026-12-11T08:40:16.575357468Z
+triggerEventTime: 2026-12-11T00:19:56Z
 triggerReason: PRMergeConflict
-triggerNotes: 'PR #17287 has merge conflicts with base branch ''master''; head commit df39ebe committer date 2026-12-09T21:34:02Z, PR updated at 2026-12-10T19:30:17Z'
-startedAt: 2026-12-11T00:14:48.396815494Z
-completedAt: 2026-12-11T00:36:44.158556386Z
+triggerNotes: 'PR #17287 has merge conflicts with base branch ''master''; head commit 94eef9f committer date 2026-12-11T00:19:56Z, PR updated at 2026-12-11T00:37:03Z'
+startedAt: 2026-12-11T08:40:35.327349653Z
+completedAt: 2026-12-11T08:48:06.669408393Z
 assignee: ada-coder-bot
 status: Completed
-commitSHA: df39ebe91cac0a8e7fdd091b1923254837ed315a
+commitSHA: 94eef9fdba5d6e97c460aa2c046d6b61147a5ba6
 onStart:
     comment: |-
         AI Factory started resolving merge conflicts / rebasing this pull request in a sandbox.
 
         Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
-runName: conflict-17287-df39ebe-1796948079
+runName: conflict-17287-94eef9f-1796978416
 rule: conflict
 recipe: care-rebase
 apply: post-replies

@@ -4,12 +4,12 @@ number: 17519
 priority: medium
 phase: 3
 createdAt: 2026-12-09T23:37:33Z
-enqueuedAt: 2026-12-09T23:38:38.641389572Z
-triggerEventTime: 2026-12-09T23:37:34Z
+enqueuedAt: 2026-12-11T08:57:18.179919903Z
+triggerEventTime: 2026-12-11T08:57:14Z
 triggerReason: IssueLabeled
-triggerNotes: 'Issue #17519 created at 2026-12-09T23:37:33Z; trigger label ''overseer'' added by argus-watcher-bot at 2026-12-09T23:37:34Z'
-startedAt: 2026-12-09T23:38:51.488176742Z
-completedAt: 2026-12-09T23:48:45.715600669Z
+triggerNotes: 'Issue #17519 created at 2026-12-09T23:37:33Z; trigger label ''overseer'' added by argus-watcher-bot at 2026-12-11T08:57:14Z'
+startedAt: 2026-12-11T08:57:45.822143154Z
+completedAt: 2026-12-11T09:06:14.271930436Z
 assignee: ada-coder-bot
 status: Completed
 onSuccess:
@@ -18,7 +18,7 @@ onSuccess:
     unlabel:
         - overseer/triage
         - overseer
-runName: greenfield-triage-17519-head-1796859518
+runName: greenfield-triage-17519-head-1796979438
 rule: greenfield-triage
 recipe: greenfield-triage
 apply: comment,label
