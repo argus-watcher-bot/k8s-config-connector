@@ -4,19 +4,19 @@ number: 17682
 priority: medium
 phase: 3
 createdAt: 2026-12-10T17:34:46Z
-enqueuedAt: 2026-12-10T17:36:33.152397693Z
+enqueuedAt: 2026-12-11T08:05:18.510916157Z
 triggerEventTime: 2026-12-10T17:34:47Z
 triggerReason: IssueLabeled
 triggerNotes: 'Issue #17682 created at 2026-12-10T17:34:46Z; trigger label ''overseer'' added by argus-watcher-bot at 2026-12-10T17:34:47Z'
-startedAt: 2026-12-10T17:36:45.43562625Z
-completedAt: 2026-12-10T19:00:08.625263634Z
+startedAt: 2026-12-11T08:05:48.647036042Z
+completedAt: 2026-12-11T09:16:54.509768035Z
 assignee: hopper-coder-bot
 status: Completed
 onStart:
     assign:
         - '{{bot}}'
     comment: AI Factory started fixing this issue in a sandbox.
-runName: fix-17682-head-1796924193
+runName: fix-17682-head-1796976318
 rule: fix
 recipe: fix
 apply: open-pr
