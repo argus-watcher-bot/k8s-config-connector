@@ -1,0 +1,25 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17885
+number: 17885
+priority: medium
+phase: 1
+createdAt: 2026-12-11T20:01:49Z
+enqueuedAt: 2026-12-11T22:49:40.533999375Z
+triggerEventTime: 2026-12-11T21:53:14Z
+triggerReason: RuleDecided
+triggerNotes: The auto-merge-prepopulate rule decided to run on commit 3c7c49f
+startedAt: 2026-12-11T22:49:53.814773002Z
+completedAt: 2026-12-11T22:59:55.463579148Z
+assignee: neumann-coder-bot
+status: Failed
+error: 'exit status 1: connecting to sandbox: sandbox merge-k8s-config-connector-17885 has no task server to use (timed out waiting for sandbox pod merge-k8s-config-connector-17885 to become ready); recreate it on a current image'
+commitSHA: 3c7c49f1b726dbccfcefd70764f170e836bd28ad
+runName: auto-merge-prepopulate-17885-3c7c49f-1797029380
+rule: auto-merge-prepopulate
+recipe: merge
+inputs:
+    message: |
+        /lgtm
+        /approve
+
+        Approved for merge by the overseer: this prepopulate-only PR (generated types, identity and judgement queue, gated on its own) was reviewed at its head with no changes requested, its checks are green, and it is mergeable. The judgement queue is triaged in the types-judgement step.

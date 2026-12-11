@@ -4,19 +4,20 @@ number: 17022
 priority: medium
 phase: 1
 createdAt: 2026-12-02T23:54:25Z
-enqueuedAt: 2026-12-03T22:34:51.919133629Z
-triggerEventTime: 2026-12-03T22:26:56Z
+enqueuedAt: 2026-12-11T22:17:23.731955587Z
+triggerEventTime: 2026-12-04T22:14:10Z
 triggerReason: PRCommentsAdded
-triggerNotes: Oldest unaddressed inline review comment by sdowell added at 2026-12-03T22:26:56Z (ID 4792389731) since last commit ec44156 (committer date 2026-12-03T02:27:25Z)
-startedAt: 2026-12-03T22:35:21.200980915Z
-completedAt: 2026-12-03T23:15:53.021629464Z
+triggerNotes: Oldest unaddressed inline review comment by acpana added at 2026-12-04T22:14:10Z (ID 4805914411) since last commit 55da1c6 (committer date 2026-12-03T23:15:04Z)
+startedAt: 2026-12-11T22:18:00.27099969Z
+completedAt: 2026-12-11T22:28:09.06821636Z
 assignee: lovelace-coder-bot
-status: Completed
-commitSHA: ec44156d6563283321860b4511f55482b677033c
+status: Failed
+error: 'exit status 1: connecting to sandbox: sandbox fix-k8s-config-connector-17022 has no task server to use (timed out waiting for sandbox pod fix-k8s-config-connector-17022 to become ready); recreate it on a current image'
+commitSHA: 55da1c688388afe4d7ff07f9001bcad27a470777
 acknowledge: feedback
 onStart:
     comment: AI Factory started addressing review feedback for this pull request.
-runName: comments-17022-ec44156-1796337291
+runName: comments-17022-55da1c6-1797027443
 rule: comments
 recipe: care-comments
 apply: post-replies

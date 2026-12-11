@@ -4,18 +4,17 @@ number: 17440
 priority: medium
 phase: 1
 createdAt: 2026-12-09T06:03:00Z
-enqueuedAt: 2026-12-11T19:57:00.502956835Z
+enqueuedAt: 2026-12-11T23:15:03.65532351Z
 triggerEventTime: 2026-12-09T06:38:04Z
 triggerReason: RuleDecided
 triggerNotes: The file-validate-bug rule decided to run on commit 87fcae5
-startedAt: 2026-12-11T19:57:14.803012551Z
-completedAt: 2026-12-11T19:57:51.832521893Z
+startedAt: 2026-12-11T23:15:33.366568963Z
+completedAt: 2026-12-11T23:25:35.12359366Z
 assignee: neumann-coder-bot
 status: Failed
-error: 'exit status 1: running recipe: task failed due to quota exceeded (RESOURCE_EXHAUSTED / 429)'
-engineUnavailable: true
+error: 'exit status 1: connecting to sandbox: sandbox file-validate-bug-k8s-config-connector-17440 has no task server to use (timed out waiting for sandbox pod file-validate-bug-k8s-config-connector-17440 to become ready); recreate it on a current image'
 commitSHA: 87fcae509d88a70147aa2fc211916e17c147f751
-runName: file-validate-bug-17440-87fcae5-1797019020
+runName: file-validate-bug-17440-87fcae5-1797030903
 rule: file-validate-bug
 recipe: file-validate-bug
 apply: open-issues

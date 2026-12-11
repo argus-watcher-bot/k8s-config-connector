@@ -1,0 +1,31 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17885
+number: 17885
+priority: medium
+phase: 1
+createdAt: 2026-12-11T20:01:49Z
+enqueuedAt: 2026-12-11T20:57:27.949612796Z
+triggerEventTime: 2026-12-11T20:46:50Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-11T20:46:50Z for commit 3c7c49f (committer date 2026-12-11T19:48:12Z)
+startedAt: 2026-12-11T20:57:59.091612385Z
+completedAt: 2026-12-11T21:23:10.915795655Z
+assignee: neumann-coder-bot
+status: Completed
+commitSHA: 3c7c49f1b726dbccfcefd70764f170e836bd28ad
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-new-types/SKILL.md to conduct the review.
+    - '### KCC Greenfield Step 1 (Prepopulate) Auto-Review Results'
+    - '**Trigger criteria matched**: Yes'
+    - '**`generate.sh` & Flags Check**: Pass - (`generate-types --prepopulate-resource`, `generate-identity`, and no `--allow-non-ga-proto`)'
+    - '**Judgement Queue Open Check**: Pass - (`apis/contactcenterinsights/judgement_queue.yaml` has `untriaged-bulk-generation` and related entries with `status: open` and zero premature manual resolutions)'
+    - '**Mechanical Output & Idempotency**: Pass - (`./apis/contactcenterinsights/generate.sh` produces zero diff and generated files contain no manual edits)'
+    - '**Release Bundle Blocklist (`BLOCKED_KINDS`)**: Pass - (`CCInsightsEncryptionSpec` added in alphabetical order to `BLOCKED_KINDS` in `dev/tasks/build-release-bundle`)'
+    - '**Mapper Compilation & `apichecks`**: Pass - (`apis/contactcenterinsights/...` and `pkg/controller/direct/contactcenterinsights/...` build cleanly, and `tests/apichecks/...` passes)'
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17872/recipe-fix-20261211-192926-1b7b)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-17885-3c7c49f-1797022647
+rule: review
+recipe: review
+apply: submit-review

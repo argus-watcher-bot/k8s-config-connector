@@ -1,0 +1,23 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17885
+number: 17885
+priority: medium
+phase: 1
+createdAt: 2026-12-11T20:01:49Z
+enqueuedAt: 2026-12-11T21:41:11.83721282Z
+triggerEventTime: 2026-12-11T21:23:10Z
+triggerReason: PRCommentsAdded
+triggerNotes: Retrying the failed address-comments task (retry 1) on commit 3c7c49f
+startedAt: 2026-12-11T21:41:38.167188228Z
+completedAt: 2026-12-11T21:42:30.714069261Z
+assignee: neumann-coder-bot
+status: Completed
+commitSHA: 3c7c49f1b726dbccfcefd70764f170e836bd28ad
+retryCount: 1
+acknowledge: feedback
+onStart:
+    comment: AI Factory started addressing review feedback for this pull request.
+runName: comments-17885-3c7c49f-1797025271
+rule: comments
+recipe: care-comments
+apply: post-replies

@@ -4,19 +4,20 @@ number: 17483
 priority: medium
 phase: 1
 createdAt: 2026-12-09T21:20:31Z
-enqueuedAt: 2026-12-10T21:44:05.305556552Z
-triggerEventTime: 2026-12-10T21:32:27Z
+enqueuedAt: 2026-12-11T22:51:35.611592945Z
+triggerEventTime: 2026-12-11T22:33:39Z
 triggerReason: PRCommentsAdded
-triggerNotes: Oldest unaddressed review by sdowell added at 2026-12-10T21:32:27Z (ID 6288671068) since last commit 421dc7d (committer date 2026-12-10T00:22:23Z)
-startedAt: 2026-12-10T21:44:29.010556928Z
-completedAt: 2026-12-10T22:23:04.139198953Z
+triggerNotes: Retrying the failed address-comments task (retry 1) on commit 5379775
+startedAt: 2026-12-11T22:51:46.144950437Z
+completedAt: 2026-12-11T23:27:35.742576062Z
 assignee: ada-coder-bot
 status: Completed
-commitSHA: 421dc7d729d357446ff29b5a2ec1e57901bead66
+commitSHA: 537977500fd427b0e10dde37c400fe0e93e075f0
+retryCount: 1
 acknowledge: feedback
 onStart:
     comment: AI Factory started addressing review feedback for this pull request.
-runName: comments-17483-421dc7d-1796939045
+runName: comments-17483-5379775-1797029495
 rule: comments
 recipe: care-comments
 apply: post-replies

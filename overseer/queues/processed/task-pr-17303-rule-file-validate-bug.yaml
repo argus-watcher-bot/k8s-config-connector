@@ -4,18 +4,17 @@ number: 17303
 priority: medium
 phase: 1
 createdAt: 2026-12-08T01:12:30Z
-enqueuedAt: 2026-12-11T19:57:05.852241077Z
+enqueuedAt: 2026-12-11T23:15:08.531919146Z
 triggerEventTime: 2026-12-08T02:09:49Z
 triggerReason: RuleDecided
 triggerNotes: The file-validate-bug rule decided to run on commit 1a68dbc
-startedAt: 2026-12-11T19:57:18.192151119Z
-completedAt: 2026-12-11T19:57:55.161131151Z
+startedAt: 2026-12-11T23:15:36.791332619Z
+completedAt: 2026-12-11T23:25:39.007131441Z
 assignee: lovelace-coder-bot
 status: Failed
-error: 'exit status 1: running recipe: task failed due to quota exceeded (RESOURCE_EXHAUSTED / 429)'
-engineUnavailable: true
+error: 'exit status 1: connecting to sandbox: sandbox file-validate-bug-k8s-config-connector-17303 has no task server to use (timed out waiting for sandbox pod file-validate-bug-k8s-config-connector-17303 to become ready); recreate it on a current image'
 commitSHA: 1a68dbc6747a9c29d052b71373f278b4d983fcb0
-runName: file-validate-bug-17303-1a68dbc-1797019025
+runName: file-validate-bug-17303-1a68dbc-1797030908
 rule: file-validate-bug
 recipe: file-validate-bug
 apply: open-issues

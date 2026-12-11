@@ -1,0 +1,28 @@
+type: issue-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/17513
+number: 17513
+priority: medium
+phase: 3
+createdAt: 2026-12-09T23:27:30Z
+enqueuedAt: 2026-12-11T23:09:36.1125242Z
+triggerEventTime: 2026-12-11T23:09:32Z
+triggerReason: IssueLabeled
+triggerNotes: 'Issue #17513 created at 2026-12-09T23:27:30Z; trigger label ''overseer'' added by argus-watcher-bot at 2026-12-11T23:09:32Z'
+startedAt: 2026-12-11T23:09:52.219473202Z
+completedAt: 2026-12-11T23:19:57.638522632Z
+assignee: neumann-coder-bot
+status: Failed
+error: 'exit status 1: connecting to sandbox: sandbox fix-k8s-config-connector-17513 has no task server to use (timed out waiting for sandbox pod fix-k8s-config-connector-17513 to become ready); recreate it on a current image'
+onStart:
+    assign:
+        - '{{bot}}'
+    unassign:
+        - argus-watcher-bot
+    comment: AI Factory started fixing this issue in a sandbox.
+runName: fix-17513-head-1797030576
+rule: fix
+recipe: fix
+apply: open-pr
+inputs:
+    draft: "false"
+prLabels: true

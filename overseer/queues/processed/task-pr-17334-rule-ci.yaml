@@ -4,21 +4,21 @@ number: 17334
 priority: medium
 phase: 3
 createdAt: 2026-12-08T06:48:43Z
-enqueuedAt: 2026-12-10T11:43:36.465299265Z
-triggerEventTime: 2026-12-10T11:35:41Z
+enqueuedAt: 2026-12-11T22:51:42.511128952Z
+triggerEventTime: 2026-12-11T22:49:06Z
 triggerReason: PRCheckFailed
-triggerNotes: Earliest CI failure in 'smoketest-with-kind' (failure) at 2026-12-10T11:35:41Z; total 2 failed check(s) on commit 98e694f
-startedAt: 2026-12-10T11:43:59.743890275Z
-completedAt: 2026-12-10T11:48:11.857044171Z
+triggerNotes: Earliest CI failure in 'unit-tests-1-of-4' (failure) at 2026-12-11T22:49:06Z; total 1 failed check(s) on commit f0fcc49
+startedAt: 2026-12-11T22:51:54.443719776Z
+completedAt: 2026-12-11T23:19:47.417719737Z
 assignee: neumann-coder-bot
 status: Completed
-commitSHA: 98e694f4470a4e9ce6a2e85822894b9648e5f093
+commitSHA: f0fcc49230cee07b6fd7e66da25302b0fbe4a74b
 onStart:
     comment: |-
         AI Factory started investigating CI check failures for this pull request.
 
         Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
-runName: ci-17334-98e694f-1796903016
+runName: ci-17334-f0fcc49-1797029502
 rule: ci
 recipe: care-ci
 apply: post-replies
