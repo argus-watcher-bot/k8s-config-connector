@@ -1,0 +1,31 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17851
+number: 17851
+priority: medium
+phase: 1
+createdAt: 2026-12-11T15:41:20Z
+enqueuedAt: 2026-12-11T16:23:46.113954382Z
+triggerEventTime: 2026-12-11T16:23:30Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-11T16:23:30Z for commit 8cb87c1 (committer date 2026-12-11T15:29:23Z)
+startedAt: 2026-12-11T16:23:52.674935641Z
+completedAt: 2026-12-11T16:38:47.142763007Z
+assignee: neumann-coder-bot
+status: Completed
+commitSHA: 8cb87c16a0db174a09aa761c3fa081bef128fe9b
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-new-types/SKILL.md to conduct the review.
+    - '### KCC Greenfield Step 2 (Judgement Queue) Auto-Review Results'
+    - '**Trigger criteria matched**: Yes'
+    - '**Judgement Queue Completeness**: Pass - (`untriaged-bulk-generation` and all 5 entries for `BigQueryAnalyticsHubSubscription` are resolved; no entries deleted; all entries carry explanatory notes)'
+    - '**Queue Resolution Accuracy**: Pass - (`datasetReference` fields verified as destination dataset creation parameters; `linkedDatasetMap` mapped to `Subscription_LinkedResourceObservedState`)'
+    - '**Parent, Identity & References**: Pass - (Single regional parent via inlined `*parent.ProjectAndLocationRef` with CEL immutable `location` per `go/kcc-oneparent` Case A; `IdentityV2` implemented; conformance tests pass)'
+    - '**Unflagged Proto-vs-KRM Audit & Struct Isolation**: Pass - (1:1 proto mapping verified; scalar primitives are pointers; observedState has no empty object schema; `knownInvalidCRDs` entry removed)'
+    - '**Generated Files, Pre-Existing Controller/Fuzzer Sync, & `BLOCKED_KINDS`**: Pass - (CRD and deepcopy in sync; `BigQueryAnalyticsHubSubscription` present in `BLOCKED_KINDS`)'
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17845/recipe-fix-20261211-150337-7290)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-17851-8cb87c1-1797006226
+rule: review
+recipe: review
+apply: submit-review
