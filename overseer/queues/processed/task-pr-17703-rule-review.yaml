@@ -4,30 +4,20 @@ number: 17703
 priority: medium
 phase: 1
 createdAt: 2026-12-10T22:47:45Z
-enqueuedAt: 2026-12-11T01:14:27.254985885Z
-triggerEventTime: 2026-12-11T01:09:01Z
+enqueuedAt: 2026-12-11T05:42:06.531749397Z
+triggerEventTime: 2026-12-11T05:32:53Z
 triggerReason: PRReadyForReview
-triggerNotes: Automated review triggered; all CI checks passed at 2026-12-11T01:09:01Z for commit 978a2b9 (committer date 2026-12-10T22:32:33Z)
-startedAt: 2026-12-11T01:14:58.993877815Z
-completedAt: 2026-12-11T01:25:45.824742299Z
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-11T05:32:53Z for commit 5a40f90 (committer date 2026-12-11T04:56:47Z)
+startedAt: 2026-12-11T05:42:22.404764443Z
+completedAt: 2026-12-11T05:44:26.920628313Z
 assignee: ada-coder-bot
 status: Completed
-commitSHA: 978a2b9bc96fd8bc1aed687fc0cf15e8691131a6
+commitSHA: 5a40f9098b7b23e1c2795931f2d3ce11639bc886
 instructions:
-    - Use .gemini/skills/reviewgen-greenfield-controller/SKILL.md to conduct the review.
-    - '### KCC Greenfield Controller Auto-Review Results'
-    - '**Trigger criteria matched**: Yes'
-    - '**Post-Judgement, One-Shot Generation, & `static_config.go`**: Pass'
-    - '**Client Creation & Reference Normalization**: Pass'
-    - '**CompareGreenfieldSpec & Structured Reporting**: Pass'
-    - '**LRO Wait & Mandatory Status Updates**: Pass'
-    - '**Fuzzer & Real-GCP Test Coverage**: Pass'
-    - '#### Detailed Findings / Actions Required:'
-    - None. All Greenfield Step 2 criteria and invariants are satisfied.
-    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17697/recipe-fix-20261210-215859-bb63)</sub>"
+    - Use .gemini/skills/reviewgen-greenfield-release/SKILL.md to conduct the review.
 onStart:
     comment: AI Factory started reviewing this pull request in a sandbox.
-runName: review-17703-978a2b9-1796951667
+runName: review-17703-5a40f90-1796967726
 rule: review
 recipe: review
 apply: submit-review

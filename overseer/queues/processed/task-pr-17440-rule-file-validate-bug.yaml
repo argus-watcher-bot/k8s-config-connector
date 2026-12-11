@@ -4,18 +4,18 @@ number: 17440
 priority: medium
 phase: 1
 createdAt: 2026-12-09T06:03:00Z
-enqueuedAt: 2026-12-11T03:09:17.639255072Z
+enqueuedAt: 2026-12-11T06:27:29.165262532Z
 triggerEventTime: 2026-12-09T06:38:04Z
 triggerReason: RuleDecided
 triggerNotes: The file-validate-bug rule decided to run on commit 87fcae5
-startedAt: 2026-12-11T03:09:28.350522216Z
-completedAt: 2026-12-11T03:09:33.954593249Z
+startedAt: 2026-12-11T06:27:51.767021383Z
+completedAt: 2026-12-11T06:27:57.901452379Z
 assignee: neumann-coder-bot
 status: Failed
 error: 'exit status 1: running recipe: task failed due to quota exceeded (RESOURCE_EXHAUSTED / 429)'
 engineUnavailable: true
 commitSHA: 87fcae509d88a70147aa2fc211916e17c147f751
-runName: file-validate-bug-17440-87fcae5-1796958557
+runName: file-validate-bug-17440-87fcae5-1796970449
 rule: file-validate-bug
 recipe: file-validate-bug
 apply: open-issues
