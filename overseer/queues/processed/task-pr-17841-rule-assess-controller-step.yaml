@@ -1,0 +1,19 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17841
+number: 17841
+priority: medium
+phase: 1
+createdAt: 2026-12-11T13:40:41Z
+enqueuedAt: 2026-12-11T15:15:46.366123255Z
+triggerEventTime: 2026-12-11T15:03:43Z
+triggerReason: RuleDecided
+triggerNotes: The assess-controller-step rule decided to run on commit adf1cd5
+startedAt: 2026-12-11T15:16:02.892487955Z
+completedAt: 2026-12-11T15:24:50.544031387Z
+assignee: ada-coder-bot
+status: Completed
+commitSHA: adf1cd57227ca48bcb20e36967d268f104c3e3ed
+runName: assess-controller-step-17841-adf1cd5-1797002146
+rule: assess-controller-step
+recipe: assess-controller
+apply: comment,label

@@ -1,0 +1,31 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17837
+number: 17837
+priority: medium
+phase: 1
+createdAt: 2026-12-11T13:18:47Z
+enqueuedAt: 2026-12-11T13:58:12.129678368Z
+triggerEventTime: 2026-12-11T13:45:43Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-11T13:45:43Z for commit be695a2 (committer date 2026-12-11T13:06:44Z)
+startedAt: 2026-12-11T13:58:43.282108195Z
+completedAt: 2026-12-11T14:08:36.653093524Z
+assignee: neumann-coder-bot
+status: Completed
+commitSHA: be695a22ff179a227759935a9753bec0182c3fe8
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-new-types/SKILL.md to conduct the review.
+    - '### KCC Greenfield Step 2 (Judgement Queue) Auto-Review Results'
+    - '**Trigger criteria matched**: Yes'
+    - '**Judgement Queue Completeness**: Pass (all actionable entries for `SecurityCenterManagementSecurityCenterService` are resolved, no entries deleted, and no `+kcc:guess` comments remain)'
+    - '**Queue Resolution Accuracy**: Pass (canonical pattern locked via `--pattern`, valid REST docs URL updated, module settings verified)'
+    - '**Parent, Identity & References**: Pass (`*parent.ProjectAndLocationRef` inlined, `generate-identity` configured, conformance and unit tests passing)'
+    - '**Unflagged Proto-vs-KRM Audit & Struct Isolation**: Pass (no subtle unflagged references or non-pointer primitive violations)'
+    - '**Generated Files, Pre-Existing Controller/Fuzzer Sync, & `BLOCKED_KINDS`**: Pass (CRD and deepcopy in sync, no pre-existing controller/fuzzer on master, kind retained in `BLOCKED_KINDS`, all presubmits pass)'
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17831/recipe-fix-20261211-124739-2f96)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-17837-be695a2-1796997492
+rule: review
+recipe: review
+apply: submit-review
