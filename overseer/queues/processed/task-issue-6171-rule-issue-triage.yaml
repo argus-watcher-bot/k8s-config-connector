@@ -1,0 +1,24 @@
+type: issue-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/6171
+number: 6171
+priority: medium
+phase: 3
+createdAt: 2026-01-19T15:40:35Z
+enqueuedAt: 2026-12-11T22:03:01.974280372Z
+triggerEventTime: 2026-01-19T15:40:35Z
+triggerReason: IssueCreated
+triggerNotes: 'Issue #6171 created at 2026-01-19T15:40:35Z with trigger label ''overseer'''
+startedAt: 2026-12-11T22:03:13.109504255Z
+completedAt: 2026-12-11T22:13:14.89945966Z
+assignee: lovelace-coder-bot
+status: Failed
+error: 'exit status 1: connecting to sandbox: sandbox fix-k8s-config-connector-6171 has no task server to use (timed out waiting for sandbox pod fix-k8s-config-connector-6171 to become ready); recreate it on a current image'
+onSuccess:
+    label:
+        - overseer/triaged
+    unlabel:
+        - overseer/triage
+runName: issue-triage-6171-head-1797026581
+rule: issue-triage
+recipe: issue-triage
+apply: comment,label,block,close

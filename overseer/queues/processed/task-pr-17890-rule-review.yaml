@@ -1,0 +1,24 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17890
+number: 17890
+priority: medium
+phase: 1
+createdAt: 2026-12-11T21:30:27Z
+enqueuedAt: 2026-12-11T23:16:31.670381423Z
+triggerEventTime: 2026-12-11T23:07:53Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-11T23:07:53Z for commit ffc04e0 (committer date 2026-12-11T22:23:40Z)
+startedAt: 2026-12-11T23:16:58.387415103Z
+completedAt: 2026-12-11T23:27:01.215908065Z
+assignee: hopper-coder-bot
+status: Failed
+error: 'exit status 1: connecting to sandbox: sandbox review-k8s-config-connector-17890 has no task server to use (timed out waiting for sandbox pod review-k8s-config-connector-17890 to become ready); recreate it on a current image'
+commitSHA: ffc04e09b21c95ac3095a7a356ca9e25324cf638
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-controller/SKILL.md to conduct the review.
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-17890-ffc04e0-1797030991
+rule: review
+recipe: review
+apply: submit-review

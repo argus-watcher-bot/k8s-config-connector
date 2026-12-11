@@ -1,0 +1,31 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17882
+number: 17882
+priority: medium
+phase: 1
+createdAt: 2026-12-11T19:49:36Z
+enqueuedAt: 2026-12-11T22:05:32.385158278Z
+triggerEventTime: 2026-12-11T21:09:03Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-11T21:09:03Z for commit d1f5a50 (committer date 2026-12-11T20:37:09Z)
+startedAt: 2026-12-11T22:06:03.94555829Z
+completedAt: 2026-12-11T22:23:09.741130535Z
+assignee: ada-coder-bot
+status: Completed
+commitSHA: d1f5a50f833013482a7199dcf4a259db1cb61ba5
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-new-types/SKILL.md to conduct the review.
+    - '### KCC Greenfield Step 1 (Prepopulate) Auto-Review Results'
+    - '**Trigger criteria matched**: Yes'
+    - '**`generate.sh` & Flags Check**: Pass - (`generate-types --prepopulate-resource`, `generate-identity`, `generate-mapper --prepopulate-resource`, and no `--allow-non-ga-proto`)'
+    - '**Judgement Queue Open Check**: Pass - (`apis/servicemanagement/judgement_queue.yaml` has `untriaged-bulk-generation` and related entries with `status: open` and zero premature manual resolutions)'
+    - '**Mechanical Output & Idempotency**: Pass - (`./apis/servicemanagement/generate.sh` produces zero diff and generated files contain no manual edits)'
+    - '**Release Bundle Blocklist (`BLOCKED_KINDS`)**: Pass - (`ServiceManagementRollout` added in alphabetical order to `BLOCKED_KINDS` in `dev/tasks/build-release-bundle`)'
+    - '**Mapper Compilation & `apichecks`**: Pass - (`apis/servicemanagement/...` and `pkg/controller/direct/servicemanagement/...` build cleanly, and `tests/apichecks/...` passes)'
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17870/recipe-fix-20261211-190132-ce70)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-17882-d1f5a50-1797026732
+rule: review
+recipe: review
+apply: submit-review

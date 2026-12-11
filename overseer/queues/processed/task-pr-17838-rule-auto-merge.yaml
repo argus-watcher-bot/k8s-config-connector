@@ -4,16 +4,17 @@ number: 17838
 priority: medium
 phase: 1
 createdAt: 2026-12-11T13:20:35Z
-enqueuedAt: 2026-12-11T18:25:37.398537097Z
-triggerEventTime: 2026-12-11T18:15:00Z
+enqueuedAt: 2026-12-11T22:51:28.341008058Z
+triggerEventTime: 2026-12-11T20:29:21Z
 triggerReason: RuleDecided
-triggerNotes: The auto-merge rule decided to run on commit cc7a626
-startedAt: 2026-12-11T18:26:12.146519863Z
-completedAt: 2026-12-11T18:28:27.911572009Z
-assignee: neumann-coder-bot
-status: Completed
-commitSHA: cc7a626ca3287f4e8e3957c977e28ae5ef4c27bb
-runName: auto-merge-17838-cc7a626-1797013537
+triggerNotes: The auto-merge rule decided to run on commit 258f24f
+startedAt: 2026-12-11T22:51:41.657197278Z
+completedAt: 2026-12-11T23:01:43.383120366Z
+assignee: factorybot-robot
+status: Failed
+error: 'exit status 1: connecting to sandbox: sandbox merge-k8s-config-connector-17838 has no task server to use (timed out waiting for sandbox pod merge-k8s-config-connector-17838 to become ready); recreate it on a current image'
+commitSHA: 258f24f41fd69777292de152d55a5574498d061d
+runName: auto-merge-17838-258f24f-1797029488
 rule: auto-merge
 recipe: merge
 inputs:
