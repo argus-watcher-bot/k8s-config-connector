@@ -1,0 +1,26 @@
+type: issue-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/15731
+number: 15731
+priority: medium
+phase: 3
+createdAt: 2026-11-15T04:10:56Z
+enqueuedAt: 2026-12-11T00:01:43.378492746Z
+triggerEventTime: 2026-12-11T00:01:19Z
+triggerReason: IssueLabeled
+triggerNotes: 'Issue #15731 created at 2026-11-15T04:10:56Z; trigger label ''overseer'' added by argus-watcher-bot at 2026-12-11T00:01:19Z'
+startedAt: 2026-12-11T00:02:05.719110886Z
+completedAt: 2026-12-11T00:15:55.666798697Z
+assignee: ada-coder-bot
+status: Completed
+onSuccess:
+    label:
+        - overseer/planned
+onFailure:
+    comment: Planning failed; apply the plan label again to retry.
+onEnd:
+    unlabel:
+        - overseer/plan
+runName: plan-15731-head-1796947303
+rule: plan
+recipe: plan
+apply: comment

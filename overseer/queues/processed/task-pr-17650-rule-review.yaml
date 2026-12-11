@@ -4,20 +4,20 @@ number: 17650
 priority: medium
 phase: 1
 createdAt: 2026-12-10T12:23:54Z
-enqueuedAt: 2026-12-10T16:49:01.885888236Z
-triggerEventTime: 2026-12-10T16:39:48Z
+enqueuedAt: 2026-12-10T21:54:35.278351122Z
+triggerEventTime: 2026-12-10T21:53:27Z
 triggerReason: PRReadyForReview
-triggerNotes: Automated review triggered; all CI checks passed at 2026-12-10T16:39:48Z for commit e117963 (committer date 2026-12-10T15:36:51Z)
-startedAt: 2026-12-10T16:49:18.39258087Z
-completedAt: 2026-12-10T16:59:23.468953928Z
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-10T21:53:27Z for commit 2676af3 (committer date 2026-12-10T18:00:56Z)
+startedAt: 2026-12-10T21:55:09.636141727Z
+completedAt: 2026-12-10T22:00:01.46553505Z
 assignee: hopper-coder-bot
 status: Completed
-commitSHA: e11796354c0300ef3418029011e0163640d63baa
+commitSHA: 2676af30f8adbabf34c5caca447c8fc62a7717e9
 instructions:
-    - Use .gemini/skills/reviewgen-greenfield-mockgcp/SKILL.md to conduct the review.
+    - Use .gemini/skills/reviewgen-greenfield-release/SKILL.md to conduct the review.
 onStart:
     comment: AI Factory started reviewing this pull request in a sandbox.
-runName: review-17650-e117963-1796921341
+runName: review-17650-2676af3-1796939675
 rule: review
 recipe: review
 apply: submit-review

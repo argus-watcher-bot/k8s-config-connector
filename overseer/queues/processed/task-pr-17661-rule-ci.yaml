@@ -1,0 +1,24 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17661
+number: 17661
+priority: medium
+phase: 3
+createdAt: 2026-12-10T14:20:48Z
+enqueuedAt: 2026-12-10T23:13:50.754262091Z
+triggerEventTime: 2026-12-10T22:01:43Z
+triggerReason: PRCheckFailed
+triggerNotes: Earliest CI failure in 'fuzz-roundtrippers-${{ matrix.shard }}' (cancelled) at 2026-12-10T22:01:43Z; total 8 failed check(s) on commit 5572333
+startedAt: 2026-12-10T23:14:07.218706729Z
+completedAt: 2026-12-10T23:22:55.111640348Z
+assignee: factorybot-robot
+status: Completed
+commitSHA: 55723336fdfbe1153a44e2e1707300f405e4c873
+onStart:
+    comment: |-
+        AI Factory started investigating CI check failures for this pull request.
+
+        Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
+runName: ci-17661-5572333-1796944430
+rule: ci
+recipe: care-ci
+apply: post-replies

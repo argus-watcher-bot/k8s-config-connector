@@ -1,0 +1,19 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17680
+number: 17680
+priority: medium
+phase: 1
+createdAt: 2026-12-10T17:23:02Z
+enqueuedAt: 2026-12-10T22:39:57.59007027Z
+triggerEventTime: 2026-12-10T22:28:10Z
+triggerReason: RuleDecided
+triggerNotes: The assess-controller-step rule decided to run on commit ab683cf
+startedAt: 2026-12-10T22:40:36.11314846Z
+completedAt: 2026-12-10T22:49:13.280617245Z
+assignee: neumann-coder-bot
+status: Completed
+commitSHA: ab683cf39282b67af16b014e24cd53df0e1d0994
+runName: assess-controller-step-17680-ab683cf-1796942397
+rule: assess-controller-step
+recipe: assess-controller
+apply: comment,label

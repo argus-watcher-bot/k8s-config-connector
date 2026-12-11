@@ -4,30 +4,20 @@ number: 17663
 priority: medium
 phase: 1
 createdAt: 2026-12-10T14:27:59Z
-enqueuedAt: 2026-12-10T15:19:12.13568701Z
-triggerEventTime: 2026-12-10T15:08:19Z
+enqueuedAt: 2026-12-10T21:54:38.078963861Z
+triggerEventTime: 2026-12-10T21:51:40Z
 triggerReason: PRReadyForReview
-triggerNotes: Automated review triggered; all CI checks passed at 2026-12-10T15:08:19Z for commit 96f8ccf (committer date 2026-12-10T14:15:05Z)
-startedAt: 2026-12-10T15:19:53.082098252Z
-completedAt: 2026-12-10T16:05:38.543091399Z
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-10T21:51:40Z for commit 7e00b8a (committer date 2026-12-10T18:08:00Z)
+startedAt: 2026-12-10T21:55:16.285381105Z
+completedAt: 2026-12-10T22:04:19.243499656Z
 assignee: ada-coder-bot
 status: Completed
-commitSHA: 96f8ccfa3c309427c05a7ef92b99ebd3e68e65b9
+commitSHA: 7e00b8aa158de8dcdc01c9f3e780a32d8f7f121d
 instructions:
-    - Use .gemini/skills/reviewgen-greenfield-controller/SKILL.md to conduct the review.
-    - '### KCC Greenfield Controller Auto-Review Results'
-    - '**Trigger criteria matched**: Yes'
-    - '**Post-Judgement, One-Shot Generation, & `static_config.go`**: Pass - (`apis/logging/judgement_queue.yaml` entries resolved, `generate.sh` does not invoke `generate-controller`/`generate-fuzzer`, files have `+generated:controller` / `+generated:fuzzer`, `static_config.go` updated, and `LoggingSetting` remains in `BLOCKED_KINDS`)'
-    - '**Client Creation & Reference Normalization**: Pass - (GAPIC REST client used with `m.config.RESTClientOptions()`, `common.NormalizeGreenfieldReferences` called before `GetIdentity` in `AdapterForObject`)'
-    - '**CompareGreenfieldSpec & Structured Reporting**: Pass - (`common.CompareGreenfieldSpec` used with structured reporting of diffs, updates sent with `updateMask`)'
-    - '**LRO Wait & Mandatory Status Updates**: Pass - (`UpdateSettings` is a unary RPC; status `externalRef` and `observedState` populated on all reconcile paths)'
-    - '**Fuzzer & Real-GCP Test Coverage**: Pass - (`loggingsetting_fuzzer.generated.go` passes round-trip fuzz tests; minimal and maximal fixtures recorded against real GCP `cnrm-barni-4` with authentic `_http.log`, `_http_report.md`, and `_audit_probe.log`)'
-    - '#### Detailed Findings / Actions Required:'
-    - None. All Greenfield Controller step criteria and invariants are satisfied.
-    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17656/recipe-fix-20261210-133833-812a)</sub>"
+    - Use .gemini/skills/reviewgen-greenfield-mockgcp/SKILL.md to conduct the review.
 onStart:
     comment: AI Factory started reviewing this pull request in a sandbox.
-runName: review-17663-96f8ccf-1796915952
+runName: review-17663-7e00b8a-1796939678
 rule: review
 recipe: review
 apply: submit-review
