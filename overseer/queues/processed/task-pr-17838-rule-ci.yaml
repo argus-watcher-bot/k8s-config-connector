@@ -1,0 +1,24 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17838
+number: 17838
+priority: medium
+phase: 3
+createdAt: 2026-12-11T13:20:35Z
+enqueuedAt: 2026-12-11T13:31:39.673750845Z
+triggerEventTime: 2026-12-11T13:25:12Z
+triggerReason: PRCheckFailed
+triggerNotes: Earliest CI failure in 'unit-tests-operator' (failure) at 2026-12-11T13:25:12Z; total 1 failed check(s) on commit 3de94e4
+startedAt: 2026-12-11T13:32:03.38966985Z
+completedAt: 2026-12-11T13:39:23.842812341Z
+assignee: neumann-coder-bot
+status: Completed
+commitSHA: 3de94e441f95067ec7139427d868b9ee57a0459b
+onStart:
+    comment: |-
+        AI Factory started investigating CI check failures for this pull request.
+
+        Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
+runName: ci-17838-3de94e4-1796995899
+rule: ci
+recipe: care-ci
+apply: post-replies

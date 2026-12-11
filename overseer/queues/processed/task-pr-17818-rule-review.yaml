@@ -1,0 +1,31 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17818
+number: 17818
+priority: medium
+phase: 1
+createdAt: 2026-12-11T09:58:19Z
+enqueuedAt: 2026-12-11T11:59:38.877595627Z
+triggerEventTime: 2026-12-11T11:48:36Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-11T11:48:36Z for commit 1c8b3b2 (committer date 2026-12-11T11:15:29Z)
+startedAt: 2026-12-11T11:59:52.252222001Z
+completedAt: 2026-12-11T12:13:57.412327684Z
+assignee: neumann-coder-bot
+status: Completed
+commitSHA: 1c8b3b293a1b3e6c4cac827b04722720b17a19eb
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-new-types/SKILL.md to conduct the review.
+    - '### KCC Greenfield Step 1 (Prepopulate) Auto-Review Results'
+    - '**Trigger criteria matched**: Yes'
+    - '**`generate.sh` & Flags Check**: Pass - (`generate-types --prepopulate-resource`, `generate-identity`, `generate-mapper --prepopulate-resource`, and no `--allow-non-ga-proto`)'
+    - '**Judgement Queue Open Check**: Pass - (`apis/compute/judgement_queue.yaml` has `untriaged-bulk-generation` and related entries with `status: open` and no premature manual resolutions)'
+    - '**Mechanical Output & Idempotency**: Pass - (`./apis/compute/generate.sh` produces zero diff and generated files contain no manual edits)'
+    - '**Release Bundle Blocklist (`BLOCKED_KINDS`)**: Pass - (`ComputeSnapshotSetting` added in alphabetical order to `BLOCKED_KINDS` in `dev/tasks/build-release-bundle`)'
+    - '**Mapper Compilation & `apichecks`**: Pass - (`apis/compute/...` and `pkg/controller/direct/compute/...` build, `tests/apichecks/...` passes without unauthorized exception edits)'
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17807/recipe-fix-20261211-091158-0514)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-17818-1c8b3b2-1796990378
+rule: review
+recipe: review
+apply: submit-review

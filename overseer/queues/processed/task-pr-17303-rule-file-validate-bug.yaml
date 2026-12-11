@@ -4,18 +4,18 @@ number: 17303
 priority: medium
 phase: 1
 createdAt: 2026-12-08T01:12:30Z
-enqueuedAt: 2026-12-11T09:51:15.174215895Z
+enqueuedAt: 2026-12-11T13:08:52.757958225Z
 triggerEventTime: 2026-12-08T02:09:49Z
 triggerReason: RuleDecided
 triggerNotes: The file-validate-bug rule decided to run on commit 1a68dbc
-startedAt: 2026-12-11T09:51:20.574264431Z
-completedAt: 2026-12-11T09:51:43.762233673Z
+startedAt: 2026-12-11T13:08:58.793672578Z
+completedAt: 2026-12-11T13:12:32.27753185Z
 assignee: lovelace-coder-bot
 status: Failed
 error: 'exit status 1: running recipe: task failed due to quota exceeded (RESOURCE_EXHAUSTED / 429)'
 engineUnavailable: true
 commitSHA: 1a68dbc6747a9c29d052b71373f278b4d983fcb0
-runName: file-validate-bug-17303-1a68dbc-1796982675
+runName: file-validate-bug-17303-1a68dbc-1796994532
 rule: file-validate-bug
 recipe: file-validate-bug
 apply: open-issues

@@ -4,15 +4,15 @@ number: 17787
 priority: medium
 phase: 1
 createdAt: 2026-12-11T07:07:03Z
-enqueuedAt: 2026-12-11T07:45:44.326422369Z
-triggerEventTime: 2026-12-11T07:43:22Z
+enqueuedAt: 2026-12-11T12:57:41.070472978Z
+triggerEventTime: 2026-12-11T12:50:55Z
 triggerReason: PRReadyForReview
-triggerNotes: Automated review triggered; all CI checks passed at 2026-12-11T07:43:22Z for commit bcdf22e (committer date 2026-12-11T06:50:38Z)
-startedAt: 2026-12-11T07:46:13.452552312Z
-completedAt: 2026-12-11T07:57:28.919126751Z
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-11T12:50:55Z for commit 41fb17f (committer date 2026-12-11T12:13:36Z)
+startedAt: 2026-12-11T12:57:58.275324063Z
+completedAt: 2026-12-11T13:16:22.179924591Z
 assignee: lovelace-coder-bot
 status: Completed
-commitSHA: bcdf22e567bf8baf8ea6e8f8ae7d521ba37b6717
+commitSHA: 41fb17fefaffed1fd609b03682b2b4a4e62113c3
 instructions:
     - Use .gemini/skills/reviewgen-greenfield-controller/SKILL.md to conduct the review.
     - '### KCC Greenfield Controller Auto-Review Results'
@@ -25,7 +25,7 @@ instructions:
     - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17777/recipe-fix-20261211-061216-af80)</sub>"
 onStart:
     comment: AI Factory started reviewing this pull request in a sandbox.
-runName: review-17787-bcdf22e-1796975144
+runName: review-17787-41fb17f-1796993861
 rule: review
 recipe: review
 apply: submit-review

@@ -4,19 +4,19 @@ number: 17661
 priority: medium
 phase: 1
 createdAt: 2026-12-10T14:20:48Z
-enqueuedAt: 2026-12-11T08:17:23.68712121Z
-triggerEventTime: 2026-12-11T08:17:18Z
+enqueuedAt: 2026-12-11T10:53:28.16073688Z
+triggerEventTime: 2026-12-11T10:52:35Z
 triggerReason: RuleDecided
-triggerNotes: The assess-types-judgement rule decided to run on commit 7480f1d
-startedAt: 2026-12-11T08:17:56.102244695Z
-completedAt: 2026-12-11T08:25:54.252171018Z
+triggerNotes: The assess-types-judgement rule decided to run on commit 8bf0890
+startedAt: 2026-12-11T10:59:44.233152761Z
+completedAt: 2026-12-11T11:07:01.713312647Z
 assignee: factorybot-robot
 status: Completed
-commitSHA: 7480f1d350ffe3c244cd215b785ff1ebdda197e5
+commitSHA: 8bf089026a676fa8432f95d000e6b94fd6df1c4c
 onStart:
     unlabel:
         - overseer/assessment/good
-runName: assess-types-judgement-17661-7480f1d-1796977043
+runName: assess-types-judgement-17661-8bf0890-1796986408
 rule: assess-types-judgement
 recipe: assess-types-judgement
 apply: comment,label
