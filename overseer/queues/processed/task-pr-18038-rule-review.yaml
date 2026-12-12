@@ -1,0 +1,23 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/18038
+number: 18038
+priority: medium
+phase: 1
+createdAt: 2026-12-12T10:35:48Z
+enqueuedAt: 2026-12-12T14:37:19.050588976Z
+triggerEventTime: 2026-12-12T14:27:53Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-12T14:27:53Z for commit fab1fb6 (committer date 2026-12-12T13:59:01Z)
+startedAt: 2026-12-12T14:37:45.890013834Z
+completedAt: 2026-12-12T14:47:50.075802248Z
+assignee: neumann-coder-bot
+status: Completed
+commitSHA: fab1fb6a491986e9046a3004c9af2e1edcc7c14d
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-mockgcp/SKILL.md to conduct the review.
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-18038-fab1fb6-1797086239
+rule: review
+recipe: review
+apply: submit-review
