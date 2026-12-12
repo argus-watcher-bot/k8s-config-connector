@@ -1,0 +1,108 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17958
+number: 17958
+priority: medium
+phase: 1
+createdAt: 2026-12-12T03:43:14Z
+enqueuedAt: 2026-12-12T07:12:38.223483329Z
+triggerEventTime: 2026-12-12T06:34:52Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-12T06:34:52Z for commit 65cab84 (committer date 2026-12-12T06:07:04Z)
+startedAt: 2026-12-12T07:12:53.87899519Z
+completedAt: 2026-12-12T07:13:01.689264353Z
+assignee: ada-coder-bot
+status: Failed
+error: 'exit status 1: instruction file not found locally or in repo: https://compute.googleapis.com/compute/v1/projects/cnrm-barni-4/global/previewFeatures/ai-zones-visibility'
+commitSHA: 65cab847beb940bb718093512f772362a0883ad5
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-controller/SKILL.md to conduct the review.
+    - '### GCP Project Used for Recording'
+    - 'Project: `cnrm-barni-4`'
+    - '### Cloud Audit Log Sample (`gcloud logging read ''logName:"audit" AND "compute"'' --freshness=3h --limit=50`)'
+    - '```yaml'
+    - '---'
+    - 'insertId: -mqr8auecofby'
+    - 'labels:'
+    - 'compute.googleapis.com/root_trigger_id: cdbd42fe-e176-4975-a3dc-d81ed9416d95'
+    - 'logName: projects/cnrm-barni-4/logs/cloudaudit.googleapis.com%2Factivity'
+    - 'protoPayload:'
+    - '''@type'': type.googleapis.com/google.cloud.audit.AuditLog'
+    - 'apiVersionIdentifier: v1'
+    - 'authenticationInfo:'
+    - 'principalEmail: overseer-kcc-tester@cnrm-barni-4.iam.gserviceaccount.com'
+    - 'authorizationInfo:'
+    - 'granted: true'
+    - 'permission: compute.previewFeatures.update'
+    - 'permissionType: ADMIN_WRITE'
+    - 'resource: projects/cnrm-barni-4/global/previewFeatures/ai-zones-visibility'
+    - 'methodName: v1.compute.previewFeatures.patch'
+    - 'request:'
+    - '''@type'': type.googleapis.com/compute.previewFeatures.patch'
+    - 'activationStatus: ACTIVATION_STATE_UNSPECIFIED'
+    - 'rolloutOperation:'
+    - 'rolloutInput:'
+    - 'predefinedRolloutPlan: ROLLOUT_PLAN_FAST_ROLLOUT'
+    - 'resourceName: projects/cnrm-barni-4/global/previewFeatures/ai-zones-visibility'
+    - 'response:'
+    - '''@type'': type.googleapis.com/operation'
+    - 'status: DONE'
+    - 'serviceName: compute.googleapis.com'
+    - 'severity: NOTICE'
+    - 'timestamp: ''2026-12-12T03:03:49.139412Z'''
+    - '---'
+    - 'insertId: qo9bxiep56l0'
+    - 'jsonPayload:'
+    - 'event: RESOURCE_ACTUATED_AND_VERIFIED'
+    - 'gvk: compute.cnrm.cloud.google.com/v1alpha1, Kind=ComputePreviewFeature'
+    - 'namespace: 4mh3ew4mbnckzxy'
+    - 'probedUrls:'
+    - https://compute.googleapis.com/compute/v1/projects/cnrm-barni-4/global/previewFeatures/ai-zones-visibility
+    - 'resourceName: computepreviewfeature-minimal-4mh3ew4mbnckzxy'
+    - 'testKey: basic/compute/v1alpha1/computepreviewfeature/computepreviewfeature-minimal'
+    - 'timestamp: ''2026-12-12T03:02:58Z'''
+    - 'logName: projects/cnrm-barni-4/logs/kcc-e2e-actuation-audit'
+    - 'resource:'
+    - 'labels:'
+    - 'project_id: cnrm-barni-4'
+    - 'type: global'
+    - 'timestamp: ''2026-12-12T03:02:58.164611185Z'''
+    - '---'
+    - 'insertId: -il2hizf13yyby'
+    - 'labels:'
+    - 'compute.googleapis.com/root_trigger_id: 1cb971ec-39d9-47f2-835b-f0e1d3715220'
+    - 'logName: projects/cnrm-barni-4/logs/cloudaudit.googleapis.com%2Factivity'
+    - 'protoPayload:'
+    - '''@type'': type.googleapis.com/google.cloud.audit.AuditLog'
+    - 'apiVersionIdentifier: v1'
+    - 'authenticationInfo:'
+    - 'principalEmail: overseer-kcc-tester@cnrm-barni-4.iam.gserviceaccount.com'
+    - 'authorizationInfo:'
+    - 'granted: true'
+    - 'permission: compute.previewFeatures.update'
+    - 'permissionType: ADMIN_WRITE'
+    - 'resource: projects/cnrm-barni-4/global/previewFeatures/ai-zones-visibility'
+    - 'methodName: v1.compute.previewFeatures.patch'
+    - 'request:'
+    - '''@type'': type.googleapis.com/compute.previewFeatures.patch'
+    - 'activationStatus: ENABLED'
+    - 'rolloutOperation:'
+    - 'rolloutInput:'
+    - 'predefinedRolloutPlan: ROLLOUT_PLAN_FAST_ROLLOUT'
+    - 'resourceName: projects/cnrm-barni-4/global/previewFeatures/ai-zones-visibility'
+    - 'response:'
+    - '''@type'': type.googleapis.com/operation'
+    - 'status: DONE'
+    - 'serviceName: compute.googleapis.com'
+    - 'severity: NOTICE'
+    - 'timestamp: ''2026-12-12T03:02:55.164708Z'''
+    - '`'
+    - '#### Workflow Feedback'
+    - 'Compute operations returned by synchronous RPCs (like `previewFeatures.patch`) return `status: DONE` without operation IDs or URLs. Checking `!op.Done()` before calling `op.Wait(ctx)` is essential across compute controllers to prevent polling an invalid operation endpoint `projects/.../global/operations/`.'
+    - Resources that are predefined by GCP (singleton or feature-flag style) without a `Delete` RPC should be registered in `pkg/test/httplogreport/fixture/loader.go`'s `IsNonDeletable()` to ensure V4 lifecycle validation in `TestAllInSeries` correctly handles the lack of a DELETE stanza.
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17932/recipe-fix-20261212-023740-156a)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-17958-65cab84-1797059558
+rule: review
+recipe: review
+apply: submit-review

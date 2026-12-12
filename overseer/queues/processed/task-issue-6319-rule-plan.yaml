@@ -1,0 +1,26 @@
+type: issue-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/6319
+number: 6319
+priority: medium
+phase: 3
+createdAt: 2026-01-27T20:15:56Z
+enqueuedAt: 2026-12-12T06:12:16.232133951Z
+triggerEventTime: 2026-01-27T20:15:56Z
+triggerReason: IssueCreated
+triggerNotes: 'Issue #6319 created at 2026-01-27T20:15:56Z with trigger label ''overseer'''
+startedAt: 2026-12-12T06:12:35.176611483Z
+completedAt: 2026-12-12T06:38:12.026919889Z
+assignee: neumann-coder-bot
+status: Completed
+onSuccess:
+    label:
+        - overseer/planned
+onFailure:
+    comment: Planning failed; apply the plan label again to retry.
+onEnd:
+    unlabel:
+        - overseer/plan
+runName: plan-6319-head-1797055936
+rule: plan
+recipe: plan
+apply: comment
