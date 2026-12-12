@@ -1,0 +1,31 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17944
+number: 17944
+priority: medium
+phase: 1
+createdAt: 2026-12-12T02:47:11Z
+enqueuedAt: 2026-12-12T04:22:12.309677812Z
+triggerEventTime: 2026-12-12T04:15:41Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-12T04:15:41Z for commit 02c51d1 (committer date 2026-12-12T03:48:19Z)
+startedAt: 2026-12-12T04:22:23.634779346Z
+completedAt: 2026-12-12T04:36:12.759989109Z
+assignee: lovelace-coder-bot
+status: Completed
+commitSHA: 02c51d13ac65f4e16a7afe232cb8c1707df57939
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-new-types/SKILL.md to conduct the review.
+    - '### KCC Greenfield Step 1 (Prepopulate) Auto-Review Results'
+    - '**Trigger criteria matched**: Yes'
+    - '**`generate.sh` & Flags Check**: Pass - (`generate-types --prepopulate-resource`, `generate-identity`, `generate-mapper --prepopulate-resource`, and no `--allow-non-ga-proto`)'
+    - '**Judgement Queue Open Check**: Pass - (`apis/compute/judgement_queue.yaml` has `untriaged-bulk-generation` and related entries with `status: open` and zero premature manual resolutions)'
+    - '**Mechanical Output & Idempotency**: Pass - (`./apis/compute/generate.sh` produces zero diff and generated files contain no manual edits)'
+    - '**Release Bundle Blocklist (`BLOCKED_KINDS`)**: Pass - (`ComputeNamedSet` added in alphabetical order to `BLOCKED_KINDS` in `dev/tasks/build-release-bundle`)'
+    - '**Mapper Compilation & `apichecks`**: Pass - (`apis/compute/...` and `pkg/controller/direct/compute/...` build cleanly, and `tests/apichecks/...` passes)'
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17901/recipe-fix-20261212-021047-8e6e)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-17944-02c51d1-1797049332
+rule: review
+recipe: review
+apply: submit-review

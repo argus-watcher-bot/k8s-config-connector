@@ -4,17 +4,16 @@ number: 17838
 priority: medium
 phase: 1
 createdAt: 2026-12-11T13:20:35Z
-enqueuedAt: 2026-12-11T22:51:28.341008058Z
-triggerEventTime: 2026-12-11T20:29:21Z
+enqueuedAt: 2026-12-12T02:06:11.734350902Z
+triggerEventTime: 2026-12-12T01:50:47Z
 triggerReason: RuleDecided
-triggerNotes: The auto-merge rule decided to run on commit 258f24f
-startedAt: 2026-12-11T22:51:41.657197278Z
-completedAt: 2026-12-11T23:01:43.383120366Z
+triggerNotes: The auto-merge rule decided to run on commit acd131c
+startedAt: 2026-12-12T02:10:15.019730791Z
+completedAt: 2026-12-12T02:12:00.889446564Z
 assignee: factorybot-robot
-status: Failed
-error: 'exit status 1: connecting to sandbox: sandbox merge-k8s-config-connector-17838 has no task server to use (timed out waiting for sandbox pod merge-k8s-config-connector-17838 to become ready); recreate it on a current image'
-commitSHA: 258f24f41fd69777292de152d55a5574498d061d
-runName: auto-merge-17838-258f24f-1797029488
+status: Completed
+commitSHA: acd131c653aec7a2a86f9d93317b15f63ff7b239
+runName: auto-merge-17838-acd131c-1797041171
 rule: auto-merge
 recipe: merge
 inputs:

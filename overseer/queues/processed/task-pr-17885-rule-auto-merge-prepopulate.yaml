@@ -4,17 +4,16 @@ number: 17885
 priority: medium
 phase: 1
 createdAt: 2026-12-11T20:01:49Z
-enqueuedAt: 2026-12-12T00:41:06.751347117Z
+enqueuedAt: 2026-12-12T02:10:07.034302712Z
 triggerEventTime: 2026-12-11T21:53:14Z
 triggerReason: RuleDecided
 triggerNotes: The auto-merge-prepopulate rule decided to run on commit 3c7c49f
-startedAt: 2026-12-12T00:41:10.950551108Z
-completedAt: 2026-12-12T00:51:13.151973145Z
+startedAt: 2026-12-12T02:10:29.277083259Z
+completedAt: 2026-12-12T02:12:49.844392794Z
 assignee: neumann-coder-bot
-status: Failed
-error: 'exit status 1: connecting to sandbox: sandbox merge-k8s-config-connector-17885 has no task server to use (timed out waiting for sandbox pod merge-k8s-config-connector-17885 to become ready); recreate it on a current image'
+status: Completed
 commitSHA: 3c7c49f1b726dbccfcefd70764f170e836bd28ad
-runName: auto-merge-prepopulate-17885-3c7c49f-1797036066
+runName: auto-merge-prepopulate-17885-3c7c49f-1797041407
 rule: auto-merge-prepopulate
 recipe: merge
 inputs:

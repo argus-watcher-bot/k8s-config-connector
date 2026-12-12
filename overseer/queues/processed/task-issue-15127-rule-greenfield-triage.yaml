@@ -4,21 +4,20 @@ number: 15127
 priority: medium
 phase: 3
 createdAt: 2026-11-06T07:35:56Z
-enqueuedAt: 2026-12-11T22:15:01.126094213Z
+enqueuedAt: 2026-12-12T02:06:05.699732053Z
 triggerEventTime: 2026-11-06T07:35:56Z
 triggerReason: IssueCreated
 triggerNotes: 'Issue #15127 created at 2026-11-06T07:35:56Z with trigger label ''overseer'''
-startedAt: 2026-12-11T22:15:15.37368954Z
-completedAt: 2026-12-11T22:25:17.051497922Z
+startedAt: 2026-12-12T02:10:32.159635057Z
+completedAt: 2026-12-12T02:18:53.349779339Z
 assignee: neumann-coder-bot
-status: Failed
-error: 'exit status 1: connecting to sandbox: sandbox fix-k8s-config-connector-15127 has no task server to use (timed out waiting for sandbox pod fix-k8s-config-connector-15127 to become ready); recreate it on a current image'
+status: Completed
 onSuccess:
     label:
         - overseer/triaged
     unlabel:
         - overseer/triage
-runName: greenfield-triage-15127-head-1797027301
+runName: greenfield-triage-15127-head-1797041165
 rule: greenfield-triage
 recipe: greenfield-triage
 apply: comment,label

@@ -4,17 +4,16 @@ number: 17880
 priority: medium
 phase: 1
 createdAt: 2026-12-11T19:31:01Z
-enqueuedAt: 2026-12-11T23:48:23.924449376Z
+enqueuedAt: 2026-12-12T01:25:07.348583514Z
 triggerEventTime: 2026-12-11T21:53:28Z
 triggerReason: RuleDecided
 triggerNotes: The assess-controller-step rule decided to run on commit 4240deb
-startedAt: 2026-12-11T23:57:50.95656586Z
-completedAt: 2026-12-12T00:07:52.883648016Z
+startedAt: 2026-12-12T01:33:13.175126831Z
+completedAt: 2026-12-12T01:45:35.968281952Z
 assignee: hopper-coder-bot
-status: Failed
-error: 'exit status 1: connecting to sandbox: sandbox assess-controller-k8s-config-connector-17880 has no task server to use (timed out waiting for sandbox pod assess-controller-k8s-config-connector-17880 to become ready); recreate it on a current image'
+status: Completed
 commitSHA: 4240deb0b6970bfaed1160aa915cf55f4e6c8b34
-runName: assess-controller-step-17880-4240deb-1797032903
+runName: assess-controller-step-17880-4240deb-1797038707
 rule: assess-controller-step
 recipe: assess-controller
 apply: comment,label

@@ -1,0 +1,28 @@
+type: issue-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/17906
+number: 17906
+priority: medium
+phase: 3
+createdAt: 2026-12-12T00:03:01Z
+enqueuedAt: 2026-12-12T01:55:37.838221049Z
+triggerEventTime: 2026-12-12T00:03:02Z
+triggerReason: IssueLabeled
+triggerNotes: 'Issue #17906 created at 2026-12-12T00:03:01Z; trigger label ''overseer'' added by argus-watcher-bot at 2026-12-12T00:03:02Z'
+startedAt: 2026-12-12T02:09:40.458287389Z
+completedAt: 2026-12-12T02:24:40.759599003Z
+assignee: lovelace-coder-bot
+status: Failed
+error: 'exit status 1: running recipe: following task recipe-fix-20261212-021221-cefe: Get "http://127.0.0.1:44333/v1/tasks/recipe-fix-20261212-021221-cefe/log?follow=true&offset=1900": dial tcp 127.0.0.1:44333: connect: connection refused'
+onStart:
+    assign:
+        - '{{bot}}'
+    unassign:
+        - argus-watcher-bot
+    comment: AI Factory started fixing this issue in a sandbox.
+runName: fix-17906-head-1797040537
+rule: fix
+recipe: fix
+apply: open-pr
+inputs:
+    draft: "false"
+prLabels: true
