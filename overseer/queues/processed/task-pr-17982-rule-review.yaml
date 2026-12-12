@@ -4,31 +4,20 @@ number: 17982
 priority: medium
 phase: 1
 createdAt: 2026-12-12T05:32:10Z
-enqueuedAt: 2026-12-12T06:04:30.095281327Z
-triggerEventTime: 2026-12-12T06:03:47Z
+enqueuedAt: 2026-12-12T08:09:23.660463564Z
+triggerEventTime: 2026-12-12T08:06:28Z
 triggerReason: PRReadyForReview
-triggerNotes: Automated review triggered; all CI checks passed at 2026-12-12T06:03:47Z for commit 37a6769 (committer date 2026-12-12T05:42:09Z)
-startedAt: 2026-12-12T06:04:38.852009822Z
-completedAt: 2026-12-12T06:18:33.23296209Z
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-12T08:06:28Z for commit d7ab06f (committer date 2026-12-12T07:35:33Z)
+startedAt: 2026-12-12T08:09:35.381558367Z
+completedAt: 2026-12-12T08:20:34.005774846Z
 assignee: lovelace-coder-bot
 status: Completed
-commitSHA: 37a6769665b818838edb07d52f24dc2cff402c52
+commitSHA: d7ab06f3b489288ce511167e094f49acc12df30d
 instructions:
-    - Use .gemini/skills/reviewgen-greenfield-controller/SKILL.md to conduct the review.
-    - '### Audit Log Receipts (cnrm-barni-4)'
-    - '`'
-    - TIMESTAMP                       METHOD_NAME                                               RESOURCE_NAME
-    - 2026-12-12T04:57:39.262462702Z  google.cloud.apihub.v1.ApiHubPlugin.DeletePluginInstance  projects/cnrm-barni-4/locations/us-central1/plugins/system-apigee-api-observations/instances/apihubplugininstance-max-6yclbahqynhyijy
-    - 2026-12-12T04:57:24.719041607Z  google.cloud.apihub.v1.ApiHubPlugin.UpdatePluginInstance  projects/cnrm-barni-4/locations/us-central1/plugins/system-apigee-api-observations/instances/apihubplugininstance-max-6yclbahqynhyijy
-    - 2026-12-12T04:57:14.803097839Z  google.cloud.apihub.v1.ApiHubPlugin.CreatePluginInstance  projects/cnrm-barni-4/locations/us-central1/plugins/system-apigee-api-observations/instances/apihubplugininstance-max-6yclbahqynhyijy
-    - 2026-12-12T04:55:34.981603983Z  google.cloud.apihub.v1.ApiHubPlugin.DeletePluginInstance  projects/cnrm-barni-4/locations/us-central1/plugins/system-api-gateway/instances/apihubplugininstance-min-7dnu44fcq4vl6nq
-    - 2026-12-12T04:55:19.430510355Z  google.cloud.apihub.v1.ApiHubPlugin.UpdatePluginInstance  projects/cnrm-barni-4/locations/us-central1/plugins/system-api-gateway/instances/apihubplugininstance-min-7dnu44fcq4vl6nq
-    - 2026-12-12T04:55:05.823453571Z  google.cloud.apihub.v1.ApiHubPlugin.CreatePluginInstance  projects/cnrm-barni-4/locations/us-central1/plugins/system-api-gateway/instances/apihubplugininstance-min-7dnu44fcq4vl6nq
-    - '`'
-    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17959/recipe-fix-20261212-034825-f2ac)</sub>"
+    - Use .gemini/skills/reviewgen-greenfield-mockgcp/SKILL.md to conduct the review.
 onStart:
     comment: AI Factory started reviewing this pull request in a sandbox.
-runName: review-17982-37a6769-1797055470
+runName: review-17982-d7ab06f-1797062963
 rule: review
 recipe: review
 apply: submit-review

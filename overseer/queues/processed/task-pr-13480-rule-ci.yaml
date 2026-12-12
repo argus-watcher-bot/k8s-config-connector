@@ -4,21 +4,21 @@ number: 13480
 priority: medium
 phase: 3
 createdAt: 2026-09-26T09:19:30Z
-enqueuedAt: 2026-12-10T23:39:41.527590292Z
-triggerEventTime: 2026-12-10T23:38:22Z
+enqueuedAt: 2026-12-12T07:49:08.100862681Z
+triggerEventTime: 2026-12-12T07:35:11Z
 triggerReason: PRCheckFailed
-triggerNotes: Earliest CI failure in 'fuzz-roundtrippers-7-of-8' (failure) at 2026-12-10T23:38:22Z; total 1 failed check(s) on commit f8cde24
-startedAt: 2026-12-10T23:39:59.648614582Z
-completedAt: 2026-12-11T00:19:37.237768664Z
+triggerNotes: Earliest CI failure in 'tests-preview' (failure) at 2026-12-12T07:35:11Z; total 1 failed check(s) on commit a75c19d
+startedAt: 2026-12-12T07:49:23.525642009Z
+completedAt: 2026-12-12T07:55:23.616295091Z
 assignee: neumann-coder-bot
 status: Completed
-commitSHA: f8cde24d556d9b5f8f97049ac8bf867ef1287be1
+commitSHA: a75c19d2be6fb2785959b35e39727b10317ed1dd
 onStart:
     comment: |-
         AI Factory started investigating CI check failures for this pull request.
 
         Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
-runName: ci-13480-f8cde24-1796945981
+runName: ci-13480-a75c19d-1797061748
 rule: ci
 recipe: care-ci
 apply: post-replies
