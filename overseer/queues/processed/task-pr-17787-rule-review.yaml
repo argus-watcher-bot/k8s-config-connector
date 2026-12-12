@@ -4,20 +4,20 @@ number: 17787
 priority: medium
 phase: 1
 createdAt: 2026-12-11T07:07:03Z
-enqueuedAt: 2026-12-12T04:22:17.445451212Z
-triggerEventTime: 2026-12-12T04:12:37Z
+enqueuedAt: 2026-12-12T06:14:33.852441817Z
+triggerEventTime: 2026-12-12T06:07:27Z
 triggerReason: PRReadyForReview
-triggerNotes: Automated review triggered; all CI checks passed at 2026-12-12T04:12:37Z for commit 1df1a32 (committer date 2026-12-12T03:43:39Z)
-startedAt: 2026-12-12T04:22:30.606405973Z
-completedAt: 2026-12-12T04:33:13.631334389Z
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-12T06:07:27Z for commit ce15f98 (committer date 2026-12-12T05:42:29Z)
+startedAt: 2026-12-12T06:14:49.869060106Z
+completedAt: 2026-12-12T06:22:01.99082521Z
 assignee: lovelace-coder-bot
 status: Completed
-commitSHA: 1df1a326a35c2b8b6b5deeae10a773bd219edfcd
+commitSHA: ce15f980c07e87f679e97040576480a61f4343f0
 instructions:
-    - Use .gemini/skills/reviewgen-greenfield-mockgcp/SKILL.md to conduct the review.
+    - Use .gemini/skills/reviewgen-greenfield-release/SKILL.md to conduct the review.
 onStart:
     comment: AI Factory started reviewing this pull request in a sandbox.
-runName: review-17787-1df1a32-1797049337
+runName: review-17787-ce15f98-1797056073
 rule: review
 recipe: review
 apply: submit-review
