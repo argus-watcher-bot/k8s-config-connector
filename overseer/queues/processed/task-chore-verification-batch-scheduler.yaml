@@ -3,14 +3,15 @@ url: https://github.com/GoogleCloudPlatform/k8s-config-connector
 number: 0
 priority: medium
 phase: 4
-createdAt: 2026-12-11T00:00:19.152788099Z
-enqueuedAt: 2026-12-11T00:00:19.152788099Z
-triggerEventTime: 2026-12-11T00:00:00Z
+createdAt: 2026-12-12T00:00:13.656516152Z
+enqueuedAt: 2026-12-12T00:00:13.656516152Z
+triggerEventTime: 2026-12-12T00:00:00Z
 triggerReason: ChoreScheduled
-triggerNotes: 'Chore agent ''Verification Batch Scheduler'' (schedule: ''@daily'') due at 2026-12-11T00:00:00Z; last run: 2026-12-10T00:00:27Z'
-startedAt: 2026-12-11T00:00:31.994743677Z
-completedAt: 2026-12-11T00:04:28.819951685Z
-status: Completed
+triggerNotes: 'Chore agent ''Verification Batch Scheduler'' (schedule: ''@daily'') due at 2026-12-12T00:00:00Z; last run: 2026-12-11T00:00:19Z'
+startedAt: 2026-12-12T00:19:30.492905964Z
+completedAt: 2026-12-12T00:29:32.465990342Z
+status: Failed
+error: 'exit status 1: connecting to sandbox: sandbox agent-k8s-config-connector-verification-batch-scheduler has no task server to use (timed out waiting for sandbox pod agent-k8s-config-connector-verification-batch-scheduler to become ready); recreate it on a current image'
 agentFile: .agents/verify-changes.md
 agentName: Verification Batch Scheduler
-runName: agent-0-1796947219
+runName: agent-0-1797033613

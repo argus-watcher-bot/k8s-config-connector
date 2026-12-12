@@ -4,16 +4,20 @@ number: 17856
 priority: medium
 phase: 1
 createdAt: 2026-12-11T16:27:48Z
-enqueuedAt: 2026-12-11T21:07:13.195985221Z
-triggerEventTime: 2026-12-11T20:57:17Z
+enqueuedAt: 2026-12-12T00:02:22.133499803Z
+triggerEventTime: 2026-12-11T23:51:48Z
 triggerReason: RuleDecided
-triggerNotes: The assess-types-judgement rule decided to run on commit cd5d416
-startedAt: 2026-12-11T21:07:41.411473718Z
-completedAt: 2026-12-11T21:17:03.204341535Z
-assignee: lovelace-coder-bot
-status: Completed
-commitSHA: cd5d416521cc29e33e315edb840ec2a163ac4bbc
-runName: assess-types-judgement-17856-cd5d416-1797023233
+triggerNotes: The assess-types-judgement rule decided to run on commit 8f37ce3
+startedAt: 2026-12-12T00:09:12.855198897Z
+completedAt: 2026-12-12T00:19:15.94026066Z
+assignee: factorybot-robot
+status: Failed
+error: 'exit status 1: connecting to sandbox: sandbox assess-types-judgement-k8s-config-connector-17856 has no task server to use (timed out waiting for sandbox pod assess-types-judgement-k8s-config-connector-17856 to become ready); recreate it on a current image'
+commitSHA: 8f37ce31beb1112f44852b054b5dcee6c28c4ba2
+onStart:
+    unlabel:
+        - overseer/assessment/good
+runName: assess-types-judgement-17856-8f37ce3-1797033742
 rule: assess-types-judgement
 recipe: assess-types-judgement
 apply: comment,label
