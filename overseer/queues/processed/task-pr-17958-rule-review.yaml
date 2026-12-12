@@ -4,12 +4,12 @@ number: 17958
 priority: medium
 phase: 1
 createdAt: 2026-12-12T03:43:14Z
-enqueuedAt: 2026-12-12T07:12:38.223483329Z
+enqueuedAt: 2026-12-12T07:47:29.515564382Z
 triggerEventTime: 2026-12-12T06:34:52Z
 triggerReason: PRReadyForReview
 triggerNotes: Automated review triggered; all CI checks passed at 2026-12-12T06:34:52Z for commit 65cab84 (committer date 2026-12-12T06:07:04Z)
-startedAt: 2026-12-12T07:12:53.87899519Z
-completedAt: 2026-12-12T07:13:01.689264353Z
+startedAt: 2026-12-12T07:47:37.127931953Z
+completedAt: 2026-12-12T07:47:44.150979011Z
 assignee: ada-coder-bot
 status: Failed
 error: 'exit status 1: instruction file not found locally or in repo: https://compute.googleapis.com/compute/v1/projects/cnrm-barni-4/global/previewFeatures/ai-zones-visibility'
@@ -102,7 +102,7 @@ instructions:
     - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17932/recipe-fix-20261212-023740-156a)</sub>"
 onStart:
     comment: AI Factory started reviewing this pull request in a sandbox.
-runName: review-17958-65cab84-1797059558
+runName: review-17958-65cab84-1797061649
 rule: review
 recipe: review
 apply: submit-review
