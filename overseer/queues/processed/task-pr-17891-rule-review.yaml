@@ -4,21 +4,20 @@ number: 17891
 priority: medium
 phase: 1
 createdAt: 2026-12-11T21:40:29Z
-enqueuedAt: 2026-12-11T23:38:09.900422835Z
+enqueuedAt: 2026-12-12T02:09:55.045371573Z
 triggerEventTime: 2026-12-11T23:30:27Z
 triggerReason: PRReadyForReview
 triggerNotes: Automated review triggered; all CI checks passed at 2026-12-11T23:30:27Z for commit 7b6516c (committer date 2026-12-11T22:44:15Z)
-startedAt: 2026-12-11T23:47:29.876690473Z
-completedAt: 2026-12-11T23:57:32.80869992Z
+startedAt: 2026-12-12T02:10:22.805347846Z
+completedAt: 2026-12-12T02:24:29.260715187Z
 assignee: neumann-coder-bot
-status: Failed
-error: 'exit status 1: connecting to sandbox: sandbox review-k8s-config-connector-17891 has no task server to use (timed out waiting for sandbox pod review-k8s-config-connector-17891 to become ready); recreate it on a current image'
+status: Completed
 commitSHA: 7b6516cb49c8d134664797722d3580408a536977
 instructions:
     - Use .gemini/skills/reviewgen-greenfield-controller/SKILL.md to conduct the review.
 onStart:
     comment: AI Factory started reviewing this pull request in a sandbox.
-runName: review-17891-7b6516c-1797032289
+runName: review-17891-7b6516c-1797041395
 rule: review
 recipe: review
 apply: submit-review

@@ -1,0 +1,25 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17840
+number: 17840
+priority: medium
+phase: 1
+createdAt: 2026-12-11T13:38:27Z
+enqueuedAt: 2026-12-12T03:58:16.665451744Z
+triggerEventTime: 2026-12-12T03:13:57Z
+triggerReason: RuleDecided
+triggerNotes: The auto-merge rule decided to run on commit 765cbf2
+startedAt: 2026-12-12T03:58:43.574983796Z
+completedAt: 2026-12-12T04:08:45.060934214Z
+assignee: lovelace-coder-bot
+status: Failed
+error: 'exit status 1: connecting to sandbox: sandbox merge-k8s-config-connector-17840 has no task server to use (timed out waiting for sandbox pod merge-k8s-config-connector-17840 to become ready); recreate it on a current image'
+commitSHA: 765cbf225728ccdb062ae310fb30d85a6668b377
+runName: auto-merge-17840-765cbf2-1797047896
+rule: auto-merge
+recipe: merge
+inputs:
+    message: |
+        /lgtm
+        /approve
+
+        Approved for merge by the overseer: this PR is opted in to auto-merge, was reviewed at its head with no changes requested, is graded good, its checks are green, and it is mergeable.

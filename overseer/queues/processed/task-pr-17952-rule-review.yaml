@@ -1,0 +1,31 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17952
+number: 17952
+priority: medium
+phase: 1
+createdAt: 2026-12-12T03:12:08Z
+enqueuedAt: 2026-12-12T03:46:23.132421419Z
+triggerEventTime: 2026-12-12T03:34:17Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-12T03:34:17Z for commit e571c3d (committer date 2026-12-12T02:52:49Z)
+startedAt: 2026-12-12T03:46:45.055506633Z
+completedAt: 2026-12-12T03:58:39.258308113Z
+assignee: lovelace-coder-bot
+status: Completed
+commitSHA: e571c3d1cd835b7be0e4484ce1524cfd2b13082c
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-new-types/SKILL.md to conduct the review.
+    - '### KCC Greenfield Step 1 (Prepopulate) Auto-Review Results'
+    - '**Trigger criteria matched**: Yes'
+    - '**`generate.sh` & Flags Check**: Pass - (`generate-types --prepopulate-resource --allow-non-declarative`, `generate-identity`, and no `--allow-non-ga-proto`)'
+    - '**Judgement Queue Open Check**: Pass - (`apis/memorystore/judgement_queue.yaml` has `untriaged-bulk-generation` and related entries with `status: open` and zero premature manual resolutions)'
+    - '**Mechanical Output & Idempotency**: Pass - (`./apis/memorystore/generate.sh` produces zero diff and generated files contain no manual edits)'
+    - '**Release Bundle Blocklist (`BLOCKED_KINDS`)**: Pass - (`MemorystoreTokenAuthUser` added in alphabetical order to `BLOCKED_KINDS` in `dev/tasks/build-release-bundle`)'
+    - '**Mapper Compilation & `apichecks`**: Pass - (`apis/memorystore/...` and `pkg/controller/direct/memorystore/...` build cleanly, and `tests/apichecks/...` passes)'
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17899/recipe-fix-20261212-021149-3fa6)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-17952-e571c3d-1797047183
+rule: review
+recipe: review
+apply: submit-review
