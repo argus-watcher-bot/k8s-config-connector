@@ -4,21 +4,21 @@ number: 12521
 priority: medium
 phase: 2
 createdAt: 2026-08-23T08:54:34Z
-enqueuedAt: 2026-12-11T11:02:39.495364783Z
-triggerEventTime: 2026-12-10T11:36:40Z
+enqueuedAt: 2026-12-12T16:40:53.978244965Z
+triggerEventTime: 2026-12-11T11:04:55Z
 triggerReason: PRMergeConflict
-triggerNotes: 'PR #12521 has merge conflicts with base branch ''master''; head commit 84f85be committer date 2026-12-10T11:36:40Z, PR updated at 2026-12-10T12:02:00Z'
-startedAt: 2026-12-11T11:03:03.394443663Z
-completedAt: 2026-12-11T11:12:34.973848868Z
+triggerNotes: 'PR #12521 has merge conflicts with base branch ''master''; head commit 4f012d9 committer date 2026-12-11T11:04:55Z, PR updated at 2026-12-11T11:12:34Z'
+startedAt: 2026-12-12T16:41:12.795578523Z
+completedAt: 2026-12-12T16:50:39.12830045Z
 assignee: hopper-coder-bot
 status: Completed
-commitSHA: 84f85be55a63f926b7419b5a13b275ac346b2b5f
+commitSHA: 4f012d9f379af158c7f25393cf3572f45449c123
 onStart:
     comment: |-
         AI Factory started resolving merge conflicts / rebasing this pull request in a sandbox.
 
         Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
-runName: conflict-12521-84f85be-1796986959
+runName: conflict-12521-4f012d9-1797093653
 rule: conflict
 recipe: care-rebase
 apply: post-replies
