@@ -4,21 +4,21 @@ number: 18031
 priority: medium
 phase: 3
 createdAt: 2026-12-12T10:03:03Z
-enqueuedAt: 2026-12-12T10:19:36.870524746Z
-triggerEventTime: 2026-12-12T10:16:52Z
+enqueuedAt: 2026-12-12T11:57:34.304264793Z
+triggerEventTime: 2026-12-12T11:48:36Z
 triggerReason: PRCheckFailed
-triggerNotes: Earliest CI failure in 'test-fuzz-random-mappers' (failure) at 2026-12-12T10:16:52Z; total 1 failed check(s) on commit 293102a
-startedAt: 2026-12-12T10:19:57.707086154Z
-completedAt: 2026-12-12T11:41:07.662462292Z
+triggerNotes: Earliest CI failure in 'unit-tests-3-of-4' (failure) at 2026-12-12T11:48:36Z; total 1 failed check(s) on commit ecbc5bf
+startedAt: 2026-12-12T11:58:09.404951505Z
+completedAt: 2026-12-12T12:21:00.825985818Z
 assignee: ada-coder-bot
 status: Completed
-commitSHA: 293102a35f85afe83c093e5fa13f549d071fda0a
+commitSHA: ecbc5bf992e8138a04fbcd99b618f23f8434aaed
 onStart:
     comment: |-
         AI Factory started investigating CI check failures for this pull request.
 
         Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
-runName: ci-18031-293102a-1797070776
+runName: ci-18031-ecbc5bf-1797076654
 rule: ci
 recipe: care-ci
 apply: post-replies
