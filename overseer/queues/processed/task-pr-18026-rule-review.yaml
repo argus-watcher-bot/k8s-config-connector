@@ -4,21 +4,20 @@ number: 18026
 priority: medium
 phase: 1
 createdAt: 2026-12-12T09:51:50Z
-enqueuedAt: 2026-12-12T12:41:28.140296337Z
-triggerEventTime: 2026-12-12T12:37:27Z
+enqueuedAt: 2026-12-12T20:52:09.259012133Z
+triggerEventTime: 2026-12-12T20:49:06Z
 triggerReason: PRReadyForReview
-triggerNotes: Automated review triggered; all CI checks passed at 2026-12-12T12:37:27Z for commit 4e4a3f4 (committer date 2026-12-12T12:04:08Z)
-startedAt: 2026-12-12T12:41:57.103157525Z
-completedAt: 2026-12-12T13:05:03.654827968Z
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-12T20:49:06Z for commit 9c623de (committer date 2026-12-12T20:24:59Z)
+startedAt: 2026-12-12T20:52:38.084660976Z
+completedAt: 2026-12-12T20:58:27.314388605Z
 assignee: neumann-coder-bot
 status: Completed
-commitSHA: 4e4a3f48014c0ce092e820919d7fec02b6ed3c67
+commitSHA: 9c623dea17b55f5e4baaed7885c8c99afdf43f08
 instructions:
-    - Use .gemini/skills/reviewgen-greenfield-controller/SKILL.md to conduct the review.
-    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-18020/recipe-fix-20261212-085905-a23f)</sub>"
+    - Use .gemini/skills/reviewgen-greenfield-release/SKILL.md to conduct the review.
 onStart:
     comment: AI Factory started reviewing this pull request in a sandbox.
-runName: review-18026-4e4a3f4-1797079288
+runName: review-18026-9c623de-1797108729
 rule: review
 recipe: review
 apply: submit-review
