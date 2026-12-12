@@ -10,12 +10,13 @@ triggerReason: IssueLabeled
 triggerNotes: 'Issue #17896 created at 2026-12-11T23:17:13Z; trigger label ''overseer'' added by argus-watcher-bot at 2026-12-11T23:17:14Z'
 startedAt: 2026-12-11T23:20:08.310813747Z
 assignee: ada-coder-bot
-status: Running
+status: Pending
 onStart:
     assign:
         - '{{bot}}'
     comment: AI Factory started fixing this issue in a sandbox.
 runName: fix-17896-head-1797031198
+recovered: true
 rule: fix
 recipe: fix
 apply: open-pr

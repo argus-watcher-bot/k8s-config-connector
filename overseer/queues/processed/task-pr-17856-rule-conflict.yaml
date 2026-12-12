@@ -4,21 +4,21 @@ number: 17856
 priority: medium
 phase: 2
 createdAt: 2026-12-11T16:27:48Z
-enqueuedAt: 2026-12-11T18:57:30.951224749Z
-triggerEventTime: 2026-12-11T18:07:53Z
+enqueuedAt: 2026-12-12T01:04:37.615583653Z
+triggerEventTime: 2026-12-11T23:51:41Z
 triggerReason: PRMergeConflict
-triggerNotes: 'PR #17856 has merge conflicts with base branch ''master''; head commit ad275f1 committer date 2026-12-11T18:07:53Z, PR updated at 2026-12-11T18:52:28Z'
-startedAt: 2026-12-11T18:58:11.820747248Z
-completedAt: 2026-12-11T19:13:50.329135065Z
-assignee: lovelace-coder-bot
+triggerNotes: 'PR #17856 has merge conflicts with base branch ''master''; head commit 8f37ce3 committer date 2026-12-11T23:51:41Z, PR updated at 2026-12-12T00:09:13Z'
+startedAt: 2026-12-12T01:12:21.376021739Z
+completedAt: 2026-12-12T01:23:11.713814609Z
+assignee: factorybot-robot
 status: Completed
-commitSHA: ad275f1995440ee46f348a3a31553649f554c166
+commitSHA: 8f37ce31beb1112f44852b054b5dcee6c28c4ba2
 onStart:
     comment: |-
         AI Factory started resolving merge conflicts / rebasing this pull request in a sandbox.
 
         Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
-runName: conflict-17856-ad275f1-1797015450
+runName: conflict-17856-8f37ce3-1797037477
 rule: conflict
 recipe: care-rebase
 apply: post-replies

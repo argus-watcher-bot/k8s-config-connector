@@ -1,0 +1,24 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/17908
+number: 17908
+priority: medium
+phase: 3
+createdAt: 2026-12-12T00:05:19Z
+enqueuedAt: 2026-12-12T00:24:33.763521335Z
+triggerEventTime: 2026-12-12T00:08:38Z
+triggerReason: PRCheckFailed
+triggerNotes: Earliest CI failure in 'capture-pprof' (failure) at 2026-12-12T00:08:38Z; total 6 failed check(s) on commit 5df4c18
+startedAt: 2026-12-12T00:40:30.471630425Z
+completedAt: 2026-12-12T01:34:36.497554003Z
+assignee: hopper-coder-bot
+status: Completed
+commitSHA: 5df4c185e46686efb1fb538348551f365159f758
+onStart:
+    comment: |-
+        AI Factory started investigating CI check failures for this pull request.
+
+        Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
+runName: ci-17908-5df4c18-1797035073
+rule: ci
+recipe: care-ci
+apply: post-replies
