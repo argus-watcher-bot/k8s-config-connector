@@ -1,0 +1,23 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/18014
+number: 18014
+priority: medium
+phase: 1
+createdAt: 2026-12-12T08:30:30Z
+enqueuedAt: 2026-12-12T10:19:33.300182563Z
+triggerEventTime: 2026-12-12T10:15:31Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-12T10:15:31Z for commit bc4cab8 (committer date 2026-12-12T09:03:01Z)
+startedAt: 2026-12-12T10:19:42.162256572Z
+completedAt: 2026-12-12T10:39:15.274125785Z
+assignee: hopper-coder-bot
+status: Completed
+commitSHA: bc4cab8f0dd5cda34d7c6dd28ebab5610784f1c9
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-new-types/SKILL.md to conduct the review.
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-18014-bc4cab8-1797070773
+rule: review
+recipe: review
+apply: submit-review
