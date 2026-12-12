@@ -4,28 +4,20 @@ number: 18010
 priority: medium
 phase: 1
 createdAt: 2026-12-12T07:57:43Z
-enqueuedAt: 2026-12-12T08:21:23.726392701Z
-triggerEventTime: 2026-12-12T08:20:05Z
+enqueuedAt: 2026-12-12T11:27:49.125552217Z
+triggerEventTime: 2026-12-12T11:26:51Z
 triggerReason: PRReadyForReview
-triggerNotes: Automated review triggered; all CI checks passed at 2026-12-12T08:20:05Z for commit cdaa06f (committer date 2026-12-12T07:55:30Z)
-startedAt: 2026-12-12T08:21:50.743565116Z
-completedAt: 2026-12-12T08:31:18.348657999Z
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-12T11:26:51Z for commit 1bdea27 (committer date 2026-12-12T11:01:34Z)
+startedAt: 2026-12-12T11:28:02.616037485Z
+completedAt: 2026-12-12T11:31:19.519638091Z
 assignee: hopper-coder-bot
 status: Completed
-commitSHA: cdaa06ff7f4cf7fc2f5d64dfccf1a46f686eb771
+commitSHA: 1bdea27a5016d2a0b22e7a5d20577eeef23b82d7
 instructions:
-    - Use .gemini/skills/reviewgen-greenfield-controller/SKILL.md to conduct the review.
-    - '### KCC Greenfield Controller Auto-Review Results'
-    - '**Trigger criteria matched**: Yes'
-    - '**Post-Judgement, One-Shot Generation, & `static_config.go`**: Pass - (`judgement_queue.yaml` entries resolved, no `generate-controller` in `generate.sh`, files contain `// +generated:controller` / `// +generated:fuzzer`, `static_config.go` updated, and `CCInsightsEncryptionSpec` remains in `BLOCKED_KINDS`)'
-    - '**Client Creation & Reference Normalization**: Pass - (GAPIC REST client with `https://` regional endpoint, `common.NormalizeGreenfieldReferences` called before `GetIdentity`)'
-    - '**CompareGreenfieldSpec & Structured Reporting**: Pass - (`common.CompareGreenfieldSpec` and `structuredreporting.ReportDiff` used in `Update`)'
-    - '**LRO Wait & Mandatory Status Updates**: Pass - (`op.Wait(ctx)` with LRO polling, and `UpdateStatus` called on `Create` and `Update`)'
-    - '**Fuzzer & Real-GCP Test Coverage**: Pass - (`ccinsightsencryptionspec_fuzzer.generated.go` passes round-trip fuzzing, minimal and maximal fixtures recorded against real GCP `cnrm-barni-4` with authentic `_http.log` and `_audit_probe.log`, and ratcheting enabled)'
-    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-17985/recipe-fix-20261212-055938-f2d1)</sub>"
+    - Use .gemini/skills/reviewgen-greenfield-release/SKILL.md to conduct the review.
 onStart:
     comment: AI Factory started reviewing this pull request in a sandbox.
-runName: review-18010-cdaa06f-1797063683
+runName: review-18010-1bdea27-1797074869
 rule: review
 recipe: review
 apply: submit-review

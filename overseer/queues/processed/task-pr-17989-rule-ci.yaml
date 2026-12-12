@@ -4,21 +4,21 @@ number: 17989
 priority: medium
 phase: 3
 createdAt: 2026-12-12T06:06:07Z
-enqueuedAt: 2026-12-12T07:12:24.943563592Z
-triggerEventTime: 2026-12-12T07:04:54Z
+enqueuedAt: 2026-12-12T08:33:26.705262199Z
+triggerEventTime: 2026-12-12T08:27:30Z
 triggerReason: PRCheckFailed
-triggerNotes: Earliest CI failure in 'Validate PR Release Note' (failure) at 2026-12-12T07:04:54Z; total 2 failed check(s) on commit bda29df
-startedAt: 2026-12-12T07:13:04.921582068Z
-completedAt: 2026-12-12T07:51:48.083484393Z
+triggerNotes: Earliest CI failure in 'unit-tests-1-of-4' (failure) at 2026-12-12T08:27:30Z; total 2 failed check(s) on commit 24bd438
+startedAt: 2026-12-12T08:34:05.368385356Z
+completedAt: 2026-12-12T09:16:55.615987561Z
 assignee: lovelace-coder-bot
 status: Completed
-commitSHA: bda29df1cf42e52070b65b5a8140ebb4587fc2b7
+commitSHA: 24bd43863f05a0b16bb52c990e34e39e96b98e9f
 onStart:
     comment: |-
         AI Factory started investigating CI check failures for this pull request.
 
         Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
-runName: ci-17989-bda29df-1797059544
+runName: ci-17989-24bd438-1797064406
 rule: ci
 recipe: care-ci
 apply: post-replies
