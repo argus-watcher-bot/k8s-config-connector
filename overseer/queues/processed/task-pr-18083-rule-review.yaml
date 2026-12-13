@@ -1,0 +1,39 @@
+type: pr-rule
+url: https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/18083
+number: 18083
+priority: medium
+phase: 1
+createdAt: 2026-12-12T22:36:27Z
+enqueuedAt: 2026-12-13T00:00:59.207189739Z
+triggerEventTime: 2026-12-12T23:53:08Z
+triggerReason: PRReadyForReview
+triggerNotes: Automated review triggered; all CI checks passed at 2026-12-12T23:53:08Z for commit 81acac1 (committer date 2026-12-12T23:17:11Z)
+startedAt: 2026-12-13T00:01:15.624827056Z
+completedAt: 2026-12-13T00:19:09.927751229Z
+assignee: ada-coder-bot
+status: Completed
+commitSHA: 81acac1167d494a8e80cb9a4b5c01ed46808bb33
+instructions:
+    - Use .gemini/skills/reviewgen-greenfield-controller/SKILL.md to conduct the review.
+    - '### KCC Greenfield Controller Auto-Review Results'
+    - '**Trigger criteria matched**: Yes'
+    - '**Post-Judgement, One-Shot Generation, & `static_config.go`**: Pass'
+    - '**Client Creation & Reference Normalization**: Pass'
+    - '**CompareGreenfieldSpec & Structured Reporting**: Pass'
+    - '**LRO Wait & Mandatory Status Updates**: Pass'
+    - '**Fuzzer & Real-GCP Test Coverage**: Pass'
+    - '#### Real-GCP Audit Probe Log Sample'
+    - '`'
+    - TIMESTAMP                       METHOD_NAME                                                      RESOURCE_NAME
+    - 2026-12-12T22:03:46.903718160Z  google.cloud.agentregistry.v1.AgentRegistry.DeleteSkill          projects/cnrm-barni-4/locations/global/skills/private-agentregistryskill-max-m6ejxf54znlwqvi
+    - 2026-12-12T22:03:42.986839767Z  google.cloud.agentregistry.v1.AgentRegistry.DeleteSkillRevision  projects/cnrm-barni-4/locations/global/skills/private-agentregistryskill-max-m6ejxf54znlwqvi/revisions/agentregistryskillrevision-maximal-m6ejxf54znlwqvi
+    - 2026-12-12T22:03:36.789185000Z  google.cloud.agentregistry.v1.AgentRegistry.CreateSkillRevision  projects/cnrm-barni-4/locations/global/skills/private-agentregistryskill-max-m6ejxf54znlwqvi/revisions/agentregistryskillrevision-maximal-m6ejxf54znlwqvi
+    - 2026-12-12T22:03:33.867399545Z  google.cloud.agentregistry.v1.AgentRegistry.CreateSkill          projects/cnrm-barni-4/locations/global/skills/private-agentregistryskill-max-m6ejxf54znlwqvi
+    - '`'
+    - "<sub>\U0001F916 [Agent session](https://staging.repoagent.dev/#/overseers/kcc/task-session/fix-k8s-config-connector-18081/recipe-fix-20261212-214459-f1f4)</sub>"
+onStart:
+    comment: AI Factory started reviewing this pull request in a sandbox.
+runName: review-18083-81acac1-1797120059
+rule: review
+recipe: review
+apply: submit-review

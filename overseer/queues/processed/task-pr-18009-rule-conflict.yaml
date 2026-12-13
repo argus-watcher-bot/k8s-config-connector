@@ -4,21 +4,21 @@ number: 18009
 priority: medium
 phase: 2
 createdAt: 2026-12-12T07:53:07Z
-enqueuedAt: 2026-12-12T17:12:38.19199294Z
-triggerEventTime: 2026-12-12T12:17:40Z
+enqueuedAt: 2026-12-13T00:10:56.51492814Z
+triggerEventTime: 2026-12-12T17:16:27Z
 triggerReason: PRMergeConflict
-triggerNotes: 'PR #18009 has merge conflicts with base branch ''master''; head commit 07c2eaf committer date 2026-12-12T12:17:40Z, PR updated at 2026-12-12T13:17:29Z'
-startedAt: 2026-12-12T17:13:09.495889652Z
-completedAt: 2026-12-12T17:26:30.877562781Z
+triggerNotes: 'PR #18009 has merge conflicts with base branch ''master''; head commit 5addb07 committer date 2026-12-12T17:16:27Z, PR updated at 2026-12-12T18:26:50Z'
+startedAt: 2026-12-13T00:11:09.160887254Z
+completedAt: 2026-12-13T00:18:08.208873176Z
 assignee: neumann-coder-bot
 status: Completed
-commitSHA: 07c2eafd2ee383180498211364c7f68befc7a9ac
+commitSHA: 5addb0732ea9e09090230f2685fc9433cf945b35
 onStart:
     comment: |-
         AI Factory started resolving merge conflicts / rebasing this pull request in a sandbox.
 
         Note: We recommend waiting for the 'ready-for-human' label before leaving review comments. Comments added while the system is actively working may be associated with outdated commits once a new commit is pushed, causing them to be ignored.
-runName: conflict-18009-07c2eaf-1797095558
+runName: conflict-18009-5addb07-1797120656
 rule: conflict
 recipe: care-rebase
 apply: post-replies
